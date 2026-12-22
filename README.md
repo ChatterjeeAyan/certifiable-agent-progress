@@ -1,6 +1,6 @@
 # How much of agent-benchmark progress is certifiable?
 
-Code, data and results for the paper *How Much of Agent-Benchmark Progress Is Certifiable?* by Ayan Chatterjee (BioClarity AI, Inc.; SEC, IIT Bhubaneswar). The paper asks which reported gains on agent benchmarks such as SWE-bench survive a lower confidence bound that stays valid under adaptive selection. Each choice made after seeing results is charged by its description length, in bits.
+Code, data and results for the paper *How Much of Agent-Benchmark Progress Is Certifiable?* by Ayan Chatterjee (BioClarity AI, Inc.; School of Electrical and Computer Sciences, IIT Bhubaneswar). The paper asks which reported gains on agent benchmarks such as SWE-bench survive a lower confidence bound that stays valid under adaptive selection. Each choice made after seeing results is charged by its description length, in bits.
 
 ## Quick start: certify your own comparison
 
