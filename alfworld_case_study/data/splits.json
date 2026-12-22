@@ -1,0 +1,1298 @@
+{
+"s001_pick_clean_then_place_in_recep-Bowl-None-Shelf-1_191856": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s001_pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-1_070224": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s001_pick_two_obj_and_place-Lettuce-None-Fridge-1_348886": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s002_pick_clean_then_place_in_recep-Pan-None-StoveBurner-2_388781": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s002_pick_clean_then_place_in_recep-Kettle-None-StoveBurner-2_701270": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s002_pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-2_015451": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s003_pick_heat_then_place_in_recep-Mug-None-SideTable-3_066769": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s003_pick_two_obj_and_place-Spoon-None-SideTable-3_379413": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s003_pick_two_obj_and_place-WineBottle-None-Cabinet-3_538268": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s004_pick_clean_then_place_in_recep-Apple-None-DiningTable-4_181745": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s004_pick_clean_then_place_in_recep-Ladle-None-DiningTable-4_988948": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s004_pick_cool_then_place_in_recep-Pot-None-StoveBurner-4_623711": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s005_pick_cool_then_place_in_recep-Tomato-None-Microwave-5_284943": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s005_pick_heat_then_place_in_recep-Plate-None-CounterTop-5_896176": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s005_pick_cool_then_place_in_recep-Apple-None-Microwave-5_317762": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s006_pick_clean_then_place_in_recep-Cup-None-Cabinet-6_877612": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s006_pick_clean_then_place_in_recep-Apple-None-Microwave-6_306300": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s006_pick_heat_then_place_in_recep-Cup-None-Cabinet-6_447082": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s007_pick_heat_then_place_in_recep-Tomato-None-Fridge-7_528384": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s007_pick_heat_then_place_in_recep-Tomato-None-Fridge-7_145387": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s007_pick_two_obj_and_place-Bread-None-Fridge-7_455210": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s008_pick_clean_then_place_in_recep-Ladle-None-CounterTop-8_494324": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s008_pick_heat_then_place_in_recep-Apple-None-GarbageCan-8_904085": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s008_pick_clean_then_place_in_recep-Spatula-None-Drawer-8_284130": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s011_pick_clean_then_place_in_recep-Egg-None-GarbageCan-11_590665": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s011_pick_cool_then_place_in_recep-Pan-None-DiningTable-11_625279": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s011_pick_heat_then_place_in_recep-Mug-None-Cabinet-11_180553": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s012_pick_cool_then_place_in_recep-Apple-None-Microwave-12_578782": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s012_pick_clean_then_place_in_recep-Tomato-None-Microwave-12_616651": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s012_pick_heat_then_place_in_recep-Tomato-None-Fridge-12_937922": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s013_pick_clean_then_place_in_recep-Pan-None-CounterTop-13_154837": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s013_pick_clean_then_place_in_recep-Lettuce-None-Fridge-13_375450": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s013_pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-13_249829": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s014_pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-14_112743": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s014_pick_heat_then_place_in_recep-Egg-None-Fridge-14_721609": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s014_pick_clean_then_place_in_recep-Egg-None-Microwave-14_570897": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s015_pick_clean_then_place_in_recep-Kettle-None-StoveBurner-15_239225": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s015_pick_and_place_simple-Bread-None-Microwave-15_141387": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s015_pick_cool_then_place_in_recep-Potato-None-Microwave-15_762831": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s016_pick_and_place_simple-Glassbottle-None-Fridge-16_988347": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s016_pick_cool_then_place_in_recep-WineBottle-None-DiningTable-16_834855": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s016_pick_clean_then_place_in_recep-Ladle-None-Cabinet-16_618967": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s017_pick_heat_then_place_in_recep-Egg-None-Fridge-17_238935": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s017_pick_cool_then_place_in_recep-Bread-None-CounterTop-17_448489": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s017_pick_two_obj_and_place-WineBottle-None-Cabinet-17_145528": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s018_pick_cool_then_place_in_recep-Lettuce-None-DiningTable-18_499597": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s018_pick_clean_then_place_in_recep-Lettuce-None-CounterTop-18_660883": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s018_pick_heat_then_place_in_recep-Apple-None-GarbageCan-18_292110": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s019_pick_heat_then_place_in_recep-Mug-None-Cabinet-19_710593": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s019_pick_cool_then_place_in_recep-Bowl-None-Cabinet-19_590876": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s019_pick_heat_then_place_in_recep-Potato-None-Fridge-19_554084": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s020_pick_heat_then_place_in_recep-Egg-None-Fridge-20_688915": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s020_pick_heat_then_place_in_recep-Apple-None-Fridge-20_274341": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s020_pick_and_place_simple-PepperShaker-None-Shelf-20_655154": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s021_pick_two_obj_and_place-SaltShaker-None-Cabinet-21_399842": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s021_pick_clean_then_place_in_recep-Spoon-None-DiningTable-21_778005": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s021_pick_clean_then_place_in_recep-Egg-None-SideTable-21_286565": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s022_pick_clean_then_place_in_recep-Spatula-None-Drawer-22_664638": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s022_pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-22_092620": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s022_pick_cool_then_place_in_recep-Plate-None-Cabinet-22_120678": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s023_pick_clean_then_place_in_recep-Potato-None-Microwave-23_351718": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s023_pick_heat_then_place_in_recep-Apple-None-DiningTable-23_164636": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s023_pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-23_625837": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s024_pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-24_461857": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s024_pick_cool_then_place_in_recep-Cup-None-DiningTable-24_557442": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s024_pick_clean_then_place_in_recep-Fork-None-CounterTop-24_325865": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s025_pick_cool_then_place_in_recep-Bowl-None-Microwave-25_893301": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s025_pick_heat_then_place_in_recep-Mug-None-Cabinet-25_548585": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s025_pick_cool_then_place_in_recep-Potato-None-Microwave-25_685877": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s026_pick_clean_then_place_in_recep-Pan-None-StoveBurner-26_767945": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s026_pick_cool_then_place_in_recep-Tomato-None-DiningTable-26_211057": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s026_pick_heat_then_place_in_recep-Tomato-None-CounterTop-26_395392": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s027_pick_cool_then_place_in_recep-Pan-None-StoveBurner-27_469871": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s027_pick_and_place_simple-PepperShaker-None-CounterTop-27_295286": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s027_pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-_238120": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s028_pick_and_place_simple-ButterKnife-None-SideTable-28_811710": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s028_pick_heat_then_place_in_recep-Plate-None-SideTable-28_677097": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s028_pick_heat_then_place_in_recep-Cup-None-SideTable-28_052598": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s030_pick_heat_then_place_in_recep-Mug-None-Cabinet-30_375844": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s030_pick_clean_then_place_in_recep-Egg-None-Microwave-30_148528": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s030_pick_cool_then_place_in_recep-Cup-None-Microwave-30_933715": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s201_pick_two_obj_and_place-Plate-None-CoffeeTable-201_777989": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s201_pick_and_place_simple-Bowl-None-CoffeeTable-201_885383": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s201_pick_and_place_simple-Bowl-None-CoffeeTable-201_784651": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s202_pick_and_place_simple-Book-None-Sofa-202_096323": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s202_pick_and_place_simple-Book-None-Sofa-202_054006": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s202_pick_and_place_simple-CreditCard-None-ArmChair-202_748929": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s203_pick_two_obj_and_place-RemoteControl-None-Ottoman-203_298430": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s203_pick_and_place_simple-Newspaper-None-Ottoman-203_442359": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s203_pick_two_obj_and_place-RemoteControl-None-Ottoman-203_532448": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s204_pick_two_obj_and_place-Vase-None-Desk-204_979303": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s204_pick_and_place_simple-Vase-None-Safe-204_714640": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s204_pick_and_place_simple-Vase-None-Safe-204_425395": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s205_look_at_obj_in_light-Pillow-None-DeskLamp-205_096321": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s205_pick_two_obj_and_place-Watch-None-Dresser-205_161870": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s205_look_at_obj_in_light-Pillow-None-DeskLamp-205_134232": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s206_pick_two_obj_and_place-RemoteControl-None-Sofa-206_751823": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s206_pick_two_obj_and_place-CreditCard-None-ArmChair-206_108591": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s206_pick_two_obj_and_place-CreditCard-None-Sofa-206_354880": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s207_pick_and_place_simple-Watch-None-Shelf-207_644484": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s207_pick_and_place_simple-Watch-None-CoffeeTable-207_435376": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s207_pick_and_place_simple-CreditCard-None-Sofa-207_930889": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s208_pick_and_place_simple-KeyChain-None-Drawer-208_240007": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s208_pick_and_place_simple-RemoteControl-None-Ottoman-208_960630": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s208_pick_two_obj_and_place-RemoteControl-None-ArmChair-208_882007": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s209_pick_and_place_simple-Pillow-None-Sofa-209_162709": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s209_pick_two_obj_and_place-CreditCard-None-ArmChair-209_526897": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s209_pick_and_place_simple-Vase-None-SideTable-209_266687": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s210_pick_and_place_simple-Newspaper-None-Ottoman-210_904739": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s210_pick_and_place_simple-Newspaper-None-Ottoman-210_184935": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s210_look_at_obj_in_light-Newspaper-None-DeskLamp-210_634705": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s211_pick_and_place_simple-Newspaper-None-Sofa-211_203092": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s211_pick_and_place_simple-Newspaper-None-Sofa-211_859979": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s211_pick_two_obj_and_place-Newspaper-None-CoffeeTable-211_093189": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s212_pick_two_obj_and_place-Newspaper-None-CoffeeTable-212_883853": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s212_pick_two_obj_and_place-Newspaper-None-CoffeeTable-212_633099": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s212_pick_two_obj_and_place-RemoteControl-None-Sofa-212_480100": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s213_pick_and_place_simple-Watch-None-CoffeeTable-213_096862": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s213_pick_and_place_simple-KeyChain-None-ArmChair-213_048110": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s213_pick_two_obj_and_place-CreditCard-None-Drawer-213_565413": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s214_pick_two_obj_and_place-Vase-None-CoffeeTable-214_758122": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s214_pick_and_place_simple-KeyChain-None-ArmChair-214_774666": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s214_pick_and_place_simple-KeyChain-None-ArmChair-214_612904": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s216_pick_two_obj_and_place-Newspaper-None-ArmChair-216_151478": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s216_pick_two_obj_and_place-TissueBox-None-Drawer-216_341154": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s216_pick_two_obj_and_place-TissueBox-None-Drawer-216_129789": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s217_pick_two_obj_and_place-KeyChain-None-ArmChair-217_485668": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s217_pick_two_obj_and_place-CreditCard-None-CoffeeTable-217_198561": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s217_pick_two_obj_and_place-RemoteControl-None-ArmChair-217_934559": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s218_pick_two_obj_and_place-Plate-None-CoffeeTable-218_298465": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s218_pick_two_obj_and_place-Newspaper-None-GarbageCan-218_342000": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s218_pick_two_obj_and_place-Newspaper-None-GarbageCan-218_969645": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s220_pick_and_place_simple-CreditCard-None-Sofa-220_672411": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s220_pick_two_obj_and_place-TissueBox-None-CoffeeTable-220_997120": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s220_pick_two_obj_and_place-RemoteControl-None-ArmChair-220_357577": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s221_pick_and_place_simple-Laptop-None-SideTable-221_231907": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s221_pick_and_place_simple-Pillow-None-Sofa-221_977893": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s221_pick_and_place_simple-Laptop-None-SideTable-221_445245": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s222_pick_and_place_simple-Statue-None-CoffeeTable-222_002467": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s222_pick_and_place_simple-Statue-None-CoffeeTable-222_788749": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s222_pick_and_place_simple-Watch-None-CoffeeTable-222_369750": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s223_pick_two_obj_and_place-CreditCard-None-ArmChair-223_599375": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s223_pick_two_obj_and_place-Statue-None-CoffeeTable-223_168269": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s223_pick_and_place_simple-Box-None-DiningTable-223_740434": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s224_pick_two_obj_and_place-KeyChain-None-Sofa-224_043071": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s224_look_at_obj_in_light-Box-None-DeskLamp-224_640470": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s224_pick_and_place_simple-Newspaper-None-Sofa-224_894666": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s225_pick_and_place_simple-Box-None-ArmChair-225_945109": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s225_pick_and_place_simple-Pillow-None-ArmChair-225_100496": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s225_pick_two_obj_and_place-KeyChain-None-Sofa-225_319868": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s227_pick_and_place_simple-RemoteControl-None-ArmChair-227_704500": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s227_pick_two_obj_and_place-CreditCard-None-ArmChair-227_838584": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s227_pick_and_place_simple-CreditCard-None-Drawer-227_739446": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s228_pick_and_place_simple-Statue-None-CoffeeTable-228_580211": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s228_pick_and_place_simple-Statue-None-CoffeeTable-228_904069": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s228_pick_two_obj_and_place-Statue-None-DiningTable-228_743673": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s229_pick_two_obj_and_place-Pen-None-Dresser-229_173426": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s229_pick_two_obj_and_place-Pencil-None-CoffeeTable-229_006365": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s229_pick_and_place_simple-Book-None-CoffeeTable-229_074883": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s230_pick_and_place_simple-RemoteControl-None-ArmChair-230_119466": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s230_pick_two_obj_and_place-CreditCard-None-ArmChair-230_368975": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s230_pick_two_obj_and_place-Newspaper-None-ArmChair-230_394097": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s301_pick_two_obj_and_place-Pencil-None-Shelf-301_526440": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s301_look_at_obj_in_light-TissueBox-None-DeskLamp-301_767722": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s301_look_at_obj_in_light-Laptop-None-DeskLamp-301_203683": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s302_look_at_obj_in_light-AlarmClock-None-DeskLamp-302_880740": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s302_pick_two_obj_and_place-Book-None-Desk-302_765377": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s302_pick_and_place_simple-Pencil-None-Desk-302_677771": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s303_look_at_obj_in_light-Pencil-None-DeskLamp-303_960291": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s303_look_at_obj_in_light-Vase-None-DeskLamp-303_049073": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s303_look_at_obj_in_light-Pillow-None-DeskLamp-303_885162": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s304_look_at_obj_in_light-AlarmClock-None-DeskLamp-304_649589": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s304_pick_two_obj_and_place-AlarmClock-None-Desk-304_108559": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s304_pick_and_place_simple-Book-None-Desk-304_880062": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s305_look_at_obj_in_light-AlarmClock-None-DeskLamp-305_213796": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s305_look_at_obj_in_light-Book-None-DeskLamp-305_055077": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s305_pick_and_place_simple-Pen-None-Drawer-305_871983": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s306_look_at_obj_in_light-CD-None-DeskLamp-306_218020": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s306_look_at_obj_in_light-CD-None-DeskLamp-306_564172": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s306_look_at_obj_in_light-Laptop-None-DeskLamp-306_372317": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s307_look_at_obj_in_light-CD-None-DeskLamp-307_559520": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s307_pick_and_place_simple-AlarmClock-None-Desk-307_828593": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s307_pick_two_obj_and_place-KeyChain-None-Drawer-307_645841": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s309_pick_and_place_simple-KeyChain-None-SideTable-309_408925": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s309_pick_two_obj_and_place-Laptop-None-Desk-309_619046": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s309_look_at_obj_in_light-KeyChain-None-DeskLamp-309_644881": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s310_pick_and_place_simple-Pencil-None-Shelf-310_529151": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s310_pick_and_place_simple-Book-None-Desk-310_424706": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s310_pick_and_place_simple-Book-None-Cabinet-310_187931": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s311_pick_two_obj_and_place-Pen-None-Drawer-311_675103": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s311_pick_and_place_simple-RemoteControl-None-Dresser-311_977701": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s311_pick_and_place_simple-CD-None-DiningTable-311_984059": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s312_pick_and_place_simple-CellPhone-None-Desk-312_843876": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s312_pick_two_obj_and_place-CellPhone-None-Bed-312_863286": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s312_pick_and_place_simple-Book-None-Bed-312_829231": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s313_pick_and_place_simple-Pencil-None-Shelf-313_927182": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s313_pick_two_obj_and_place-AlarmClock-None-Desk-313_175663": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s313_pick_two_obj_and_place-CreditCard-None-Desk-313_715846": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s314_pick_and_place_simple-Book-None-Desk-314_629798": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s314_look_at_obj_in_light-AlarmClock-None-DeskLamp-314_590230": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s314_pick_two_obj_and_place-Pencil-None-Desk-314_990789": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s316_pick_and_place_simple-Pencil-None-GarbageCan-316_449092": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s316_pick_and_place_simple-CreditCard-None-Shelf-316_746076": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s316_pick_two_obj_and_place-Pencil-None-Drawer-316_891019": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s317_pick_and_place_simple-CellPhone-None-SideTable-317_764208": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s317_look_at_obj_in_light-Pillow-None-DeskLamp-317_155393": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s317_pick_and_place_simple-CellPhone-None-SideTable-317_582011": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s318_pick_two_obj_and_place-AlarmClock-None-Dresser-318_931517": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s318_pick_and_place_simple-CellPhone-None-ArmChair-318_895030": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s318_look_at_obj_in_light-AlarmClock-None-DeskLamp-318_250182": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s319_look_at_obj_in_light-Pencil-None-DeskLamp-319_644449": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s319_pick_and_place_simple-CD-None-Shelf-319_412301": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s319_pick_and_place_simple-Book-None-Dresser-319_696118": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s320_look_at_obj_in_light-Pillow-None-DeskLamp-320_247598": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s320_pick_two_obj_and_place-Pen-None-Shelf-320_812100": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s320_pick_two_obj_and_place-Pen-None-Shelf-320_205684": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s321_pick_and_place_simple-CellPhone-None-ArmChair-321_921496": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s321_pick_and_place_simple-CellPhone-None-ArmChair-321_135586": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s321_pick_two_obj_and_place-TissueBox-None-SideTable-321_682622": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s322_pick_and_place_simple-CellPhone-None-Bed-322_211569": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s322_pick_and_place_simple-CellPhone-None-Bed-322_460921": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s322_pick_and_place_simple-KeyChain-None-ArmChair-322_609518": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s323_look_at_obj_in_light-AlarmClock-None-DeskLamp-323_050688": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s323_look_at_obj_in_light-Mug-None-DeskLamp-323_308386": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s323_pick_and_place_simple-CD-None-Dresser-323_694744": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s324_look_at_obj_in_light-Pillow-None-DeskLamp-324_086493": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s324_pick_two_obj_and_place-Book-None-Dresser-324_633388": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s324_pick_two_obj_and_place-CellPhone-None-Bed-324_913045": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s326_pick_two_obj_and_place-Pen-None-SideTable-326_727444": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s326_pick_and_place_simple-CellPhone-None-SideTable-326_438324": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s326_pick_two_obj_and_place-CellPhone-None-DiningTable-326_586140": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s327_pick_two_obj_and_place-Bowl-None-Dresser-327_033721": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s327_pick_two_obj_and_place-Bowl-None-Desk-327_145153": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s327_pick_two_obj_and_place-Bowl-None-Desk-327_288858": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s328_look_at_obj_in_light-Pillow-None-DeskLamp-328_138013": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s328_look_at_obj_in_light-Book-None-DeskLamp-328_158183": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s328_look_at_obj_in_light-CD-None-DeskLamp-328_651155": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s329_pick_two_obj_and_place-Pencil-None-SideTable-329_318049": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s329_pick_two_obj_and_place-Pencil-None-SideTable-329_056410": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s329_pick_and_place_simple-CellPhone-None-DiningTable-329_730233": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s330_pick_two_obj_and_place-CellPhone-None-Dresser-330_837929": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s330_pick_two_obj_and_place-KeyChain-None-Dresser-330_399583": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s330_pick_and_place_simple-CD-None-Shelf-330_424086": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s401_pick_two_obj_and_place-DishSponge-None-Cart-401_714283": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s401_pick_clean_then_place_in_recep-DishSponge-None-Shelf-401_068474": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s401_pick_two_obj_and_place-SprayBottle-None-Cart-401_436227": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s402_pick_and_place_simple-Candle-None-Toilet-402_676215": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s402_pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-402_480173": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s402_pick_and_place_simple-TissueBox-None-Toilet-402_023543": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s403_pick_two_obj_and_place-Candle-None-Cabinet-403_416414": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s403_pick_two_obj_and_place-DishSponge-None-Toilet-403_909971": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s403_pick_two_obj_and_place-Candle-None-Cabinet-403_838469": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s405_pick_two_obj_and_place-SprayBottle-None-Toilet-405_155544": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s405_pick_clean_then_place_in_recep-Cloth-None-Cabinet-405_812825": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s405_pick_and_place_simple-SprayBottle-None-Toilet-405_018317": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s406_pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-406_498444": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s406_pick_two_obj_and_place-SoapBottle-None-Cabinet-406_658348": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s406_pick_clean_then_place_in_recep-SoapBar-None-GarbageCan-406_010057": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s407_pick_clean_then_place_in_recep-SoapBar-None-GarbageCan-407_383777": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s407_pick_two_obj_and_place-SprayBottle-None-Cabinet-407_713062": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s407_pick_and_place_simple-SoapBottle-None-GarbageCan-407_403749": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s408_pick_clean_then_place_in_recep-Cloth-None-CounterTop-408_310212": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s408_pick_two_obj_and_place-SprayBottle-None-GarbageCan-408_609500": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s408_pick_clean_then_place_in_recep-Cloth-None-Toilet-408_742691": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s409_pick_and_place_simple-Candle-None-Toilet-409_052080": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s409_pick_clean_then_place_in_recep-SoapBar-None-Drawer-409_932831": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s409_pick_and_place_simple-Cloth-None-Drawer-409_597592": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s410_pick_clean_then_place_in_recep-Cloth-None-CounterTop-410_902505": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s410_pick_two_obj_and_place-ToiletPaper-None-Drawer-410_284228": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s410_pick_two_obj_and_place-ToiletPaper-None-Drawer-410_862927": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s411_pick_two_obj_and_place-SoapBottle-None-CounterTop-411_693826": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s411_pick_and_place_simple-Candle-None-Drawer-411_770989": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s411_pick_and_place_simple-Candle-None-CounterTop-411_843662": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s412_pick_two_obj_and_place-HandTowel-None-Toilet-412_544406": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s412_pick_and_place_simple-SoapBottle-None-Toilet-412_532978": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s412_pick_two_obj_and_place-HandTowel-None-Toilet-412_964972": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s413_pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-413_754672": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s413_pick_two_obj_and_place-SprayBottle-None-GarbageCan-413_465184": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s413_pick_two_obj_and_place-ToiletPaper-None-Toilet-413_015672": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s414_pick_clean_then_place_in_recep-SoapBar-None-CounterTop-414_036775": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s414_pick_and_place_simple-SoapBottle-None-Cabinet-414_056978": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s414_pick_two_obj_and_place-ToiletPaper-None-Cabinet-414_697588": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s415_pick_clean_then_place_in_recep-Cloth-None-Shelf-415_814459": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s415_pick_two_obj_and_place-ToiletPaper-None-Toilet-415_139840": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s415_pick_and_place_simple-SprayBottle-None-GarbageCan-415_171501": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s416_pick_and_place_simple-ToiletPaper-None-GarbageCan-416_886119": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s416_pick_clean_then_place_in_recep-SoapBar-None-CounterTop-416_330612": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s416_pick_two_obj_and_place-SprayBottle-None-GarbageCan-416_308289": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s417_pick_two_obj_and_place-SprayBottle-None-Cabinet-417_915921": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s417_pick_and_place_simple-Candle-None-CounterTop-417_223524": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s417_pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-417_541721": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s418_pick_and_place_simple-Candle-None-Cabinet-418_967068": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s418_pick_clean_then_place_in_recep-SoapBar-None-CounterTop-418_346247": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s418_pick_clean_then_place_in_recep-SoapBar-None-CounterTop-418_082834": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s419_pick_two_obj_and_place-SprayBottle-None-GarbageCan-419_508480": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s419_pick_and_place_simple-SoapBottle-None-GarbageCan-419_615398": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s419_pick_and_place_simple-ToiletPaper-None-Toilet-419_710612": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s420_pick_clean_then_place_in_recep-SoapBar-None-GarbageCan-420_681922": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s420_pick_two_obj_and_place-SprayBottle-None-GarbageCan-420_420846": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s420_pick_and_place_simple-HandTowel-None-GarbageCan-420_839048": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s421_pick_and_place_simple-SoapBottle-None-GarbageCan-421_126150": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s421_pick_two_obj_and_place-SoapBar-None-CounterTop-421_866013": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s421_pick_two_obj_and_place-ToiletPaper-None-Drawer-421_650749": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s422_pick_two_obj_and_place-SoapBottle-None-Toilet-422_070070": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s422_pick_clean_then_place_in_recep-SoapBar-None-CounterTop-422_732878": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s422_pick_two_obj_and_place-SprayBottle-None-Toilet-422_844806": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s423_pick_and_place_simple-HandTowel-None-GarbageCan-423_861239": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s423_pick_clean_then_place_in_recep-Cloth-None-Drawer-423_609969": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s423_pick_two_obj_and_place-SprayBottle-None-GarbageCan-423_095952": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s426_pick_two_obj_and_place-TissueBox-None-Toilet-426_339279": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s426_pick_and_place_simple-TissueBox-None-Toilet-426_389014": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s426_pick_clean_then_place_in_recep-SoapBar-None-GarbageCan-426_772210": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s427_pick_clean_then_place_in_recep-DishSponge-None-CounterTop-42_036448": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s427_pick_clean_then_place_in_recep-DishSponge-None-Toilet-427_183420": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s427_pick_two_obj_and_place-TissueBox-None-Drawer-427_921697": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s428_pick_two_obj_and_place-SoapBottle-None-GarbageCan-428_241727": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s428_pick_two_obj_and_place-SoapBottle-None-GarbageCan-428_234334": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s428_pick_two_obj_and_place-SoapBottle-None-Toilet-428_650884": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s429_pick_and_place_simple-ToiletPaper-None-Toilet-429_124054": {
+"scene_split": "B",
+"task_split": "A"
+},
+"s429_pick_clean_then_place_in_recep-SoapBar-None-GarbageCan-429_203352": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s429_pick_two_obj_and_place-SprayBottle-None-Toilet-429_142227": {
+"scene_split": "B",
+"task_split": "B"
+},
+"s430_pick_two_obj_and_place-SprayBottle-None-Toilet-430_554406": {
+"scene_split": "A",
+"task_split": "A"
+},
+"s430_pick_and_place_simple-SoapBottle-None-Cart-430_359013": {
+"scene_split": "A",
+"task_split": "B"
+},
+"s430_pick_two_obj_and_place-SoapBar-None-Cart-430_138802": {
+"scene_split": "A",
+"task_split": "B"
+}
+}

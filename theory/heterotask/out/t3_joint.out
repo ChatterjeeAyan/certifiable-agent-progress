@@ -1,0 +1,29 @@
+N=5 alpha=7.629e-07: homogeneous max=3.25853e-07 (0.4271 alpha), heterogeneous search max=0 (0.0000 alpha), proven bound=7.6294e-07 ok
+N=5 alpha=0.0001953: homogeneous max=9.66348e-05 (0.4948 alpha), heterogeneous search max=9.38286e-05 (0.4804 alpha), proven bound=0.000195316 ok
+   strata sizes [1 4]  p_j [0.135037 0.170317]  p,q per stratum: [(np.float64(0.120471), np.float64(0.879529)), (np.float64(0.167056), np.float64(0.832944))]
+N=5 alpha=0.05: homogeneous max=0.0232641 (0.4653 alpha), heterogeneous search max=0.025 (0.5000 alpha), proven bound=0.0502538 ok
+   strata sizes [3 2]  p_j [0.916356 0.850594]  p,q per stratum: [(np.float64(0.478176), np.float64(0.521824)), (np.float64(0.478176), np.float64(0.521824))]
+N=10 alpha=7.629e-07: homogeneous max=3.6155e-07 (0.4739 alpha), heterogeneous search max=2.37126e-07 (0.3108 alpha), proven bound=7.6294e-07 ok
+   strata sizes [1 9]  p_j [0.539454 0.145131]  p,q per stratum: [(np.float64(0.352683), np.float64(0.647317)), (np.float64(0.130087), np.float64(0.869913))]
+N=10 alpha=0.0001953: homogeneous max=9.42543e-05 (0.4826 alpha), heterogeneous search max=9.76562e-05 (0.5000 alpha), proven bound=0.000195317 ok
+   strata sizes [10]  p_j [0.658825]  p,q per stratum: [(np.float64(0.397164), np.float64(0.602836))]
+N=10 alpha=0.05: homogeneous max=0.0249988 (0.5000 alpha), heterogeneous search max=0.025 (0.5000 alpha), proven bound=0.0502858 ok
+   strata sizes [9 1]  p_j [1.       0.564268]  p,q per stratum: [(np.float64(0.554984), np.float64(0.445016)), (np.float64(0.554984), np.float64(0.445016))]
+N=20 alpha=7.629e-07: homogeneous max=3.75644e-07 (0.4924 alpha), heterogeneous search max=3.8147e-07 (0.5000 alpha), proven bound=7.6294e-07 ok
+   strata sizes [ 3 17]  p_j [0.489574 0.675832]  p,q per stratum: [(np.float64(0.47761), np.float64(0.52239)), (np.float64(0.47761), np.float64(0.52239))]
+N=20 alpha=0.0001953: homogeneous max=9.76011e-05 (0.4997 alpha), heterogeneous search max=9.76562e-05 (0.5000 alpha), proven bound=0.000195317 ok
+   strata sizes [20]  p_j [0.999283]  p,q per stratum: [(np.float64(0.63021), np.float64(0.36979))]
+N=20 alpha=0.05: homogeneous max=0.0248147 (0.4963 alpha), heterogeneous search max=0.025 (0.5000 alpha), proven bound=0.0503018 ok
+   strata sizes [20]  p_j [0.998274]  p,q per stratum: [(np.float64(0.621073), np.float64(0.378927))]
+N=40 alpha=7.629e-07: homogeneous max=3.78281e-07 (0.4958 alpha), heterogeneous search max=3.8147e-07 (0.5000 alpha), proven bound=7.6294e-07 ok
+   strata sizes [40]  p_j [0.713136]  p,q per stratum: [(np.float64(0.691093), np.float64(0.308907))]
+N=40 alpha=0.0001953: homogeneous max=9.6387e-05 (0.4935 alpha), heterogeneous search max=9.76562e-05 (0.5000 alpha), proven bound=0.000195317 ok
+   strata sizes [40]  p_j [0.926334]  p,q per stratum: [(np.float64(0.660455), np.float64(0.339545))]
+N=40 alpha=0.05: homogeneous max=0.0246525 (0.4931 alpha), heterogeneous search max=0.025 (0.5000 alpha), proven bound=0.0503098 ok
+   strata sizes [40]  p_j [0.999265]  p,q per stratum: [(np.float64(0.534684), np.float64(0.465316))]
+N=60 alpha=7.629e-07: homogeneous max=3.76842e-07 (0.4939 alpha), heterogeneous search max=3.8147e-07 (0.5000 alpha), proven bound=7.6294e-07 ok
+   strata sizes [60]  p_j [0.662494]  p,q per stratum: [(np.float64(0.654165), np.float64(0.345835))]
+N=60 alpha=0.0001953: homogeneous max=9.64936e-05 (0.4940 alpha), heterogeneous search max=9.76562e-05 (0.5000 alpha), proven bound=0.000195317 ok
+   strata sizes [60]  p_j [0.855394]  p,q per stratum: [(np.float64(0.562116), np.float64(0.437884))]
+N=60 alpha=0.05: homogeneous max=0.0247823 (0.4956 alpha), heterogeneous search max=0.025 (0.5000 alpha), proven bound=0.0503125 ok
+   strata sizes [60]  p_j [0.665919]  p,q per stratum: [(np.float64(0.533127), np.float64(0.466873))]

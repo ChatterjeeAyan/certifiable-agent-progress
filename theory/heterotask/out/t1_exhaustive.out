@@ -1,0 +1,77 @@
+N=6 alpha=0.25 tuples=336 refined=50 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 1, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=6 alpha=0.1 tuples=336 refined=19 alpha*=0.0625 (k*=4) grid_max=0.0625 refined_max=0.0625 at (4, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=6 alpha=0.05 tuples=336 refined=10 alpha*=0.03125 (k*=5) grid_max=0.03125 refined_max=0.03125 at (5, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=6 alpha=0.02 tuples=336 refined=3 alpha*=0.015625 (k*=6) grid_max=0.015625 refined_max=0.015625 at (6, 0, 0, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=6 alpha=0.01 tuples=336 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=6 alpha=0.005 tuples=336 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=6 alpha=0.001 tuples=336 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=6 alpha=0.0001953 tuples=336 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=8 alpha=0.25 tuples=825 refined=161 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 4, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=8 alpha=0.1 tuples=825 refined=69 alpha*=0.0625 (k*=4) grid_max=0.0625 refined_max=0.0625 at (4, 1, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=8 alpha=0.05 tuples=825 refined=32 alpha*=0.03515625 (k*=8) grid_max=0.03515625 refined_max=0.03515625 at (8, 0, 0, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=8 alpha=0.02 tuples=825 refined=20 alpha*=0.015625 (k*=6) grid_max=0.015625 refined_max=0.015625 at (6, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=8 alpha=0.01 tuples=825 refined=10 alpha*=0.0078125 (k*=7) grid_max=0.0078125 refined_max=0.0078125 at (7, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=8 alpha=0.005 tuples=825 refined=3 alpha*=0.00390625 (k*=8) grid_max=0.00390625 refined_max=0.00390625 at (8, 0, 0, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=8 alpha=0.001 tuples=825 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=8 alpha=0.0001953 tuples=825 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=10 alpha=0.25 tuples=1716 refined=354 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 0, 5, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=10 alpha=0.1 tuples=1716 refined=85 alpha*=0.08984375 (k*=9) grid_max=0.08984375 refined_max=0.08984375 at (9, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=10 alpha=0.05 tuples=1716 refined=87 alpha*=0.03515625 (k*=8) grid_max=0.03515625 refined_max=0.03515625 at (8, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=10 alpha=0.02 tuples=1716 refined=54 alpha*=0.01953125 (k*=9) grid_max=0.01953125 refined_max=0.01953125 at (9, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=10 alpha=0.01 tuples=1716 refined=34 alpha*=0.0078125 (k*=7) grid_max=0.0078125 refined_max=0.0078125 at (7, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=10 alpha=0.005 tuples=1716 refined=20 alpha*=0.00390625 (k*=8) grid_max=0.00390625 refined_max=0.00390625 at (8, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=10 alpha=0.001 tuples=1716 refined=3 alpha*=0.0009765625 (k*=10) grid_max=0.0009765625 refined_max=0.0009765625 at (10, 0, 0, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=10 alpha=0.0001953 tuples=1716 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=12 alpha=0.25 tuples=3185 refined=673 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 0, 8, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=12 alpha=0.1 tuples=3185 refined=208 alpha*=0.08984375 (k*=9) grid_max=0.08984375 refined_max=0.08984375 at (9, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=12 alpha=0.05 tuples=3185 refined=201 alpha*=0.03515625 (k*=8) grid_max=0.03515625 refined_max=0.03515625 at (8, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=12 alpha=0.02 tuples=3185 refined=133 alpha*=0.01953125 (k*=9) grid_max=0.01953125 refined_max=0.01953125 at (9, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=12 alpha=0.01 tuples=3185 refined=81 alpha*=0.0078125 (k*=7) grid_max=0.0078125 refined_max=0.0078125 at (7, 3, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=12 alpha=0.005 tuples=3185 refined=55 alpha*=0.00390625 (k*=8) grid_max=0.00390625 refined_max=0.00390625 at (8, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=12 alpha=0.001 tuples=3185 refined=20 alpha*=0.0009765625 (k*=10) grid_max=0.0009765625 refined_max=0.0009765625 at (10, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=12 alpha=0.0001953 tuples=3185 refined=0 alpha*=0 (k*=0) grid_max=0 refined_max=0 at None (th,a,b)=None -> max<=alpha* 
+N=14 alpha=0.25 tuples=5440 refined=1191 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 2, 9, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=14 alpha=0.1 tuples=5440 refined=432 alpha*=0.08984375 (k*=9) grid_max=0.08984375 refined_max=0.08984375 at (9, 0, 4, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=14 alpha=0.05 tuples=5440 refined=186 alpha*=0.04614257812 (k*=13) grid_max=0.04614257812 refined_max=0.04614257813 at (13, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=14 alpha=0.02 tuples=5440 refined=271 alpha*=0.01953125 (k*=9) grid_max=0.01953125 refined_max=0.01953125 at (9, 1, 4, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=14 alpha=0.01 tuples=5440 refined=155 alpha*=0.0078125 (k*=7) grid_max=0.0078125 refined_max=0.0078125 at (7, 5, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=14 alpha=0.005 tuples=5440 refined=115 alpha*=0.00390625 (k*=8) grid_max=0.00390625 refined_max=0.00390625 at (8, 0, 5, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=14 alpha=0.001 tuples=5440 refined=57 alpha*=0.0009765625 (k*=10) grid_max=0.0009765625 refined_max=0.0009765625 at (10, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=14 alpha=0.0001953 tuples=5440 refined=10 alpha*=0.0001220703125 (k*=13) grid_max=0.0001220703125 refined_max=0.0001220703125 at (13, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.25 tuples=8721 refined=2002 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 0, 5, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.1 tuples=8721 refined=800 alpha*=0.08984375 (k*=9) grid_max=0.08984375 refined_max=0.08984375 at (9, 1, 4, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.05 tuples=8721 refined=371 alpha*=0.04614257812 (k*=13) grid_max=0.04614257812 refined_max=0.04614257813 at (13, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.02 tuples=8721 refined=495 alpha*=0.01953125 (k*=9) grid_max=0.01953125 refined_max=0.01953125 at (9, 0, 7, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.01 tuples=8721 refined=264 alpha*=0.0078125 (k*=7) grid_max=0.0078125 refined_max=0.0078125 at (7, 1, 7, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.005 tuples=8721 refined=215 alpha*=0.00390625 (k*=8) grid_max=0.00390625 refined_max=0.00390625 at (8, 5, 3, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.001 tuples=8721 refined=125 alpha*=0.0009765625 (k*=10) grid_max=0.0009765625 refined_max=0.0009765625 at (10, 1, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=16 alpha=0.0001953 tuples=8721 refined=34 alpha*=0.0001220703125 (k*=13) grid_max=0.0001220703125 refined_max=0.0001220703125 at (13, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.25 tuples=13300 refined=3229 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 3, 9, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.1 tuples=13300 refined=1374 alpha*=0.08984375 (k*=9) grid_max=0.08984375 refined_max=0.08984375 at (9, 2, 4, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.05 tuples=13300 refined=667 alpha*=0.0481262207 (k*=18) grid_max=0.0481262207 refined_max=0.0481262207 at (18, 0, 0, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.02 tuples=13300 refined=818 alpha*=0.01953125 (k*=9) grid_max=0.01953125 refined_max=0.01953125 at (9, 0, 7, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.01 tuples=13300 refined=427 alpha*=0.0078125 (k*=7) grid_max=0.0078125 refined_max=0.0078125 at (7, 1, 10, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.005 tuples=13300 refined=364 alpha*=0.00390625 (k*=8) grid_max=0.00390625 refined_max=0.00390625 at (8, 0, 10, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.001 tuples=13300 refined=230 alpha*=0.0009765625 (k*=10) grid_max=0.0009765625 refined_max=0.0009765625 at (10, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=18 alpha=0.0001953 tuples=13300 refined=63 alpha*=0.0001373291016 (k*=17) grid_max=0.0001373291016 refined_max=0.0001373291016 at (17, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.25 tuples=19481 refined=4992 alpha*=0.25 (k*=2) grid_max=0.25 refined_max=0.25 at (2, 2, 15, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.1 tuples=19481 refined=2253 alpha*=0.08984375 (k*=9) grid_max=0.08984375 refined_max=0.08984375 at (9, 1, 10, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.05 tuples=19481 refined=1132 alpha*=0.0481262207 (k*=18) grid_max=0.0481262207 refined_max=0.0481262207 at (18, 0, 2, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.02 tuples=19481 refined=1250 alpha*=0.01953125 (k*=9) grid_max=0.01953125 refined_max=0.01953125 at (9, 1, 10, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.01 tuples=19481 refined=387 alpha*=0.009605407715 (k*=19) grid_max=0.009605407715 refined_max=0.009605407715 at (19, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.02 tuples=19481 refined=1250 alpha*=0.01953125 (k*=9) grid_max=0.01953125 refined_max=0.01953125 at (9, 1, 10, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.001 tuples=19481 refined=369 alpha*=0.0009765625 (k*=10) grid_max=0.0009765625 refined_max=0.0009765625 at (10, 2, 4, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=20 alpha=0.0001953 tuples=19481 refined=128 alpha*=0.0001373291016 (k*=17) grid_max=0.0001373291016 refined_max=0.0001373291016 at (17, 0, 3, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=22 alpha=0.05 tuples=27600 refined=90 alpha*=0.0481262207 (k*=18) grid_max=0.0481262207 refined_max=0.0481262207 at (18, 0, 4, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=22 alpha=0.0001953 tuples=27600 refined=69 alpha*=0.0001373291016 (k*=17) grid_max=0.0001373291016 refined_max=0.0001373291016 at (17, 0, 3, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=24 alpha=0.01 tuples=38025 refined=185 alpha*=0.009605407715 (k*=19) grid_max=0.009605407715 refined_max=0.009605407715 at (19, 1, 4, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=24 alpha=0.0001953 tuples=38025 refined=105 alpha*=0.0001385807991 (k*=24) grid_max=0.0001385807991 refined_max=0.0001385807991 at (24, 0, 0, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=28 alpha=7.629e-07 tuples=67425 refined=33 alpha*=4.768371582e-07 (k*=21) grid_max=4.768371582e-07 refined_max=4.768371582e-07 at (21, 0, 3, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=28 alpha=0.0001953 tuples=67425 refined=81 alpha*=0.0001553744078 (k*=27) grid_max=0.0001553744078 refined_max=0.0001553744078 at (27, 0, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=32 alpha=7.629e-07 tuples=111265 refined=93 alpha*=4.768371582e-07 (k*=21) grid_max=4.768371582e-07 refined_max=4.768371582e-07 at (21, 3, 7, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=40 alpha=7.629e-07 tuples=40000 refined=7 alpha*=7.005874068e-07 (k*=33) grid_max=7.005874068e-07 refined_max=7.005874068e-07 at (33, 3, 3, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=40 alpha=0.05 tuples=40000 refined=187 alpha*=0.0494358748 (k*=37) grid_max=0.0494358748 refined_max=0.0494358748 at (37, 2, 1, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=60 alpha=7.629e-07 tuples=30000 refined=20 alpha*=7.005874068e-07 (k*=33) grid_max=7.005874068e-07 refined_max=7.005874068e-07 at (33, 2, 3, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=60 alpha=0.0001953 tuples=30000 refined=51 alpha*=0.0001940654515 (k*=44) grid_max=0.0001940654515 refined_max=0.0001940654515 at (44, 5, 10, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=60 alpha=0.05 tuples=30000 refined=157 alpha*=0.0494358748 (k*=37) grid_max=0.0494358748 refined_max=0.0494358748 at (37, 0, 11, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 
+N=40 alpha=7.629e-07 tuples=259161 refined=31 alpha*=7.005874068e-07 (k*=33) grid_max=7.005874068e-07 refined_max=7.005874068e-07 at (33, 0, 3, 0, 0) (th,a,b)=(0.5, 0.0, 0.0) -> max<=alpha* 

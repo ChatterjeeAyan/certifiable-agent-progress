@@ -1,0 +1,12 @@
+alpha=0.05 N= 2: one-sided miscoverage=2.5158234162e-02 (=1.00632937 a); T3 miscoverage=2.5158234162e-02 (=0.50316468 alpha); N(1-(1-a)^(1/N))=2.5158234187e-02
+alpha=0.05 N=10: one-sided miscoverage=2.5285785419e-02 (=1.01143142 a); T3 miscoverage=2.5285785419e-02 (=0.50571571 alpha); N(1-(1-a)^(1/N))=2.5285785445e-02
+alpha=0.05 N=40: one-sided miscoverage=2.5309797257e-02 (=1.01239189 a); T3 miscoverage=2.5309797257e-02 (=0.50619595 alpha); N(1-(1-a)^(1/N))=2.5309797282e-02
+alpha=0.05 N=60: one-sided miscoverage=2.5312467115e-02 (=1.01249868 a); T3 miscoverage=2.5312467115e-02 (=0.50624934 alpha); N(1-(1-a)^(1/N))=2.5312467141e-02
+alpha=0.0001953 N= 2: one-sided miscoverage=9.7658634205e-05 (=1.00002441 a); T3 miscoverage=9.7658634205e-05 (=0.50001221 alpha); N(1-(1-a)^(1/N))=9.7658634302e-05
+alpha=0.0001953 N=10: one-sided miscoverage=9.7660541702e-05 (=1.00004395 a); T3 miscoverage=9.7660541702e-05 (=0.50002197 alpha); N(1-(1-a)^(1/N))=9.7660541800e-05
+alpha=0.0001953 N=40: one-sided miscoverage=9.7660899364e-05 (=1.00004761 a); T3 miscoverage=9.7660899364e-05 (=0.50002380 alpha); N(1-(1-a)^(1/N))=9.7660899461e-05
+alpha=0.0001953 N=60: one-sided miscoverage=9.7660939104e-05 (=1.00004802 a); T3 miscoverage=9.7660939104e-05 (=0.50002401 alpha); N(1-(1-a)^(1/N))=9.7660939201e-05
+alpha=7.629e-07 N= 2: one-sided miscoverage=3.8146976256e-07 (=1.00000009 a); T3 miscoverage=3.8146976256e-07 (=0.50000005 alpha); N(1-(1-a)^(1/N))=3.8146976294e-07
+alpha=7.629e-07 N=10: one-sided miscoverage=3.8146979166e-07 (=1.00000017 a); T3 miscoverage=3.8146979166e-07 (=0.50000009 alpha); N(1-(1-a)^(1/N))=3.8146979205e-07
+alpha=7.629e-07 N=40: one-sided miscoverage=3.8146979712e-07 (=1.00000018 a); T3 miscoverage=0.0000000000e+00 (=0.00000000 alpha); N(1-(1-a)^(1/N))=3.8146979750e-07
+alpha=7.629e-07 N=60: one-sided miscoverage=3.8146979773e-07 (=1.00000019 a); T3 miscoverage=0.0000000000e+00 (=0.00000000 alpha); N(1-(1-a)^(1/N))=3.8146979811e-07

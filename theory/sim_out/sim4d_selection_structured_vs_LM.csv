@@ -1,0 +1,6 @@
+gain_scale,true_gain_best,full_structured_3.585_power,full_structured_3.585_certifies_other_config_only,full_LM_text_331_power,full_LM_text_331_certifies_other_config_only,holdout_select_best_rate,holdout_power
+0.5,0.013,0.19315,0.002,0.0,0.0,0.58855,0.08505
+0.75,0.020499999999999997,0.56725,0.01485,0.0,0.0,0.68525,0.28575
+1.0,0.027999999999999997,0.85145,0.02215,0.0,0.0,0.76265,0.52705
+1.5,0.043,0.99595,0.00595,0.0,0.0,0.86395,0.8238
+2.0,0.057999999999999996,1.0,0.0002,0.0,0.0,0.9232,0.93505

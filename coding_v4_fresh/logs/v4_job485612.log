@@ -1,0 +1,9 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.126.20
+start 2026-12-07T07:25:36Z args: price-struct
+2026-12-07 07:25:52 UTC priced 16 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 07:25:52 UTC structured prices Qwen2.5-7B-Instruct meta: repair_vis_r0=45.8, repair_vis_r1=353.1, repair_vis_r2=336.4, repair_vis_r3=338.5, repair_self_r0=45.8, repair_self_r1=448.4, repair_self_r2=437.7, repair_self_r3=437.0, resample_vis_r0=45.8, resample_vis_r1=375.5, resample_vis_r2=371.5, resample_vis_r3=372.3, resample_self_r0=45.8, resample_self_r1=478.1, resample_self_r2=472.4, resample_self_r3=470.0
+2026-12-07 07:26:28 UTC priced 16 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 07:26:28 UTC structured prices Qwen2.5-32B-Instruct meta: repair_vis_r0=71.3, repair_vis_r1=305.9, repair_vis_r2=300.7, repair_vis_r3=300.5, repair_self_r0=71.3, repair_self_r1=441.8, repair_self_r2=434.0, repair_self_r3=434.1, resample_vis_r0=71.3, resample_vis_r1=327.2, resample_vis_r2=323.5, resample_vis_r3=325.4, resample_self_r0=71.3, resample_self_r1=463.0, resample_self_r2=460.5, resample_self_r3=463.4
+2026-12-07 07:26:44 UTC priced 16 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 07:26:44 UTC structured prices Qwen2.5-7B-Instruct menu: repair_vis_r0=35.6, repair_vis_r1=136.8, repair_vis_r2=136.3, repair_vis_r3=136.4, repair_self_r0=35.6, repair_self_r1=250.0, repair_self_r2=249.0, repair_self_r3=247.6, resample_vis_r0=35.6, resample_vis_r1=136.3, resample_vis_r2=132.6, resample_vis_r3=134.4, resample_self_r0=35.6, resample_self_r1=256.8, resample_self_r2=248.5, resample_self_r3=249.7
+end 2026-12-07T07:26:47Z

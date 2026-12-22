@@ -1,0 +1,15 @@
+subs ok 173 attempts values {'1': 88, '2+': 82, '2': 2}
+
+all: 173 submissions, 33 records (32 steps); first 20231010_rag_claude2 0.044 -> last 20251205_sonar-foundation-agent_claude-opus-4-5 0.792; n10=374 n01=0
+  b= 14.9: discordant-pair L = 62.0 points
+  b= 15.0: discordant-pair L = 61.9 points
+  b= 64.0: discordant-pair L = 45.0 points
+  b=100.0: discordant-pair L = 35.3 points
+  size bound positive up to 274.5 bits; clean-win evidence 374 bits -> sign certified up to 369.7 bits
+
+single-attempt: 88 submissions, 13 records (12 steps); first 20231010_rag_claude2 0.044 -> last 20251205_sonar-foundation-agent_claude-opus-4-5 0.792; n10=374 n01=0
+  b= 12.9: discordant-pair L = 62.8 points
+  b= 15.0: discordant-pair L = 61.9 points
+  b= 64.0: discordant-pair L = 45.0 points
+  b=100.0: discordant-pair L = 35.3 points
+  size bound positive up to 274.5 bits; clean-win evidence 374 bits -> sign certified up to 369.7 bits

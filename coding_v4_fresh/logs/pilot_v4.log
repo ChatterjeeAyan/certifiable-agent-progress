@@ -1,0 +1,106 @@
+2026-12-07 05:55:00 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] round 0: x0 + self-tests for 20 tasks
+2026-12-07 05:57:03 UTC server up: Qwen2.5-Coder-7B-Instruct in 120s (port 49945)
+2026-12-07 05:57:12 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=40 9s out_tok=7069 total_sent=40 errors=0 overflow=0
+2026-12-07 05:57:27 UTC EVAL FAILED visible Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 285, in <module>
+    res = list(pool.imap(fn, jobs, chunksize=1))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 258, in visible_one
+    tk = tasks()[job["task_id"]]
+         ~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'LCB/atcoder/abc369_g'
+
+2026-12-07 05:57:27 UTC FAILED RuntimeError('Traceback (most recent call last):\n  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 285, in <module>\n    res = list(pool.imap(fn, jobs, chunksize=1))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 873, in next\n    raise value\n  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 125, in worker\n    result = (True, func(*args, **kwds))\n                    ^^^^^^^^^^^^^^^^^^^\n  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 258, in visible_one\n    tk = tasks()[job["task_id"]]\n         ~~~~~~~^^^^^^^^^^^^^^^^\nKeyError: \'LCB/atcoder/abc369_g\'\n') Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 498, in main
+    tree = structured_tree(model, 99, ids, "pilot")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 253, in structured_tree
+    _evaluate_new(tree, [(t, c, 0) for t in tids for c in CHAINS])
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 286, in _evaluate_new
+    ev = eval_tests(items_v + items_s)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 205, in eval_tests
+    _run_eval("visible", jobs, _EV, EVAL_VIS)
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 190, in _run_eval
+    log("EVAL FAILED", cmd, p.stderr[-800:]); raise RuntimeError(p.stderr[-800:])
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 285, in <module>
+    res = list(pool.imap(fn, jobs, chunksize=1))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 258, in visible_one
+    tk = tasks()[job["task_id"]]
+         ~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'LCB/atcoder/abc369_g'
+
+
+2026-12-07 05:57:27 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 05:57:49 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] round 0: x0 + self-tests for 20 tasks
+2026-12-07 05:58:18 UTC eval visible n=40 29s
+2026-12-07 05:58:18 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] round 1: 51 requests
+2026-12-07 05:59:11 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 34361)
+2026-12-07 05:59:19 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=51 8s out_tok=11898 total_sent=51 errors=0 overflow=0
+2026-12-07 06:00:09 UTC eval visible n=80 49s
+2026-12-07 06:00:09 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] round 2: 48 requests
+2026-12-07 06:00:17 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=48 8s out_tok=11690 total_sent=99 errors=0 overflow=0
+2026-12-07 06:01:00 UTC eval visible n=64 43s
+2026-12-07 06:01:00 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] round 3: 48 requests
+2026-12-07 06:01:08 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=48 8s out_tok=11274 total_sent=147 errors=0 overflow=0
+2026-12-07 06:01:37 UTC eval visible n=56 29s
+2026-12-07 06:01:49 UTC eval hidden n=31 12s
+2026-12-07 06:01:49 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] compute-matched samples: 80 requests
+2026-12-07 06:01:58 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=80 8s out_tok=16947 total_sent=227 errors=0 overflow=0
+2026-12-07 06:02:12 UTC eval visible n=79 15s
+2026-12-07 06:02:30 UTC eval hidden n=79 18s
+2026-12-07 06:02:30 UTC PILOT 7B: 20 tasks, 282s, default passes 5, calls={'sent': 227, 'errors': 0, 'overflow': 0}
+2026-12-07 06:02:31 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 06:03:18 UTC [vllm:Qwen2.5-Coder-14B-Instruct s99 pilot] round 0: x0 + self-tests for 20 tasks
+2026-12-07 06:05:26 UTC server up: Qwen2.5-Coder-14B-Instruct in 125s (port 60167)
+2026-12-07 06:05:46 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=40 20s out_tok=12466 total_sent=40 errors=0 overflow=0
+2026-12-07 06:06:29 UTC eval visible n=37 44s
+2026-12-07 06:06:29 UTC [vllm:Qwen2.5-Coder-14B-Instruct s99 pilot] round 1: 49 requests
+2026-12-07 06:06:54 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=49 25s out_tok=23788 total_sent=89 errors=0 overflow=0
+2026-12-07 06:07:06 UTC eval visible n=79 12s
+2026-12-07 06:07:06 UTC [vllm:Qwen2.5-Coder-14B-Instruct s99 pilot] round 2: 49 requests
+2026-12-07 06:07:36 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=49 30s out_tok=26994 total_sent=138 errors=0 overflow=0
+2026-12-07 06:08:02 UTC eval visible n=76 26s
+2026-12-07 06:08:02 UTC [vllm:Qwen2.5-Coder-14B-Instruct s99 pilot] round 3: 49 requests
+2026-12-07 06:08:33 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=49 31s out_tok=23734 total_sent=187 errors=0 overflow=0
+2026-12-07 06:09:17 UTC eval visible n=71 44s
+2026-12-07 06:09:32 UTC eval hidden n=33 14s
+2026-12-07 06:09:32 UTC [vllm:Qwen2.5-Coder-14B-Instruct s99 pilot] compute-matched samples: 80 requests
+2026-12-07 06:09:57 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=80 26s out_tok=34304 total_sent=267 errors=0 overflow=0
+2026-12-07 06:10:12 UTC eval visible n=78 15s
+2026-12-07 06:10:30 UTC eval hidden n=78 18s
+2026-12-07 06:10:30 UTC PILOT 14B: 20 tasks, 432s, default passes 6, calls={'sent': 267, 'errors': 0, 'overflow': 0}
+2026-12-07 06:10:31 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 06:23:56 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 0: x0 + self-tests for 20 tasks
+2026-12-07 06:26:29 UTC server up: Qwen2.5-Coder-32B-Instruct in 150s (port 58099)
+2026-12-07 06:27:21 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=40 52s out_tok=10658 total_sent=40 errors=0 overflow=0
+2026-12-07 06:27:33 UTC eval visible n=38 12s
+2026-12-07 06:27:33 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 1: 43 requests
+2026-12-07 06:28:27 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=43 54s out_tok=22380 total_sent=83 errors=0 overflow=0
+2026-12-07 06:28:39 UTC eval visible n=77 12s
+2026-12-07 06:28:39 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 2: 41 requests
+2026-12-07 06:30:33 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=41 114s out_tok=29701 total_sent=124 errors=0 overflow=0
+2026-12-07 06:30:45 UTC eval visible n=66 12s
+2026-12-07 06:30:45 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 3: 41 requests
+2026-12-07 06:33:42 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=41 177s out_tok=31363 total_sent=165 errors=0 overflow=0
+2026-12-07 06:33:43 UTC eval visible n=54 1s
+2026-12-07 06:33:57 UTC eval hidden n=34 14s
+2026-12-07 06:33:57 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] compute-matched samples: 80 requests
+2026-12-07 06:34:49 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=80 52s out_tok=29098 total_sent=245 errors=0 overflow=0
+2026-12-07 06:35:04 UTC eval visible n=74 14s
+2026-12-07 06:35:24 UTC eval hidden n=76 20s
+2026-12-07 06:35:24 UTC PILOT 32B: 20 tasks, 688s, default passes 8, calls={'sent': 245, 'errors': 0, 'overflow': 0}
+2026-12-07 06:35:24 UTC server stopped: Qwen2.5-Coder-32B-Instruct

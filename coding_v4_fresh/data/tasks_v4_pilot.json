@@ -1,0 +1,606 @@
+[
+{
+"task_id": "LCB/atcoder/abc370_c",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "medium",
+"contest_id": "abc370",
+"contest_date": "2024-09-07",
+"title": "Word Ladder",
+"question": "You are given two strings S and T consisting of lowercase English letters. Here, S and T have equal lengths.\nLet X be an empty array, and repeat the following operation until S equals T:\n\n- Change one character in S, and append S to the end of X.\n\nFind the array of strings X with the minimum number of elements obtained in this way. If there are multiple such arrays with the minimum number of elements, find the lexicographically smallest one among them.\n What is lexicographical order on arrays of strings?\nA string S = S_1 S_2 \\ldots S_N of length N is lexicographically smaller than a string T = T_1 T_2 \\ldots T_N of length N if there exists an integer 1 \\leq i \\leq N such that both of the following are satisfied:\n\n-  S_1 S_2 \\ldots S_{i-1} = T_1 T_2 \\ldots T_{i-1}\n-  S_i comes earlier than T_i in alphabetical order.\n\nAn array of strings X = (X_1,X_2,\\ldots,X_M) with M elements is lexicographically smaller than an array of strings Y = (Y_1,Y_2,\\ldots,Y_M) with M elements if there exists an integer 1 \\leq j \\leq M such that both of the following are satisfied:\n\n-  (X_1,X_2,\\ldots,X_{j-1}) = (Y_1,Y_2,\\ldots,Y_{j-1})\n-  X_j is lexicographically smaller than Y_j.\n\nInput\n\nThe input is given from Standard Input in the following format:\nS\r\nT\n\nOutput\n\nLet M be the number of elements in the desired array. Print M + 1 lines.\nThe first line should contain the value of M.\nThe i + 1-th line (1 \\leq i \\leq M) should contain the i-th element of the array.\n\nConstraints\n\n\n- S and T are strings consisting of lowercase English letters with length between 1 and 100, inclusive.\n- The lengths of S and T are equal.\n\nSample Input 1\n\nadbe\r\nbcbc\n\nSample Output 1\n\n3\r\nacbe\r\nacbc\r\nbcbc\r\n\nInitially, S = adbe.\nWe can obtain X = ( acbe , acbc , bcbc ) by performing the following operations:\n\n- \r\nChange S to acbe and append acbe to the end of X.\n\n- \r\nChange S to acbc and append acbc to the end of X.\n\n- \r\nChange S to bcbc and append bcbc to the end of X.\n\nSample Input 2\n\nabcde\r\nabcde\n\nSample Output 2\n\n0\n\nSample Input 3\n\nafwgebrw\r\noarbrenq\n\nSample Output 3\n\n8\r\naawgebrw\r\naargebrw\r\naarbebrw\r\naarbebnw\r\naarbebnq\r\naarbeenq\r\naarbrenq\r\noarbrenq",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "adbe\nbcbc\n",
+"output": "3\nacbe\nacbc\nbcbc\n"
+},
+{
+"input": "abcde\nabcde\n",
+"output": "0\n"
+},
+{
+"input": "afwgebrw\noarbrenq\n",
+"output": "8\naawgebrw\naargebrw\naarbebrw\naarbebnw\naarbebnq\naarbeenq\naarbrenq\noarbrenq\n"
+}
+],
+"family_topic": "atcoder/medium",
+"family_fine": "abc370",
+"hidden_sha": "6a796eb6305d7118655a290a9bac31ac15adb3af895cf47eb4a984dc2c37de30",
+"n_private": 18,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc369_g",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "hard",
+"contest_id": "abc369",
+"contest_date": "2024-08-31",
+"title": "As far as possible",
+"question": "You are given a tree with N vertices.\r\nThe vertices are numbered 1, 2, \\ldots, N.\r\nThe i-th edge (1\\leq i\\leq N-1) connects vertices U_i and V_i, with a length of L_i.\nFor each K=1,2,\\ldots, N, solve the following problem.\n\nTakahashi and Aoki play a game. The game proceeds as follows.\n\n- First, Aoki specifies K distinct vertices on the tree.\n- Then, Takahashi constructs a walk that starts and ends at vertex 1, and passes through all the vertices specified by Aoki.\n\nThe score is defined as the length of the walk constructed by Takahashi. Takahashi wants to minimize the score, while Aoki wants to maximize it.\r\nFind the score when both players play optimally.\n\n\nDefinition of a walk\r\n    A walk on an undirected graph (possibly a tree) is a sequence of k vertices and k-1 edges v_1,e_1,v_2,\\ldots,v_{k-1},e_{k-1},v_k (where k is a positive integer)\r\n    such that edge e_i connects vertices v_i and v_{i+1}. The same vertex or edge can appear multiple times in the sequence.  \r\n    A walk is said to pass through vertex x if there exists at least one i (1\\leq i\\leq k) such that v_i=x. (There can be multiple such i.)  \r\n    The walk is said to start and end at v_1 and v_k, respectively, and the length of the walk is the sum of the lengths of e_1, e_2, \\ldots, e_{k-1}.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\r\nU_1 V_1 L_1\r\nU_2 V_2 L_2\r\n\\vdots\r\nU_{N-1} V_{N-1} L_{N-1}\n\nOutput\n\nPrint N lines.\r\nThe i-th line (1\\leq i\\leq N) should contain the answer to the problem for K=i.\n\nConstraints\n\n\n- 2\\leq N\\leq 2\\times 10^5\n- 1\\leq U_i<V_i\\leq N\n- 1\\leq L_i\\leq 10^9\n- All input values are integers.\n- The given graph is a tree.\n\nSample Input 1\n\n5\r\n1 2 3\r\n2 3 5\r\n2 4 2\r\n1 5 3\n\nSample Output 1\n\n16\r\n22\r\n26\r\n26\r\n26\r\n\nFor K=1, Aoki's optimal move is to specify vertex 3, and Takahashi's optimal move is to construct a path vertex 1 \\to vertex 2 \\to vertex 3 \\to vertex 2 \\to vertex 1, resulting in a score of 16.\nFor K=2, Aoki's optimal move is to specify vertices 3 and 5, and Takahashi's optimal move is to construct a path such as vertex 1 \\to vertex 5 \\to vertex 1 \\to vertex 2 \\to vertex 3 \\to vertex 2 \\to vertex 1, resulting in a score of 22.\nFor K\\geq 3, the score when both players play optimally is 26.\n\nSample Input 2\n\n3\r\n1 2 1000000000\r\n2 3 1000000000\n\nSample Output 2\n\n4000000000\r\n4000000000\r\n4000000000\r\n\nBeware that the answer may not fit in a 32-bit integer.",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "5\n1 2 3\n2 3 5\n2 4 2\n1 5 3\n",
+"output": "16\n22\n26\n26\n26\n"
+},
+{
+"input": "3\n1 2 1000000000\n2 3 1000000000\n",
+"output": "4000000000\n4000000000\n4000000000\n"
+}
+],
+"family_topic": "atcoder/hard",
+"family_fine": "abc369",
+"hidden_sha": "eeb764a5435c13d4538b6dd356d4dddbdae41ff6c7f6b5f58ea8b4e74205e773",
+"n_private": 25,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc368_c",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "medium",
+"contest_id": "abc368",
+"contest_date": "2024-08-24",
+"title": "Triple Attack",
+"question": "You are playing a game.\nThere are N enemies lined up in a row, and the i-th enemy from the front has a health of H_i.\nYou will repeat the following action until the healths of all enemies become 0 or less, using a variable T initialized to 0.\n\n- Increase T by 1. Then, attack the frontmost enemy with health 1 or more. If T is a multiple of 3, the enemy's health decreases by 3; otherwise, it decreases by 1.\n\nFind the value of T when the healths of all enemies become 0 or less.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\r\nH_1 H_2 \\ldots H_N\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 1 \\leq N \\leq 2\\times 10^5\n- 1 \\leq H_i \\leq 10^9\n- All input values are integers.\n\nSample Input 1\n\n3\r\n6 2 2\n\nSample Output 1\n\n8\r\n\nThe actions are performed as follows:\n\n- T becomes 1. Attack the 1st enemy, and its health becomes 6-1=5.\n- T becomes 2. Attack the 1st enemy, and its health becomes 5-1=4.\n- T becomes 3. Attack the 1st enemy, and its health becomes 4-3=1.\n- T becomes 4. Attack the 1st enemy, and its health becomes 1-1=0.\n- T becomes 5. Attack the 2nd enemy, and its health becomes 2-1=1.\n- T becomes 6. Attack the 2nd enemy, and its health becomes 1-3=-2.\n- T becomes 7. Attack the 3rd enemy, and its health becomes 2-1=1.\n- T becomes 8. Attack the 3rd enemy, and its health becomes 1-1=0.\n\nSample Input 2\n\n9\r\n1 12 123 1234 12345 123456 1234567 12345678 123456789\n\nSample Output 2\n\n82304529\n\nSample Input 3\n\n5\r\n1000000000 1000000000 1000000000 1000000000 1000000000\n\nSample Output 3\n\n3000000000\r\n\nBeware of integer overflow.",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "3\n6 2 2\n",
+"output": "8\n"
+},
+{
+"input": "9\n1 12 123 1234 12345 123456 1234567 12345678 123456789\n",
+"output": "82304529\n"
+},
+{
+"input": "5\n1000000000 1000000000 1000000000 1000000000 1000000000\n",
+"output": "3000000000\n"
+}
+],
+"family_topic": "atcoder/medium",
+"family_fine": "abc368",
+"hidden_sha": "762335106b15d81e7fe49022926f86656375051244cce0b877e98ee879fd5f8e",
+"n_private": 18,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc367_d",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "medium",
+"contest_id": "abc367",
+"contest_date": "2024-08-17",
+"title": "Pedometer",
+"question": "There are N rest areas around a lake.\r\nThe rest areas are numbered 1, 2, ..., N in clockwise order.\r\nIt takes A_i steps to walk clockwise from rest area i to rest area i+1 (where rest area N+1 refers to rest area 1).\r\nThe minimum number of steps required to walk clockwise from rest area s to rest area t (s \\neq t) is a multiple of M.\r\nFind the number of possible pairs (s,t).\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M\r\nA_1 A_2 \\dots A_N\n\nOutput\n\nPrint the answer as an integer.\n\nConstraints\n\n\n- All input values are integers\n- 2 \\le N \\le 2 \\times 10^5\n- 1 \\le A_i \\le 10^9\n- 1 \\le M \\le 10^6\n\nSample Input 1\n\n4 3\r\n2 1 4 3\n\nSample Output 1\n\n4\r\n\n\n- The minimum number of steps to walk clockwise from rest area 1 to rest area 2 is 2, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 1 to rest area 3 is 3, which is a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 1 to rest area 4 is 7, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 2 to rest area 3 is 1, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 2 to rest area 4 is 5, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 2 to rest area 1 is 8, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 3 to rest area 4 is 4, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 3 to rest area 1 is 7, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 3 to rest area 2 is 9, which is a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 4 to rest area 1 is 3, which is a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 4 to rest area 2 is 5, which is not a multiple of 3.\n- The minimum number of steps to walk clockwise from rest area 4 to rest area 3 is 6, which is a multiple of 3.\n\nTherefore, there are four possible pairs (s,t).\n\nSample Input 2\n\n2 1000000\r\n1 1\n\nSample Output 2\n\n0\n\nSample Input 3\n\n9 5\r\n9 9 8 2 4 4 3 5 3\n\nSample Output 3\n\n11",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "4 3\n2 1 4 3\n",
+"output": "4\n"
+},
+{
+"input": "2 1000000\n1 1\n",
+"output": "0\n"
+},
+{
+"input": "9 5\n9 9 8 2 4 4 3 5 3\n",
+"output": "11\n"
+}
+],
+"family_topic": "atcoder/medium",
+"family_fine": "abc367",
+"hidden_sha": "76970c24d243a996ca4ffc327fd01dde038ed9bd85a5e4e1b4c7b700aaf91903",
+"n_private": 25,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc366_f",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "hard",
+"contest_id": "abc366",
+"contest_date": "2024-08-10",
+"title": "Maximum Composition",
+"question": "You are given N linear functions f_1, f_2, \\ldots, f_N, where f_i(x) = A_i x + B_i.\nFind the maximum possible value of f_{p_1}(f_{p_2}(\\ldots f_{p_K}(1) \\ldots )) for a sequence p = (p_1, p_2, \\ldots, p_K) of K distinct integers between 1 and N, inclusive.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN K\nA_1 B_1\nA_2 B_2\n\\vdots\nA_N B_N\n\nOutput\n\nPrint the answer as an integer.\n\nConstraints\n\n\n- 1 \\leq N \\leq 2 \\times 10^{5}\n- 1 \\leq K \\leq \\text{min}(N,10)\n- 1 \\leq A_i, B_i \\leq 50 (1 \\leq i \\leq N)\n- All input values are integers.\n\nSample Input 1\n\n3 2\n2 3\n1 5\n4 2\n\nSample Output 1\n\n26\n\nHere are all possible p and the corresponding values of f_{p_1}(f_{p_2}(1)):\n\n- p= ( 1,2 ) : f_1(f_2(1))=15\n- p= ( 1,3 ) : f_1(f_3(1))=15\n- p= ( 2,1 ) : f_2(f_1(1))=10\n- p= ( 2,3 ) : f_2(f_3(1))=11\n- p= ( 3,1 ) : f_3(f_1(1))=22\n- p= ( 3,2 ) : f_3(f_2(1))=26\n\nTherefore, print 26.\n\nSample Input 2\n\n10 3\n48 40\n34 22\n24 37\n45 40\n48 31\n49 44\n45 40\n44 6\n35 22\n39 28\n\nSample Output 2\n\n216223",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "3 2\n2 3\n1 5\n4 2\n",
+"output": "26\n"
+},
+{
+"input": "10 3\n48 40\n34 22\n24 37\n45 40\n48 31\n49 44\n45 40\n44 6\n35 22\n39 28\n",
+"output": "216223\n"
+}
+],
+"family_topic": "atcoder/hard",
+"family_fine": "abc366",
+"hidden_sha": "0ac064184ca3062f48bc7ba5b12fff5cf6f79942f865383bdbd40e90cb3b2a1b",
+"n_private": 25,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/arc181_c",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "hard",
+"contest_id": "arc181",
+"contest_date": "2024-08-04",
+"title": "Row and Column Order",
+"question": "You are given two permutations P=(P_1,P_2,\\dots,P_N) and Q=(Q_1,Q_2,\\dots,Q_N) of (1,2,\\dots,N).\nWrite one of the characters 0 and 1 in each cell of an N-by-N grid so that all of the following conditions are satisfied:\n\n- Let S_i be the string obtained by concatenating the characters in the i-th row from the 1-st to the N-th column. Then, S_{P_1} < S_{P_2} < \\dots < S_{P_N} in lexicographical order.\n- Let T_i be the string obtained by concatenating the characters in the i-th column from the 1-st to the N-th row. Then, T_{Q_1} < T_{Q_2} < \\dots < T_{Q_N} in lexicographical order.\n\nIt can be proved that for any P and Q, there is at least one way to write the characters that satisfies all the conditions.\n What does \"X < Y in lexicographical order\" mean?\nFor strings X=X_1X_2\\dots X_{|X|} and Y = Y_1Y_2\\dots Y_{|Y|}, \"X < Y in lexicographical order\" means that 1. or 2. below holds.\r\nHere, |X| and |Y| denote the lengths of X and Y, respectively.\n\n-  |X| \\lt |Y| and X_1X_2\\ldots X_{|X|} = Y_1Y_2\\ldots Y_{|X|}. \n-  There exists an integer 1 \\leq i \\leq \\min\\lbrace |X|, |Y| \\rbrace such that both of the following are true:\r\n\n-  X_1X_2\\ldots X_{i-1} = Y_1Y_2\\ldots Y_{i-1}\n-  X_i is less than Y_i.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\r\nP_1 P_2 \\dots P_N\r\nQ_1 Q_2 \\dots Q_N\n\nOutput\n\nPrint a way to fill the grid that satisfies the conditions in the following format, where A_{ij} is the character written at the i-th row and j-th column:\nA_{11}A_{12}\\dots A_{1N}\r\n\\vdots\r\nA_{N1}A_{N2}\\dots A_{NN}\r\n\nIf there are multiple ways to satisfy the conditions, any of them will be accepted.\n\nConstraints\n\n\n- 2 \\leq N \\leq 500\n- P and Q are permutations of (1,2,\\dots,N).\n- All input values are integers.\n\nSample Input 1\n\n3\r\n1 2 3\r\n2 1 3\n\nSample Output 1\n\n001\r\n101\r\n110\r\n\nIn this sample, S_1=001, S_2=101, S_3=110, and T_1=011, T_2=001, T_3=110. Therefore, S_1 < S_2 < S_3 and T_2 < T_1 < T_3 hold, satisfying the conditions.\n\nSample Input 2\n\n15\r\n8 15 10 2 4 3 1 13 5 12 9 6 14 11 7\r\n4 1 5 14 3 12 13 7 11 8 6 2 9 15 10\n\nSample Output 2\n\n010001111110101\r\n001000000101001\r\n010001001100010\r\n010000011110010\r\n010011101101101\r\n100101110100000\r\n111100011001000\r\n000001001100000\r\n100011011000101\r\n000111101011110\r\n101010101010101\r\n011010101011110\r\n010011000010011\r\n100110010110101\r\n000101101100100",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "3\n1 2 3\n2 1 3\n",
+"output": "001\n101\n110\n"
+},
+{
+"input": "15\n8 15 10 2 4 3 1 13 5 12 9 6 14 11 7\n4 1 5 14 3 12 13 7 11 8 6 2 9 15 10\n",
+"output": "010001111110101\n001000000101001\n010001001100010\n010000011110010\n010011101101101\n100101110100000\n111100011001000\n000001001100000\n100011011000101\n000111101011110\n101010101010101\n011010101011110\n010011000010011\n100110010110101\n000101101100100\n"
+}
+],
+"family_topic": "atcoder/hard",
+"family_fine": "arc181",
+"hidden_sha": "81f628f21b13889b0d308c51640b4abef948ff2a96a5f24ec40c3c0a77d98822",
+"n_private": 25,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc372_a",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "easy",
+"contest_id": "abc372",
+"contest_date": "2024-09-21",
+"title": "delete .",
+"question": "You are given a string S consisting of lowercase English letters and ..\r\nFind the string obtained by removing all . from S.\n\nInput\n\nThe input is given from Standard Input in the following format:\nS\n\nOutput\n\nPrint the string obtained by removing all . from S.\n\nConstraints\n\n\n- S is a string of length between 1 and 100, inclusive, consisting of lowercase English letters and ..\n\nSample Input 1\n\n.v.\n\nSample Output 1\n\nv\r\n\nRemoving all . from .v. yields v, so print v.\n\nSample Input 2\n\nchokudai\n\nSample Output 2\n\nchokudai\r\n\nThere are cases where S does not contain ..\n\nSample Input 3\n\n...\n\nSample Output 3\n\n\r\n\r\n\nThere are also cases where all characters in S are ..",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": ".v.\n",
+"output": "v\n"
+},
+{
+"input": "chokudai\n",
+"output": "chokudai\n"
+},
+{
+"input": "...\n",
+"output": "\n"
+}
+],
+"family_topic": "atcoder/easy",
+"family_fine": "abc372",
+"hidden_sha": "99762a38c48ea4993e2df53504ce5971818fe46bac7100ca3b5028cfafe67561",
+"n_private": 16,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/arc183_b",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "hard",
+"contest_id": "arc183",
+"contest_date": "2024-08-25",
+"title": "Near Assignment",
+"question": "You are given integer sequences of length N: A=(A_1,A_2,\\cdots,A_N) and B=(B_1,B_2,\\cdots,B_N), and an integer K.\nYou can perform the following operation zero or more times.\n\n- Choose integers i and j (1 \\leq i,j \\leq N).\r\nHere, |i-j| \\leq K must hold.\r\nThen, change the value of A_i to A_j.\n\nDetermine whether it is possible to make A identical to B.\nThere are T test cases for each input.\n\nInput\n\nThe input is given from Standard Input in the following format:\nT\r\ncase_1\r\ncase_2\r\n\\vdots\r\ncase_T\r\n\nEach test case is given in the following format:\nN K\r\nA_1 A_2 \\cdots A_N\r\nB_1 B_2 \\cdots B_N\n\nOutput\n\nFor each test case, print Yes if it is possible to make A identical to B, and No otherwise.\n\nConstraints\n\n\n- 1 \\leq T \\leq 125000\n- 1 \\leq K < N \\leq 250000\n- 1 \\leq A_i,B_i \\leq N\n- The sum of N across all test cases in each input is at most 250000.\n- All input values are integers.\n\nSample Input 1\n\n4\r\n3 1\r\n1 1 2\r\n1 2 2\r\n5 4\r\n2 4 5 1 3\r\n2 1 3 2 2\r\n13 1\r\n3 1 3 3 5 3 3 4 2 2 2 5 1\r\n5 3 3 3 4 2 2 2 2 5 5 1 3\r\n20 14\r\n10 6 6 19 13 16 15 15 2 10 2 16 9 12 2 6 13 5 5 9\r\n5 9 6 2 10 19 16 15 13 12 10 2 9 6 5 16 19 12 15 13\n\nSample Output 1\n\nYes\r\nYes\r\nNo\r\nYes\r\n\nConsider the first test case.\r\nIf we operate with i=2 and j=3, the value of A_2 will be changed to A_3=2, resulting in A=(1,2,2).",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "4\n3 1\n1 1 2\n1 2 2\n5 4\n2 4 5 1 3\n2 1 3 2 2\n13 1\n3 1 3 3 5 3 3 4 2 2 2 5 1\n5 3 3 3 4 2 2 2 2 5 5 1 3\n20 14\n10 6 6 19 13 16 15 15 2 10 2 16 9 12 2 6 13 5 5 9\n5 9 6 2 10 19 16 15 13 12 10 2 9 6 5 16 19 12 15 13\n",
+"output": "Yes\nYes\nNo\nYes\n"
+}
+],
+"family_topic": "atcoder/hard",
+"family_fine": "arc183",
+"hidden_sha": "090c5bcd5289628391b1739fdec009498a9c41d9c8c838a694452bf7a4acf38d",
+"n_private": 25,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc373_b",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "easy",
+"contest_id": "abc373",
+"contest_date": "2024-09-28",
+"title": "1D Keyboard",
+"question": "There is a keyboard with 26 keys arranged on a number line.\nThe arrangement of this keyboard is represented by a string S, which is a permutation of ABCDEFGHIJKLMNOPQRSTUVWXYZ.\r\nThe key corresponding to the character S_x is located at coordinate x (1 \\leq x \\leq 26). Here, S_x denotes the x-th character of S.\nYou will use this keyboard to input ABCDEFGHIJKLMNOPQRSTUVWXYZ in this order, typing each letter exactly once with your right index finger.\r\nTo input a character, you need to move your finger to the coordinate of the key corresponding to that character and press the key.\nInitially, your finger is at the coordinate of the key corresponding to A. Find the minimal possible total traveled distance of your finger from pressing the key for A to pressing the key for Z. Here, pressing a key does not contribute to the distance.\n\nInput\n\nThe input is given from Standard Input in the following format:\nS\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- S is a permutation of ABCDEFGHIJKLMNOPQRSTUVWXYZ.\n\nSample Input 1\n\nABCDEFGHIJKLMNOPQRSTUVWXYZ\n\nSample Output 1\n\n25\r\n\nFrom pressing the key for A to pressing the key for Z, you need to move your finger 1 unit at a time in the positive direction, resulting in a total traveled distance of 25. It is impossible to press all keys with a total traveled distance less than 25, so print 25.\n\nSample Input 2\n\nMGJYIZDKSBHPVENFLQURTCWOAX\n\nSample Output 2\n\n223",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\n",
+"output": "25\n"
+},
+{
+"input": "MGJYIZDKSBHPVENFLQURTCWOAX\n",
+"output": "223\n"
+}
+],
+"family_topic": "atcoder/easy",
+"family_fine": "abc373",
+"hidden_sha": "04ce22b76255e6d7a0eea490d7d5bbc1ba84b091d0b661fd77e0bfd13de49899",
+"n_private": 18,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc368_g",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "hard",
+"contest_id": "abc368",
+"contest_date": "2024-08-24",
+"title": "Add and Multiply Queries",
+"question": "You are given sequences of positive integers A and B of length N. Process Q queries given in the following forms in the order they are given. Each query is of one of the following three types.\n\n- \nType 1: Given in the form 1 i x. Replace A_i with x.\n\n- \nType 2: Given in the form 2 i x. Replace B_i with x.\n\n- \nType 3: Given in the form 3 l r. Solve the following problem and print the answer.\n\n- \nInitially, set v = 0. For i = l, l+1, ..., r in this order, replace v with either v + A_i or v \\times B_i. Find the maximum possible value of v at the end.\n\n\n\n\nIt is guaranteed that the answers to the given type 3 queries are at most 10^{18}.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\nA_1 A_2 \\cdots A_N\nB_1 B_2 \\cdots B_N\nQ\nquery_1\nquery_2\n\\vdots\nquery_Q\n\nHere, query_i is the i-th query, given in one of the following formats:\n1 i x\n\n2 i x\n\n3 l r\n\nOutput\n\nLet q be the number of type 3 queries. Print q lines. The i-th line should contain the answer to the i-th type 3 query.\n\nConstraints\n\n\n- 1 \\leq N \\leq 10^5\n- 1 \\leq A_i \\leq 10^9\n- 1 \\leq B_i \\leq 10^9\n- 1 \\leq Q \\leq 10^5\n- For type 1 and 2 queries, 1 \\leq i \\leq N.\n- For type 1 and 2 queries, 1 \\leq x \\leq 10^9.\n- For type 3 queries, 1 \\leq l \\leq r \\leq N.\n- For type 3 queries, the value to be printed is at most 10^{18}.\n\nSample Input 1\n\n3\n3 2 4\n1 2 2\n3\n3 1 3\n1 1 1\n3 1 3\n\nSample Output 1\n\n12\n7\n\nFor the first query, the answer is ((0 + A_1) \\times B_2) \\times B_3 = 12.\nFor the third query, the answer is ((0 + A_1) + A_2) + A_3 = 7.\n\nSample Input 2\n\n6\n65 32 12 5 8 312\n4 1 3 15 16 2\n6\n3 2 6\n3 1 5\n1 5 6\n2 4 9\n3 2 6\n3 3 5\n\nSample Output 2\n\n46080\n69840\n27648\n1728",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "3\n3 2 4\n1 2 2\n3\n3 1 3\n1 1 1\n3 1 3\n",
+"output": "12\n7\n"
+},
+{
+"input": "6\n65 32 12 5 8 312\n4 1 3 15 16 2\n6\n3 2 6\n3 1 5\n1 5 6\n2 4 9\n3 2 6\n3 3 5\n",
+"output": "46080\n69840\n27648\n1728\n"
+}
+],
+"family_topic": "atcoder/hard",
+"family_fine": "abc368",
+"hidden_sha": "d27de46063f7f3928c29ce27b03df5a0f2f0aad1c6efc1f72707e66ac710ee5e",
+"n_private": 25,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc369_c",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "medium",
+"contest_id": "abc369",
+"contest_date": "2024-08-31",
+"title": "Count Arithmetic Subarrays",
+"question": "You are given a sequence of N positive integers A=(A_1,A_2,\\dots,A_N).\nFind the number of pairs of integers (l,r) satisfying 1\\leq l\\leq r\\leq N such that the subsequence (A_l,A_{l+1},\\dots,A_r) forms an arithmetic progression.\nA sequence (x_1,x_2,\\dots,x_{|x|}) is an arithmetic progression if and only if there exists a d such that x_{i+1}-x_i=d\\ (1\\leq i < |x|).\r\nIn particular, a sequence of length 1 is always an arithmetic progression.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\r\nA_1 A_2 \\dots A_N\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 1\\leq N \\leq 2\\times 10^5\n- 1\\leq A_i \\leq 10^9\n- All input values are integers.\n\nSample Input 1\n\n4\r\n3 6 9 3\n\nSample Output 1\n\n8\r\n\nThere are eight pairs of integers (l,r) satisfying the condition: (1,1),(2,2),(3,3),(4,4),(1,2),(2,3),(3,4),(1,3).\nIndeed, when (l,r)=(1,3), (A_l,\\dots,A_r)=(3,6,9) is an arithmetic progression, so it satisfies the condition.\r\nHowever, when (l,r)=(2,4), (A_l,\\dots,A_r)=(6,9,3) is not an arithmetic progression, so it does not satisfy the condition.\n\nSample Input 2\n\n5\r\n1 1 1 1 1\n\nSample Output 2\n\n15\r\n\nAll pairs of integers (l,r)\\ (1\\leq l\\leq r\\leq 5) satisfy the condition.\n\nSample Input 3\n\n8\r\n87 42 64 86 72 58 44 30\n\nSample Output 3\n\n22",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "4\n3 6 9 3\n",
+"output": "8\n"
+},
+{
+"input": "5\n1 1 1 1 1\n",
+"output": "15\n"
+},
+{
+"input": "8\n87 42 64 86 72 58 44 30\n",
+"output": "22\n"
+}
+],
+"family_topic": "atcoder/medium",
+"family_fine": "abc369",
+"hidden_sha": "f3002cd5a2b5c58232a396ccbd8d5045ab31a796f83015aec7b75906c5730891",
+"n_private": 18,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/atcoder/abc371_d",
+"source": "livecodebench",
+"platform": "atcoder",
+"difficulty": "medium",
+"contest_id": "abc371",
+"contest_date": "2024-09-14",
+"title": "1D Country",
+"question": "There are N villages on a number line. The i-th village is located at coordinate X_i, and has P_i villagers.\nAnswer Q queries. The i-th query is in the following format:\n\n- Given integers L_i and R_i, find the total number of villagers living in villages located between coordinates L_i and R_i, inclusive.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\nX_1 \\ldots X_N\nP_1 \\ldots P_N\nQ\nL_1 R_1\n\\vdots\nL_Q R_Q\n\nOutput\n\nPrint Q lines.\nThe i-th line(1\\leq i \\leq Q) should contain the answer to the i-th query.\n\nConstraints\n\n\n- 1\\leq N,Q\\leq 2\\times 10^5\n- -10^9\\leq X_1 < X_2 < \\ldots < X_N \\leq 10^9\n- 1\\leq P_i\\leq 10^9\n- -10^9\\leq L_i \\leq R_i \\leq 10^9\n- All input values are integers.\n\nSample Input 1\n\n4\n1 3 5 7\n1 2 3 4\n4\n1 1\n2 6\n0 10\n2 2\n\nSample Output 1\n\n1\n5\n10\n0\n\nConsider the first query. The villages between coordinates 1 and 1 are the village at coordinate 1, with 1 villager. Hence, the answer is 1.\nConsider the second query. The villages between coordinates 2 and 6 are the villages at coordinates 3 and 5, with 2 and 3 villagers, respectively. Hence, the answer is 2+3=5.\n\nSample Input 2\n\n7\n-10 -5 -3 -1 0 1 4\n2 5 6 5 2 1 7\n8\n-7 7\n-1 5\n-10 -4\n-8 10\n-5 0\n-10 5\n-8 7\n-8 -3\n\nSample Output 2\n\n26\n15\n7\n26\n18\n28\n26\n11",
+"starter_code": "",
+"kind": "stdin",
+"func_name": null,
+"public_tests": [
+{
+"input": "4\n1 3 5 7\n1 2 3 4\n4\n1 1\n2 6\n0 10\n2 2\n",
+"output": "1\n5\n10\n0\n"
+},
+{
+"input": "7\n-10 -5 -3 -1 0 1 4\n2 5 6 5 2 1 7\n8\n-7 7\n-1 5\n-10 -4\n-8 10\n-5 0\n-10 5\n-8 7\n-8 -3\n",
+"output": "26\n15\n7\n26\n18\n28\n26\n11\n"
+}
+],
+"family_topic": "atcoder/medium",
+"family_fine": "abc371",
+"hidden_sha": "45b5125c88242ea30bbad92a27cac15c3de684b7607aa54aca04f1b29140fe6e",
+"n_private": 18,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3551",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "hard",
+"contest_id": "weekly-contest-413",
+"contest_date": "2024-08-31",
+"title": "maximum-xor-score-subarray-queries",
+"question": "You are given an array nums of n integers, and a 2D integer array queries of size q, where queries[i] = [l_i, r_i].\nFor each query, you must find the maximum XOR score of any subarray of nums[l_i..r_i].\nThe XOR score of an array a is found by repeatedly applying the following operations on a so that only one element remains, that is the score:\n\nSimultaneously replace a[i] with a[i] XOR a[i + 1] for all indices i except the last one.\nRemove the last element of a.\n\nReturn an array answer of size q where answer[i] is the answer to query i.\n \nExample 1:\n\nInput: nums = [2,8,4,32,16,1], queries = [[0,2],[1,4],[0,5]]\nOutput: [12,60,60]\nExplanation:\nIn the first query, nums[0..2] has 6 subarrays [2], [8], [4], [2, 8], [8, 4], and [2, 8, 4] each with a respective XOR score of 2, 8, 4, 10, 12, and 6. The answer for the query is 12, the largest of all XOR scores.\nIn the second query, the subarray of nums[1..4] with the largest XOR score is nums[1..4] with a score of 60.\nIn the third query, the subarray of nums[0..5] with the largest XOR score is nums[1..4] with a score of 60.\n\nExample 2:\n\nInput: nums = [0,7,3,2,8,5,1], queries = [[0,3],[1,5],[2,4],[2,6],[5,6]]\nOutput: [7,14,11,14,5]\nExplanation:\n\n\n\nIndex\nnums[l_i..r_i]\nMaximum XOR Score Subarray\nMaximum Subarray XOR Score\n\n\n\n\n0\n[0, 7, 3, 2]\n[7]\n7\n\n\n1\n[7, 3, 2, 8, 5]\n[7, 3, 2, 8]\n14\n\n\n2\n[3, 2, 8]\n[3, 2, 8]\n11\n\n\n3\n[3, 2, 8, 5, 1]\n[2, 8, 5, 1]\n14\n\n\n4\n[5, 1]\n[5]\n5\n\n\n\n\n \nConstraints:\n\n1 <= n == nums.length <= 2000\n0 <= nums[i] <= 2^31 - 1\n1 <= q == queries.length <= 10^5\nqueries[i].length == 2 \nqueries[i] = [l_i, r_i]\n0 <= l_i <= r_i <= n - 1",
+"starter_code": "class Solution:\n    def maximumSubarrayXor(self, nums: List[int], queries: List[List[int]]) -> List[int]:\n        ",
+"kind": "functional",
+"func_name": "maximumSubarrayXor",
+"public_tests": [
+{
+"input": "[2, 8, 4, 32, 16, 1]\n[[0, 2], [1, 4], [0, 5]]",
+"output": "[12, 60, 60]"
+},
+{
+"input": "[0, 7, 3, 2, 8, 5, 1]\n[[0, 3], [1, 5], [2, 4], [2, 6], [5, 6]]",
+"output": "[7, 14, 11, 14, 5]"
+}
+],
+"family_topic": "leetcode/hard",
+"family_fine": "weekly-contest-413",
+"hidden_sha": "87b305eea1f8b8d7d0cef7779d54ed8a7dfbc62fd19d98fff68a08b4c3ee7de2",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3525",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "medium",
+"contest_id": "weekly-contest-411",
+"contest_date": "2024-08-17",
+"title": "maximum-energy-boost-from-two-drinks",
+"question": "You are given two integer arrays energyDrinkA and energyDrinkB of the same length n by a futuristic sports scientist. These arrays represent the energy boosts per hour provided by two different energy drinks, A and B, respectively.\nYou want to maximize your total energy boost by drinking one energy drink per hour. However, if you want to switch from consuming one energy drink to the other, you need to wait for one hour to cleanse your system (meaning you won't get any energy boost in that hour).\nReturn the maximum total energy boost you can gain in the next n hours.\nNote that you can start consuming either of the two energy drinks.\n \nExample 1:\n\nInput: energyDrinkA = [1,3,1], energyDrinkB = [3,1,1]\nOutput: 5\nExplanation:\nTo gain an energy boost of 5, drink only the energy drink A (or only B).\n\nExample 2:\n\nInput: energyDrinkA = [4,1,1], energyDrinkB = [1,1,3]\nOutput: 7\nExplanation:\nTo gain an energy boost of 7:\n\nDrink the energy drink A for the first hour.\nSwitch to the energy drink B and we lose the energy boost of the second hour.\nGain the energy boost of the drink B in the third hour.\n\n\n \nConstraints:\n\nn == energyDrinkA.length == energyDrinkB.length\n3 <= n <= 10^5\n1 <= energyDrinkA[i], energyDrinkB[i] <= 10^5",
+"starter_code": "class Solution:\n    def maxEnergyBoost(self, energyDrinkA: List[int], energyDrinkB: List[int]) -> int:\n        ",
+"kind": "functional",
+"func_name": "maxEnergyBoost",
+"public_tests": [
+{
+"input": "[1, 3, 1]\n[3, 1, 1]",
+"output": "5"
+},
+{
+"input": "[4, 1, 1]\n[1, 1, 3]",
+"output": "7"
+}
+],
+"family_topic": "leetcode/medium",
+"family_fine": "weekly-contest-411",
+"hidden_sha": "46ac2cb6153aa417ae44e7d9bf38e0e140a3afb7cfc1a8e8646aad0743916b89",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3568",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "easy",
+"contest_id": "biweekly-contest-138",
+"contest_date": "2024-08-31",
+"title": "find-the-key-of-the-numbers",
+"question": "You are given three positive integers num1, num2, and num3.\nThe key of num1, num2, and num3 is defined as a four-digit number such that:\n\nInitially, if any number has less than four digits, it is padded with leading zeros.\nThe i^th digit (1 <= i <= 4) of the key is generated by taking the smallest digit among the i^th digits of num1, num2, and num3.\n\nReturn the key of the three numbers without leading zeros (if any).\n \nExample 1:\n\nInput: num1 = 1, num2 = 10, num3 = 1000\nOutput: 0\nExplanation:\nOn padding, num1 becomes \"0001\", num2 becomes \"0010\", and num3 remains \"1000\".\n\nThe 1^st digit of the key is min(0, 0, 1).\nThe 2^nd digit of the key is min(0, 0, 0).\nThe 3^rd digit of the key is min(0, 1, 0).\nThe 4^th digit of the key is min(1, 0, 0).\n\nHence, the key is \"0000\", i.e. 0.\n\nExample 2:\n\nInput: num1 = 987, num2 = 879, num3 = 798\nOutput: 777\n\nExample 3:\n\nInput: num1 = 1, num2 = 2, num3 = 3\nOutput: 1\n\n \nConstraints:\n\n1 <= num1, num2, num3 <= 9999",
+"starter_code": "class Solution:\n    def generateKey(self, num1: int, num2: int, num3: int) -> int:\n        ",
+"kind": "functional",
+"func_name": "generateKey",
+"public_tests": [
+{
+"input": "1\n10\n1000",
+"output": "0"
+},
+{
+"input": "987\n879\n798",
+"output": "777"
+},
+{
+"input": "1\n2\n3",
+"output": "1"
+}
+],
+"family_topic": "leetcode/easy",
+"family_fine": "biweekly-contest-138",
+"hidden_sha": "5534020644de6f94801ad832debae49c031dcf28748723421d21f6fbc9ace7a4",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3540",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "medium",
+"contest_id": "biweekly-contest-138",
+"contest_date": "2024-08-31",
+"title": "hash-divided-string",
+"question": "You are given a string s of length n and an integer k, where n is a multiple of k. Your task is to hash the string s into a new string called result, which has a length of n / k.\nFirst, divide s into n / k substrings, each with a length of k. Then, initialize result as an empty string.\nFor each substring in order from the beginning:\n\nThe hash value of a character is the index of that character in the English alphabet (e.g., 'a' \u2192 0, 'b' \u2192 1, ..., 'z' \u2192 25).\nCalculate the sum of all the hash values of the characters in the substring.\nFind the remainder of this sum when divided by 26, which is called hashedChar.\nIdentify the character in the English lowercase alphabet that corresponds to hashedChar.\nAppend that character to the end of result.\n\nReturn result.\n \nExample 1:\n\nInput: s = \"abcd\", k = 2\nOutput: \"bf\"\nExplanation:\nFirst substring: \"ab\", 0 + 1 = 1, 1 % 26 = 1, result[0] = 'b'.\nSecond substring: \"cd\", 2 + 3 = 5, 5 % 26 = 5, result[1] = 'f'.\n\nExample 2:\n\nInput: s = \"mxz\", k = 3\nOutput: \"i\"\nExplanation:\nThe only substring: \"mxz\", 12 + 23 + 25 = 60, 60 % 26 = 8, result[0] = 'i'.\n\n \nConstraints:\n\n1 <= k <= 100\nk <= s.length <= 1000\ns.length is divisible by k.\ns consists only of lowercase English letters.",
+"starter_code": "class Solution:\n    def stringHash(self, s: str, k: int) -> str:\n        ",
+"kind": "functional",
+"func_name": "stringHash",
+"public_tests": [
+{
+"input": "\"abcd\"\n2",
+"output": "\"bf\""
+},
+{
+"input": "\"mxz\"\n3",
+"output": "\"i\""
+}
+],
+"family_topic": "leetcode/medium",
+"family_fine": "biweekly-contest-138",
+"hidden_sha": "d7e2c129dc151704795df8ecbfb6da6172bfa5fcc94fccd50b581beeca028057",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3553",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "easy",
+"contest_id": "weekly-contest-413",
+"contest_date": "2024-08-31",
+"title": "check-if-two-chessboard-squares-have-the-same-color",
+"question": "You are given two strings, coordinate1 and coordinate2, representing the coordinates of a square on an 8 x 8 chessboard.\nBelow is the chessboard for reference.\n\nReturn true if these two squares have the same color and false otherwise.\nThe coordinate will always represent a valid chessboard square. The coordinate will always have the letter first (indicating its column), and the number second (indicating its row).\n \nExample 1:\n\nInput: coordinate1 = \"a1\", coordinate2 = \"c3\"\nOutput: true\nExplanation:\nBoth squares are black.\n\nExample 2:\n\nInput: coordinate1 = \"a1\", coordinate2 = \"h3\"\nOutput: false\nExplanation:\nSquare \"a1\" is black and \"h3\" is white.\n\n \nConstraints:\n\ncoordinate1.length == coordinate2.length == 2\n'a' <= coordinate1[0], coordinate2[0] <= 'h'\n'1' <= coordinate1[1], coordinate2[1] <= '8'",
+"starter_code": "class Solution:\n    def checkTwoChessboards(self, coordinate1: str, coordinate2: str) -> bool:\n        ",
+"kind": "functional",
+"func_name": "checkTwoChessboards",
+"public_tests": [
+{
+"input": "\"a1\"\n\"c3\"",
+"output": "true"
+},
+{
+"input": "\"a1\"\n\"h3\"",
+"output": "false"
+}
+],
+"family_topic": "leetcode/easy",
+"family_fine": "weekly-contest-413",
+"hidden_sha": "319dca7bb1b4935d9c8b295e25048c472e15b2a21da5d5ea66dd26b35a620360",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3518",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "medium",
+"contest_id": "weekly-contest-415",
+"contest_date": "2024-09-14",
+"title": "maximum-multiplication-score",
+"question": "You are given an integer array a of size 4 and another integer array b of size at least 4.\nYou need to choose 4 indices i_0, i_1, i_2, and i_3 from the array b such that i_0 < i_1 < i_2 < i_3. Your score will be equal to the value a[0] * b[i_0] + a[1] * b[i_1] + a[2] * b[i_2] + a[3] * b[i_3].\nReturn the maximum score you can achieve.\n \nExample 1:\n\nInput: a = [3,2,5,6], b = [2,-6,4,-5,-3,2,-7]\nOutput: 26\nExplanation:\nWe can choose the indices 0, 1, 2, and 5. The score will be 3 * 2 + 2 * (-6) + 5 * 4 + 6 * 2 = 26.\n\nExample 2:\n\nInput: a = [-1,4,5,-2], b = [-5,-1,-3,-2,-4]\nOutput: -1\nExplanation:\nWe can choose the indices 0, 1, 3, and 4. The score will be (-1) * (-5) + 4 * (-1) + 5 * (-2) + (-2) * (-4) = -1.\n\n \nConstraints:\n\na.length == 4\n4 <= b.length <= 10^5\n-10^5 <= a[i], b[i] <= 10^5",
+"starter_code": "class Solution:\n    def maxScore(self, a: List[int], b: List[int]) -> int:\n        ",
+"kind": "functional",
+"func_name": "maxScore",
+"public_tests": [
+{
+"input": "[3, 2, 5, 6]\n[2, -6, 4, -5, -3, 2, -7]",
+"output": "26"
+},
+{
+"input": "[-1, 4, 5, -2]\n[-5, -1, -3, -2, -4]",
+"output": "-1"
+}
+],
+"family_topic": "leetcode/medium",
+"family_fine": "weekly-contest-415",
+"hidden_sha": "94cc56ec2bb90de826cb2e5f3524a04d719eecc6ea9395bffa76d4678e715a45",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3528",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "medium",
+"contest_id": "weekly-contest-414",
+"contest_date": "2024-09-07",
+"title": "reach-end-of-array-with-max-score",
+"question": "You are given an integer array nums of length n.\nYour goal is to start at index 0 and reach index n - 1. You can only jump to indices greater than your current index.\nThe score for a jump from index i to index j is calculated as (j - i) * nums[i].\nReturn the maximum possible total score by the time you reach the last index.\n \nExample 1:\n\nInput: nums = [1,3,1,5]\nOutput: 7\nExplanation:\nFirst, jump to index 1 and then jump to the last index. The final score is 1 * 1 + 2 * 3 = 7.\n\nExample 2:\n\nInput: nums = [4,3,1,3,2]\nOutput: 16\nExplanation:\nJump directly to the last index. The final score is 4 * 4 = 16.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^5",
+"starter_code": "class Solution:\n    def findMaximumScore(self, nums: List[int]) -> int:\n        ",
+"kind": "functional",
+"func_name": "findMaximumScore",
+"public_tests": [
+{
+"input": "[1, 3, 1, 5]",
+"output": "7"
+},
+{
+"input": "[4, 3, 1, 3, 2]",
+"output": "16"
+}
+],
+"family_topic": "leetcode/medium",
+"family_fine": "weekly-contest-414",
+"hidden_sha": "e52eeb2f08b3ea7c3c0e4c0e847f2fb0166f42138258bfa4bdf241a4085186fe",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+},
+{
+"task_id": "LCB/leetcode/3496",
+"source": "livecodebench",
+"platform": "leetcode",
+"difficulty": "medium",
+"contest_id": "weekly-contest-416",
+"contest_date": "2024-09-21",
+"title": "minimum-number-of-seconds-to-make-mountain-height-zero",
+"question": "You are given an integer mountainHeight denoting the height of a mountain.\nYou are also given an integer array workerTimes representing the work time of workers in seconds.\nThe workers work simultaneously to reduce the height of the mountain. For worker i:\n\nTo decrease the mountain's height by x, it takes workerTimes[i] + workerTimes[i] * 2 + ... + workerTimes[i] * x seconds. For example:\n\n\t\nTo reduce the height of the mountain by 1, it takes workerTimes[i] seconds.\nTo reduce the height of the mountain by 2, it takes workerTimes[i] + workerTimes[i] * 2 seconds, and so on.\n\n\n\nReturn an integer representing the minimum number of seconds required for the workers to make the height of the mountain 0.\n \nExample 1:\n\nInput: mountainHeight = 4, workerTimes = [2,1,1]\nOutput: 3\nExplanation:\nOne way the height of the mountain can be reduced to 0 is:\n\nWorker 0 reduces the height by 1, taking workerTimes[0] = 2 seconds.\nWorker 1 reduces the height by 2, taking workerTimes[1] + workerTimes[1] * 2 = 3 seconds.\nWorker 2 reduces the height by 1, taking workerTimes[2] = 1 second.\n\nSince they work simultaneously, the minimum time needed is max(2, 3, 1) = 3 seconds.\n\nExample 2:\n\nInput: mountainHeight = 10, workerTimes = [3,2,2,4]\nOutput: 12\nExplanation:\n\nWorker 0 reduces the height by 2, taking workerTimes[0] + workerTimes[0] * 2 = 9 seconds.\nWorker 1 reduces the height by 3, taking workerTimes[1] + workerTimes[1] * 2 + workerTimes[1] * 3 = 12 seconds.\nWorker 2 reduces the height by 3, taking workerTimes[2] + workerTimes[2] * 2 + workerTimes[2] * 3 = 12 seconds.\nWorker 3 reduces the height by 2, taking workerTimes[3] + workerTimes[3] * 2 = 12 seconds.\n\nThe number of seconds needed is max(9, 12, 12, 12) = 12 seconds.\n\nExample 3:\n\nInput: mountainHeight = 5, workerTimes = [1]\nOutput: 15\nExplanation:\nThere is only one worker in this example, so the answer is workerTimes[0] + workerTimes[0] * 2 + workerTimes[0] * 3 + workerTimes[0] * 4 + workerTimes[0] * 5 = 15.\n\n \nConstraints:\n\n1 <= mountainHeight <= 10^5\n1 <= workerTimes.length <= 10^4\n1 <= workerTimes[i] <= 10^6",
+"starter_code": "class Solution:\n    def minNumberOfSeconds(self, mountainHeight: int, workerTimes: List[int]) -> int:\n        ",
+"kind": "functional",
+"func_name": "minNumberOfSeconds",
+"public_tests": [
+{
+"input": "4\n[2, 1, 1]",
+"output": "3"
+},
+{
+"input": "10\n[3, 2, 2, 4]",
+"output": "12"
+},
+{
+"input": "5\n[1]",
+"output": "15"
+}
+],
+"family_topic": "leetcode/medium",
+"family_fine": "weekly-contest-416",
+"hidden_sha": "489972cdb51c879a22cfbf35e0a56850a1221615a230b58b1e378ccf5c781889",
+"n_private": 40,
+"split3": "PILOT",
+"split": "P"
+}
+]

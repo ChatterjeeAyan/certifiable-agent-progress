@@ -1,0 +1,343 @@
+21:44:37 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot0 pilot] round 0: x0 + self-tests for 3 tasks
+21:44:46 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=6 10s total_sent=6
+21:44:48 eval visible n=3 2s
+21:44:50 eval visible n=3 2s
+21:44:50 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot0 pilot] round 1: 4 requests
+21:44:55 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=4 5s total_sent=10
+21:44:57 eval visible n=3 2s
+21:44:59 eval visible n=3 2s
+21:44:59 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot0 pilot] round 2: 3 requests
+21:45:03 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=3 4s total_sent=13
+21:45:05 eval visible n=2 2s
+21:45:06 eval visible n=2 2s
+21:45:06 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot0 pilot] round 3: 3 requests
+21:45:11 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=3 5s total_sent=16
+21:45:13 eval visible n=1 2s
+21:45:15 eval visible n=1 2s
+21:45:15 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot1 pilot] round 0: x0 + self-tests for 3 tasks
+21:45:24 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=6 9s total_sent=22
+21:45:26 eval visible n=3 2s
+21:45:29 eval visible n=3 2s
+21:45:29 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot1 pilot] round 1: 6 requests
+21:45:35 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=6 7s total_sent=28
+21:45:37 eval visible n=4 2s
+21:45:39 eval visible n=4 2s
+21:45:39 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot1 pilot] round 2: 4 requests
+21:45:43 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=4 4s total_sent=32
+21:45:45 eval visible n=2 2s
+21:45:47 eval visible n=2 2s
+21:45:47 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot1 pilot] round 3: 4 requests
+21:45:52 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=4 5s total_sent=36
+21:45:54 eval visible n=3 2s
+21:45:56 eval visible n=3 2s
+21:45:56 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot2 pilot] round 0: x0 + self-tests for 3 tasks
+21:46:06 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=6 9s total_sent=42
+21:46:08 eval visible n=3 2s
+21:46:10 eval visible n=3 2s
+21:46:10 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot2 pilot] round 1: 2 requests
+21:46:12 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=2 3s total_sent=44
+21:46:15 eval visible n=2 2s
+21:46:17 eval visible n=2 2s
+21:46:17 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot2 pilot] round 2: 1 requests
+21:46:18 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=1 2s total_sent=45
+21:46:21 eval visible n=1 2s
+21:46:23 eval visible n=1 2s
+21:46:23 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot2 pilot] round 3: 1 requests
+21:46:24 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=1 2s total_sent=46
+21:46:26 eval visible n=1 2s
+21:46:28 eval visible n=1 2s
+21:46:28 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot3 pilot] round 0: x0 + self-tests for 3 tasks
+21:46:36 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=6 7s total_sent=52
+21:46:38 eval visible n=3 2s
+21:46:40 eval visible n=3 2s
+21:46:40 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot3 pilot] round 1: 4 requests
+21:46:45 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=4 5s total_sent=56
+21:46:47 eval visible n=2 2s
+21:46:49 eval visible n=2 2s
+21:46:49 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot3 pilot] round 2: 4 requests
+21:46:59 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=4 10s total_sent=60
+21:47:01 eval visible n=2 2s
+21:47:03 eval visible n=2 2s
+21:47:03 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf spilot3 pilot] round 3: 4 requests
+21:47:09 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=4 6s total_sent=64
+21:47:11 eval visible n=2 2s
+21:47:14 eval visible n=2 2s
+21:48:04 llm chunk 0 n=1 3s errors=0 total_sent=65 []
+21:50:41 === v3 pipeline start (prereg 9756e4f9 frozen) ===
+21:50:41 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 search] round 0: x0 + self-tests for 372 tasks
+22:08:11 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 1050s total_sent=744
+22:08:20 eval visible n=372 9s
+22:08:29 eval visible n=372 9s
+22:08:29 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 search] round 1: 663 requests
+22:18:51 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=663 622s total_sent=1407
+22:19:00 eval visible n=428 9s
+22:19:09 eval visible n=428 9s
+22:19:09 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 search] round 2: 623 requests
+22:31:01 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=623 712s total_sent=2030
+22:31:03 eval visible n=298 2s
+22:31:06 eval visible n=298 2s
+22:31:06 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 search] round 3: 611 requests
+22:44:32 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=611 807s total_sent=2641
+22:44:41 eval visible n=258 9s
+22:44:49 eval visible n=258 8s
+22:45:45 eval plus n=526 56s
+22:45:45 [qwen2.5-coder-1.5b-instruct-q4_0_s0] structured search done 3304s
+22:45:48 llm chunk 0 n=2 4s errors=0 total_sent=2643 []
+22:59:29 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 820s total_sent=3387
+23:00:22 eval plus n=743 53s
+23:00:26 llm chunk 0 n=2 4s errors=0 total_sent=3389 []
+23:12:00 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 694s total_sent=4133
+23:13:31 eval plus n=737 92s
+23:13:31 [qwen2.5-coder-1.5b-instruct-q4_0_s0] free text search done 4970s
+23:13:47 [qwen2.5-coder-1.5b-instruct-q4_0_s0] selections frozen: ['f00_r1', 'f03_r2']
+23:13:47 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 fresh] round 0: x0 + self-tests for 169 tasks
+23:18:27 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=338 280s total_sent=4471
+23:18:35 eval visible n=169 9s
+23:18:44 eval visible n=169 8s
+23:18:44 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 fresh] round 1: 290 requests
+23:22:49 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=290 245s total_sent=4761
+23:22:57 eval visible n=197 9s
+23:23:06 eval visible n=197 8s
+23:23:06 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 fresh] round 2: 273 requests
+23:27:53 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=273 287s total_sent=5034
+23:27:55 eval visible n=136 2s
+23:28:03 eval visible n=136 8s
+23:28:03 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s0 fresh] round 3: 267 requests
+23:33:55 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=267 352s total_sent=5301
+23:33:57 eval visible n=119 2s
+23:34:06 eval visible n=119 8s
+23:34:54 eval plus n=229 49s
+23:39:59 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=338 304s total_sent=5639
+23:41:07 eval plus n=331 69s
+23:41:07 [qwen2.5-coder-1.5b-instruct-q4_0_s0] RUN COMPLETE 6626s rows=10482 calls={'sent': 5639, 'errors': 0}
+23:41:07 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 search] round 0: x0 + self-tests for 372 tasks
+00:00:41 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 1173s total_sent=6383
+00:00:43 eval visible n=371 2s
+00:00:45 eval visible n=372 2s
+00:00:45 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 search] round 1: 555 requests
+00:23:59 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=555 1394s total_sent=6938
+00:24:02 eval visible n=503 2s
+00:24:04 eval visible n=505 2s
+00:24:04 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 search] round 2: 513 requests
+00:51:35 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=513 1651s total_sent=7451
+00:51:44 eval visible n=390 9s
+00:51:52 eval visible n=390 9s
+00:51:52 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 search] round 3: 500 requests
+01:24:09 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=500 1936s total_sent=7951
+01:24:17 eval visible n=335 9s
+01:24:26 eval visible n=335 9s
+01:25:22 eval plus n=500 56s
+01:25:22 [qwen2.5-coder-3b-instruct-q4_0_s0] structured search done 6255s
+01:25:26 llm chunk 0 n=2 3s errors=0 total_sent=7953 []
+01:55:29 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 1803s total_sent=8697
+01:56:52 eval plus n=737 83s
+01:56:55 llm chunk 0 n=2 3s errors=0 total_sent=8699 []
+02:19:01 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 1326s total_sent=9443
+02:20:05 eval plus n=734 64s
+02:20:05 [qwen2.5-coder-3b-instruct-q4_0_s0] free text search done 9538s
+02:20:22 [qwen2.5-coder-3b-instruct-q4_0_s0] selections frozen: ['f01_r1', 'f02_r2']
+02:20:22 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 fresh] round 0: x0 + self-tests for 169 tasks
+02:29:14 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=338 532s total_sent=9781
+02:29:16 eval visible n=165 2s
+02:29:18 eval visible n=168 2s
+02:29:18 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 fresh] round 1: 228 requests
+02:39:44 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=228 626s total_sent=10009
+02:39:53 eval visible n=206 9s
+02:40:01 eval visible n=206 8s
+02:40:01 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 fresh] round 2: 207 requests
+02:51:36 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=207 695s total_sent=10216
+02:51:45 eval visible n=151 9s
+02:51:53 eval visible n=151 8s
+02:51:53 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s0 fresh] round 3: 204 requests
+03:05:41 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=204 828s total_sent=10420
+03:05:49 eval visible n=127 9s
+03:05:58 eval visible n=128 8s
+03:06:48 eval plus n=226 50s
+03:18:22 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=338 695s total_sent=10758
+03:19:25 eval plus n=333 62s
+03:19:25 [qwen2.5-coder-3b-instruct-q4_0_s0] RUN COMPLETE 13098s rows=10482 calls={'sent': 10758, 'errors': 0}
+03:19:25 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 search] round 0: x0 + self-tests for 372 tasks
+03:29:52 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 627s total_sent=11502
+03:30:01 eval visible n=354 9s
+03:30:09 eval visible n=370 9s
+03:30:09 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 search] round 1: 648 requests
+03:40:00 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=648 591s total_sent=12150
+03:40:09 eval visible n=429 9s
+03:40:18 eval visible n=441 9s
+03:40:18 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 search] round 2: 615 requests
+03:52:07 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=615 709s total_sent=12765
+03:52:16 eval visible n=310 9s
+03:52:24 eval visible n=312 8s
+03:52:24 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 search] round 3: 600 requests
+04:06:07 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=600 823s total_sent=13365
+04:06:15 eval visible n=257 9s
+04:06:24 eval visible n=261 8s
+04:07:15 eval plus n=499 51s
+04:07:15 [qwen2.5-coder-1.5b-instruct-q4_0_s1] structured search done 2870s
+04:07:18 llm chunk 0 n=2 4s errors=0 total_sent=13367 []
+04:20:02 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 763s total_sent=14111
+04:21:20 eval plus n=730 78s
+04:21:23 llm chunk 0 n=2 3s errors=0 total_sent=14113 []
+04:31:33 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 610s total_sent=14857
+04:32:24 eval plus n=703 52s
+04:32:24 [qwen2.5-coder-1.5b-instruct-q4_0_s1] free text search done 4380s
+04:32:41 [qwen2.5-coder-1.5b-instruct-q4_0_s1] selections frozen: ['f01_r1', 'f02_r2']
+04:32:41 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 fresh] round 0: x0 + self-tests for 169 tasks
+04:37:18 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=338 277s total_sent=15195
+04:37:27 eval visible n=159 9s
+04:37:35 eval visible n=168 8s
+04:37:35 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 fresh] round 1: 308 requests
+04:41:57 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=308 261s total_sent=15503
+04:42:05 eval visible n=204 9s
+04:42:14 eval visible n=206 9s
+04:42:14 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 fresh] round 2: 285 requests
+04:47:53 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=285 339s total_sent=15788
+04:47:55 eval visible n=137 2s
+04:48:03 eval visible n=139 8s
+04:48:03 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s1 fresh] round 3: 283 requests
+04:54:50 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=283 407s total_sent=16071
+04:54:52 eval visible n=116 2s
+04:54:57 eval visible n=119 4s
+04:55:55 eval plus n=235 58s
+05:01:59 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=338 364s total_sent=16409
+05:03:28 eval plus n=332 88s
+05:03:28 [qwen2.5-coder-1.5b-instruct-q4_0_s1] RUN COMPLETE 6243s rows=10482 calls={'sent': 16409, 'errors': 0}
+05:03:28 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 search] round 0: x0 + self-tests for 372 tasks
+05:24:20 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 1253s total_sent=17153
+05:24:29 eval visible n=360 9s
+05:24:38 eval visible n=371 9s
+05:24:38 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 search] round 1: 533 requests
+05:47:49 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=533 1391s total_sent=17686
+05:47:58 eval visible n=469 9s
+05:48:06 eval visible n=474 9s
+05:48:06 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 search] round 2: 495 requests
+06:14:12 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=495 1566s total_sent=18181
+06:14:21 eval visible n=359 9s
+06:14:30 eval visible n=360 9s
+06:14:30 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 search] round 3: 481 requests
+06:43:57 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=481 1768s total_sent=18662
+06:43:59 eval visible n=303 2s
+06:44:02 eval visible n=306 2s
+06:45:16 eval plus n=488 75s
+06:45:16 [qwen2.5-coder-3b-instruct-q4_0_s1] structured search done 6109s
+06:45:20 llm chunk 0 n=2 3s errors=0 total_sent=18664 []
+07:19:08 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 2028s total_sent=19408
+07:20:01 eval plus n=732 53s
+07:20:06 llm chunk 0 n=2 5s errors=0 total_sent=19410 []
+07:45:34 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 1528s total_sent=20154
+07:46:24 eval plus n=717 51s
+07:46:24 [qwen2.5-coder-3b-instruct-q4_0_s1] free text search done 9777s
+07:46:41 [qwen2.5-coder-3b-instruct-q4_0_s1] selections frozen: ['f01_r1', 'f03_r2']
+07:46:41 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 fresh] round 0: x0 + self-tests for 169 tasks
+07:56:04 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=338 563s total_sent=20492
+07:56:06 eval visible n=164 2s
+07:56:14 eval visible n=169 8s
+07:56:14 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 fresh] round 1: 236 requests
+08:06:49 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=236 635s total_sent=20728
+08:06:52 eval visible n=206 2s
+08:06:54 eval visible n=208 2s
+08:06:54 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 fresh] round 2: 222 requests
+08:19:17 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=222 743s total_sent=20950
+08:19:19 eval visible n=166 2s
+08:19:22 eval visible n=167 3s
+08:19:22 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s1 fresh] round 3: 214 requests
+08:34:03 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=214 881s total_sent=21164
+08:34:05 eval visible n=129 2s
+08:34:13 eval visible n=131 8s
+08:35:10 eval plus n=230 57s
+08:46:12 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=338 662s total_sent=21502
+08:47:24 eval plus n=334 71s
+08:47:24 [qwen2.5-coder-3b-instruct-q4_0_s1] RUN COMPLETE 13436s rows=10482 calls={'sent': 21502, 'errors': 0}
+08:47:24 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 search] round 0: x0 + self-tests for 372 tasks
+08:58:07 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 643s total_sent=22246
+08:58:09 eval visible n=345 2s
+08:58:12 eval visible n=369 2s
+08:58:12 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 search] round 1: 660 requests
+09:08:27 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=660 616s total_sent=22906
+09:08:29 eval visible n=439 2s
+09:08:32 eval visible n=452 2s
+09:08:32 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 search] round 2: 617 requests
+09:20:23 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=617 711s total_sent=23523
+09:20:32 eval visible n=302 9s
+09:20:40 eval visible n=307 9s
+09:20:40 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 search] round 3: 606 requests
+09:35:01 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=606 861s total_sent=24129
+09:35:03 eval visible n=252 2s
+09:35:12 eval visible n=261 8s
+09:36:10 eval plus n=509 58s
+09:36:10 [qwen2.5-coder-1.5b-instruct-q4_0_s2] structured search done 2926s
+09:36:13 llm chunk 0 n=2 3s errors=0 total_sent=24131 []
+09:48:52 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 759s total_sent=24875
+09:49:52 eval plus n=718 60s
+09:49:56 llm chunk 0 n=2 4s errors=0 total_sent=24877 []
+09:58:42 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=744 526s total_sent=25621
+09:59:54 eval plus n=662 72s
+09:59:54 [qwen2.5-coder-1.5b-instruct-q4_0_s2] free text search done 4350s
+10:00:10 [qwen2.5-coder-1.5b-instruct-q4_0_s2] selections frozen: ['f01_r1', 'f02_r2', 'f03_r2']
+10:00:10 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 fresh] round 0: x0 + self-tests for 169 tasks
+10:05:17 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=338 308s total_sent=25959
+10:05:20 eval visible n=150 2s
+10:05:23 eval visible n=167 3s
+10:05:23 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 fresh] round 1: 277 requests
+10:09:36 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=277 254s total_sent=26236
+10:09:38 eval visible n=175 2s
+10:09:40 eval visible n=181 2s
+10:09:40 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 fresh] round 2: 266 requests
+10:14:45 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=266 304s total_sent=26502
+10:14:47 eval visible n=140 2s
+10:14:49 eval visible n=141 2s
+10:14:49 [local:qwen2.5-coder-1.5b-instruct-q4_0.gguf s2 fresh] round 3: 265 requests
+10:20:47 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=265 358s total_sent=26767
+10:20:49 eval visible n=114 2s
+10:20:51 eval visible n=119 2s
+10:21:49 eval plus n=195 58s
+10:28:16 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=507 387s total_sent=27274
+10:29:37 eval plus n=470 81s
+10:29:37 [qwen2.5-coder-1.5b-instruct-q4_0_s2] RUN COMPLETE 6133s rows=10651 calls={'sent': 27274, 'errors': 0}
+10:29:37 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 search] round 0: x0 + self-tests for 372 tasks
+10:49:27 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 1190s total_sent=28018
+10:49:30 eval visible n=353 2s
+10:49:32 eval visible n=370 2s
+10:49:32 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 search] round 1: 565 requests
+11:13:37 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=565 1445s total_sent=28583
+11:13:46 eval visible n=508 9s
+11:13:54 eval visible n=516 9s
+11:13:54 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 search] round 2: 533 requests
+11:42:12 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=533 1698s total_sent=29116
+11:42:21 eval visible n=398 9s
+11:42:29 eval visible n=406 9s
+11:42:29 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 search] round 3: 518 requests
+12:15:47 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=518 1998s total_sent=29634
+12:15:49 eval visible n=333 2s
+12:15:52 eval visible n=335 2s
+12:16:58 eval plus n=479 66s
+12:16:58 [qwen2.5-coder-3b-instruct-q4_0_s2] structured search done 6441s
+12:17:01 llm chunk 0 n=2 3s errors=0 total_sent=29636 []
+12:57:16 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 2415s total_sent=30380
+12:58:16 eval plus n=724 60s
+12:58:20 llm chunk 0 n=2 4s errors=0 total_sent=30382 []
+13:13:18 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=744 899s total_sent=31126
+13:14:19 eval plus n=663 60s
+13:14:19 [qwen2.5-coder-3b-instruct-q4_0_s2] free text search done 9882s
+13:14:35 [qwen2.5-coder-3b-instruct-q4_0_s2] selections frozen: ['f03_r2']
+13:14:35 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 fresh] round 0: x0 + self-tests for 169 tasks
+13:23:49 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=338 554s total_sent=31464
+13:23:51 eval visible n=158 2s
+13:24:00 eval visible n=168 8s
+13:24:00 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 fresh] round 1: 248 requests
+13:35:25 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=248 685s total_sent=31712
+13:35:27 eval visible n=220 2s
+13:35:35 eval visible n=223 9s
+13:35:36 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 fresh] round 2: 229 requests
+13:49:09 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=229 813s total_sent=31941
+13:49:11 eval visible n=165 2s
+13:49:19 eval visible n=168 8s
+13:49:19 [local:qwen2.5-coder-3b-instruct-q4_0.gguf s2 fresh] round 3: 225 requests
+14:04:51 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=225 932s total_sent=32166
+14:04:53 eval visible n=144 2s
+14:05:02 eval visible n=148 8s
+14:06:05 eval plus n=212 64s
+14:09:35 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=169 210s total_sent=32335
+14:10:26 eval plus n=151 51s
+14:10:26 [qwen2.5-coder-3b-instruct-q4_0_s2] RUN COMPLETE 13249s rows=10313 calls={'sent': 32335, 'errors': 0}
+14:10:26 === v3 pipeline ALL RUNS DONE ===

@@ -1,0 +1,20 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB
+== Qwen2.5-7B-Instruct 2026-12-07T06:35:34Z
+nothing to do
+== Qwen2.5-Coder-7B-Instruct 2026-12-07T06:35:38Z
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "<REPO>/lm_prior_menu/harness/lm_score.py", line 64, in <module>
+    main()
+  File "<REPO>/lm_prior_menu/harness/lm_score.py", line 43, in main
+    model = AutoModelForCausalLM.from_pretrained(a.model_dir, torch_dtype=torch.bfloat16, device_map="cuda")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4194, in from_pretrained
+    device_map = check_and_set_device_map(device_map)  # warn, error and fix the device map
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/site-packages/transformers/integrations/accelerate.py", line 139, in check_and_set_device_map
+    raise ValueError(
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`

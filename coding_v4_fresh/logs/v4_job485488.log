@@ -1,0 +1,78 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.126.20
+start 2026-12-07T05:55:00Z args: pilot 7B
+2026-12-07 05:55:00 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] round 0: x0 + self-tests for 20 tasks
+2026-12-07 05:57:03 UTC server up: Qwen2.5-Coder-7B-Instruct in 120s (port 49945)
+2026-12-07 05:57:12 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=40 9s out_tok=7069 total_sent=40 errors=0 overflow=0
+2026-12-07 05:57:27 UTC EVAL FAILED visible Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 285, in <module>
+    res = list(pool.imap(fn, jobs, chunksize=1))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 258, in visible_one
+    tk = tasks()[job["task_id"]]
+         ~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'LCB/atcoder/abc369_g'
+
+2026-12-07 05:57:27 UTC FAILED RuntimeError('Traceback (most recent call last):\n  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 285, in <module>\n    res = list(pool.imap(fn, jobs, chunksize=1))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 873, in next\n    raise value\n  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 125, in worker\n    result = (True, func(*args, **kwds))\n                    ^^^^^^^^^^^^^^^^^^^\n  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 258, in visible_one\n    tk = tasks()[job["task_id"]]\n         ~~~~~~~^^^^^^^^^^^^^^^^\nKeyError: \'LCB/atcoder/abc369_g\'\n') Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 498, in main
+    tree = structured_tree(model, 99, ids, "pilot")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 253, in structured_tree
+    _evaluate_new(tree, [(t, c, 0) for t in tids for c in CHAINS])
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 286, in _evaluate_new
+    ev = eval_tests(items_v + items_s)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 205, in eval_tests
+    _run_eval("visible", jobs, _EV, EVAL_VIS)
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 190, in _run_eval
+    log("EVAL FAILED", cmd, p.stderr[-800:]); raise RuntimeError(p.stderr[-800:])
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 285, in <module>
+    res = list(pool.imap(fn, jobs, chunksize=1))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 258, in visible_one
+    tk = tasks()[job["task_id"]]
+         ~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'LCB/atcoder/abc369_g'
+
+
+2026-12-07 05:57:27 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 525, in <module>
+    main()
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 498, in main
+    tree = structured_tree(model, 99, ids, "pilot")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 253, in structured_tree
+    _evaluate_new(tree, [(t, c, 0) for t in tids for c in CHAINS])
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 286, in _evaluate_new
+    ev = eval_tests(items_v + items_s)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 205, in eval_tests
+    _run_eval("visible", jobs, _EV, EVAL_VIS)
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 190, in _run_eval
+    log("EVAL FAILED", cmd, p.stderr[-800:]); raise RuntimeError(p.stderr[-800:])
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 285, in <module>
+    res = list(pool.imap(fn, jobs, chunksize=1))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+  File "<ENV>/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/evaluator4.py", line 258, in visible_one
+    tk = tasks()[job["task_id"]]
+         ~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'LCB/atcoder/abc369_g'

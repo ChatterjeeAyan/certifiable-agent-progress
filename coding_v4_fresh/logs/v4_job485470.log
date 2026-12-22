@@ -1,0 +1,32 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.126.20
+start 2026-12-07T05:48:25Z args: pilot 7B
+2026-12-07 05:48:29 UTC [vllm:Qwen2.5-Coder-7B-Instruct s99 pilot] round 0: x0 + self-tests for 20 tasks
+2026-12-07 05:54:08 UTC FAILED RuntimeError('vLLM server for Qwen2.5-Coder-7B-Instruct exited; see logs/vllm_Qwen2.5-Coder-7B-Instruct.log') Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 498, in main
+    tree = structured_tree(model, 99, ids, "pilot")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 245, in structured_tree
+    recs = llm_batch(reqs); n = len(tids)
+           ^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 160, in llm_batch
+    Server.ensure(m.split(":", 1)[1])
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 97, in ensure
+    if cls.proc.poll() is not None: raise RuntimeError(f"vLLM server for {name} exited; see logs/vllm_{name}.log")
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: vLLM server for Qwen2.5-Coder-7B-Instruct exited; see logs/vllm_Qwen2.5-Coder-7B-Instruct.log
+
+Traceback (most recent call last):
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 525, in <module>
+    main()
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 498, in main
+    tree = structured_tree(model, 99, ids, "pilot")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 245, in structured_tree
+    recs = llm_batch(reqs); n = len(tids)
+           ^^^^^^^^^^^^^^^
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 160, in llm_batch
+    Server.ensure(m.split(":", 1)[1])
+  File "<REPO>/coding_v4_fresh/harness/runner4.py", line 97, in ensure
+    if cls.proc.poll() is not None: raise RuntimeError(f"vLLM server for {name} exited; see logs/vllm_{name}.log")
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: vLLM server for Qwen2.5-Coder-7B-Instruct exited; see logs/vllm_Qwen2.5-Coder-7B-Instruct.log

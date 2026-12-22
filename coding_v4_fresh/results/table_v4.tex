@@ -1,0 +1,26 @@
+\begin{table*}[!ht]
+\caption{Pre-registered coding study v4 on fresh LiveCodeBench problems: $N=234$ search tasks per run, $\delta=0.05$, success,
+gains and bounds in percentage points. Arm 2 selects, among the same $K=16$ structured configurations as v3, the one with the
+largest exact conditional McNemar lower bound $L$ at $b=4$ bits (primary certificate, bold when $L>0$). ``LM price'' certifies
+the same configuration and outcomes at its price as text under the Qwen2.5-7B-Instruct prior. Free text: best of 4 proposals by
+Qwen2.5-32B-Instruct (bits, empirical gain) and the certification-aware free-text bound. Holdout: select on split A, certify on B
+at 0 bits. Compute-matched: gain of the arm-2 configuration over the default with $k^*$ samples and execution-based majority vote
+($k^*$: gain, $L$ at 4 bits). Fresh: empirical gain over the default on the 105 sealed tasks.}
+\label{tab:v4}
+\centering\scriptsize\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{llrlrrrrrrrrr}
+\toprule
+Model & seed & default & arm 2 config & gain & $n_{10}/n_{01}$ & $L$ @4b & LM price (b, $L$) & best free text (b, gain) & free-text $L$ & holdout $L$ & compute-matched & fresh gain \\
+\midrule
+Coder-7B & 0 & 16.7 & resample/vis/3 & +9.0 & 21/0 & \textbf{+2.1} & 372, $-$78.2 & 172, $-$0.9 & $-$57.5 & +1.6 & 4: +4.7, $-$0.1 & +7.6 \\
+Coder-7B & 1 & 17.9 & resample/vis/3 & +7.3 & 17/0 & \textbf{+1.2} & 372, $-$76.7 & 255, $-$2.1 & $-$50.7 & $-$0.4 & 4: +5.1, \textbf{+0.1} & +5.7 \\
+Coder-7B & 2 & 15.8 & resample/self/3 & +6.0 & 14/0 & \textbf{+0.6} & 470, $-$82.0 & 143, +0.9 & $-$55.8 & $-$0.4 & 5: +1.7, $-$5.9 & +6.7 \\
+Coder-14B & 0 & 23.1 & resample/self/3 & +6.4 & 15/0 & \textbf{+0.8} & 470, $-$82.4 & 230, +0.9 & $-$33.6 & +0.5 & 5: +4.7, $-$0.1 & +4.8 \\
+Coder-14B & 1 & 23.9 & resample/self/3 & +6.4 & 15/0 & \textbf{+0.8} & 470, $-$82.4 & 169, +0.0 & $-$29.5 & $-$0.4 & 5: +3.4, $-$3.3 & +3.8 \\
+Coder-14B & 2 & 23.1 & resample/vis/3 & +5.1 & 12/0 & \textbf{+0.3} & 372, $-$74.5 & 189, $-$0.4 & $-$50.8 & $-$0.4 & 4: +3.8, $-$1.4 & +6.7 \\
+Coder-32B & 0 & 29.9 & resample/vis/3 & +4.3 & 10/0 & \textbf{+0.1} & 372, $-$73.6 & 204, $-$6.0 & $-$57.3 & $-$3.1 & 4: +5.1, \textbf{+0.3} & +6.7 \\
+Coder-32B & 1 & 29.5 & resample/vis/3 & +3.4 & 8/0 & $-$0.9 & 372, $-$72.5 & 152, $-$3.8 & $-$53.7 & $-$3.1 & 4: +3.8, $-$2.1 & +5.7 \\
+Coder-32B & 2 & 26.5 & repair/vis/3 & +6.8 & 16/0 & \textbf{+1.0} & 339, $-$73.5 & 186, $-$0.4 & $-$53.7 & +0.8 & 4: +6.4, \textbf{+0.4} & +4.8 \\
+\bottomrule
+\end{tabular}
+\end{table*}

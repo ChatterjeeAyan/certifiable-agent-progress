@@ -1,0 +1,24 @@
+N=6 alpha=0.05 th0=0.2: alpha*(th0)=0.04  reduced-grid max=0.04  at (2, np.float64(0.2), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=6 alpha=0.01 th0=0.2: alpha*(th0)=0.008  reduced-grid max=0.008  at (3, np.float64(0.2), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=6 alpha=0.01 th0=0.35: alpha*(th0)=0.0052521875  reduced-grid max=0.0052521875  at (5, np.float64(0.35), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=6 alpha=0.05 th0=0.35: alpha*(th0)=0.042875  reduced-grid max=0.042875  at (3, np.float64(0.35), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=6 alpha=0.01 th0=0.8: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=6 alpha=0.05 th0=0.8: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=6 alpha=0.01 th0=0.65: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=6 alpha=0.05 th0=0.65: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=8 alpha=0.05 th0=0.2: alpha*(th0)=0.04  reduced-grid max=0.04  at (2, np.float64(0.2), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=8 alpha=0.01 th0=0.2: alpha*(th0)=0.008  reduced-grid max=0.008  at (3, np.float64(0.2), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=8 alpha=0.05 th0=0.35: alpha*(th0)=0.042875  reduced-grid max=0.042875  at (3, np.float64(0.35), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=8 alpha=0.01 th0=0.35: alpha*(th0)=0.0090075016  reduced-grid max=0.0090075016  at (7, np.float64(0.35), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=8 alpha=0.01 th0=0.8: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=8 alpha=0.05 th0=0.8: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=8 alpha=0.05 th0=0.65: alpha*(th0)=0.049022279  reduced-grid max=0.049022279  at (7, np.float64(0.65), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=8 alpha=0.01 th0=0.65: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=10 alpha=0.01 th0=0.2: alpha*(th0)=0.008  reduced-grid max=0.008  at (3, np.float64(0.2), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=10 alpha=0.05 th0=0.2: alpha*(th0)=0.04  reduced-grid max=0.04  at (2, np.float64(0.2), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=10 alpha=0.05 th0=0.35: alpha*(th0)=0.042875  reduced-grid max=0.042875  at (3, np.float64(0.35), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=10 alpha=0.01 th0=0.35: alpha*(th0)=0.0090075016  reduced-grid max=0.0090075016  at (7, np.float64(0.35), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=10 alpha=0.01 th0=0.8: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=10 alpha=0.05 th0=0.8: alpha*(th0)=0  reduced-grid max=0  at None  ok 
+N=10 alpha=0.05 th0=0.65: alpha*(th0)=0.049022279  reduced-grid max=0.049022279  at (7, np.float64(0.65), 0, 0.0, 0, 0.0, 0, 0)  ok 
+N=10 alpha=0.01 th0=0.65: alpha*(th0)=0  reduced-grid max=0  at None  ok 

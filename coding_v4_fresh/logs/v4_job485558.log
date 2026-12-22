@@ -1,0 +1,23 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB, 580.126.20
+start 2026-12-07T06:23:56Z args: pilot 32B
+2026-12-07 06:23:56 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 0: x0 + self-tests for 20 tasks
+2026-12-07 06:26:29 UTC server up: Qwen2.5-Coder-32B-Instruct in 150s (port 58099)
+2026-12-07 06:27:21 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=40 52s out_tok=10658 total_sent=40 errors=0 overflow=0
+2026-12-07 06:27:33 UTC eval visible n=38 12s
+2026-12-07 06:27:33 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 1: 43 requests
+2026-12-07 06:28:27 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=43 54s out_tok=22380 total_sent=83 errors=0 overflow=0
+2026-12-07 06:28:39 UTC eval visible n=77 12s
+2026-12-07 06:28:39 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 2: 41 requests
+2026-12-07 06:30:33 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=41 114s out_tok=29701 total_sent=124 errors=0 overflow=0
+2026-12-07 06:30:45 UTC eval visible n=66 12s
+2026-12-07 06:30:45 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] round 3: 41 requests
+2026-12-07 06:33:42 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=41 177s out_tok=31363 total_sent=165 errors=0 overflow=0
+2026-12-07 06:33:43 UTC eval visible n=54 1s
+2026-12-07 06:33:57 UTC eval hidden n=34 14s
+2026-12-07 06:33:57 UTC [vllm:Qwen2.5-Coder-32B-Instruct s99 pilot] compute-matched samples: 80 requests
+2026-12-07 06:34:49 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=80 52s out_tok=29098 total_sent=245 errors=0 overflow=0
+2026-12-07 06:35:04 UTC eval visible n=74 14s
+2026-12-07 06:35:24 UTC eval hidden n=76 20s
+2026-12-07 06:35:24 UTC PILOT 32B: 20 tasks, 688s, default passes 8, calls={'sent': 245, 'errors': 0, 'overflow': 0}
+2026-12-07 06:35:24 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+end 2026-12-07T06:35:30Z

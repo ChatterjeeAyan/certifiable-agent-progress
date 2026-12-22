@@ -1,0 +1,13 @@
+{"id": "default", "bits": 37.3943332380639, "n_tokens": 28, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r0_e0_f0", "bits": 37.3943332380639, "n_tokens": 28, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r0_e0_f1", "bits": 305.8389227461142, "n_tokens": 68, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r0_e0_f2", "bits": 298.7154823806535, "n_tokens": 68, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r0_e2_f0", "bits": 492.63861781969297, "n_tokens": 285, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r0_e2_f1", "bits": 687.0174712280294, "n_tokens": 325, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r0_e2_f2", "bits": 683.603870878092, "n_tokens": 325, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r1_e0_f0", "bits": 211.0560906242298, "n_tokens": 56, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r1_e0_f1", "bits": 459.4315462846199, "n_tokens": 96, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r1_e0_f2", "bits": 455.4346468521419, "n_tokens": 96, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r1_e2_f0", "bits": 926.4351425803707, "n_tokens": 387, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r1_e2_f1", "bits": 1101.1320719690307, "n_tokens": 427, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}
+{"id": "s_r1_e2_f2", "bits": 1096.99137261006, "n_tokens": 427, "gguf": "Qwen2.5-3B-Instruct-Q4_0.gguf"}

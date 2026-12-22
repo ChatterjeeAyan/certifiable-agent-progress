@@ -1,0 +1,124 @@
+hid,text,round,model,seed,proposal_key,feedback_prompt_sha,bits,bits_3b,n_tokens
+f00_r1,Please complete the following Python function. Response with the complete function implementation (including any imports it needs) in a single ```python code block.,1,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,0,b3497d59c1aca336300ae482b80357f07d38a6b95bb6d4a936c567cdf2cc068e,,81.46244069278136,86.78330589365711,29
+f01_r1,Please complete the following Python function.,1,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,0,bc8871394153a63ab4a1c8c14fdc92ccff13bf77f7d077c119059e53080ccfc1,,51.607829040892376,73.60997881282215,8
+f02_r2,"[pass rate 0.420]
+
+Please complete the following Python function:",2,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,0,181b5bfacd918cd60a3b0827200c5deb73bb6aa84eb74eebaef848956c931a0f,bae659855e64,208.6084853473986,214.35743811330974,18
+f03_r2,Please complete the following Python function.,2,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,0,f3854f6451fe1fe74366662334de25b42700f2a5ddb0d94e34a9a1f7c36c451c,bae659855e64,51.607829040892376,73.60997881282215,8
+f00_r1,"""Implement the function that calculates the factorial of a non-negative integer m. The function should also count the number of digits.
+
+Testing Sample (Unit Checks): (10 points) Attempt adding multiple input assertions within a single unit test to cover edge cases such as input less than 0 or 1.""
+```python
+# Test function
+def factorial(n):
+    if n < 0:
+        return ""Input must be a non-negative integer.""
+    if n == 0 or n == 1:
+        return 1
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+
+# Test cases
+def test_factorial():
+    test_cases = [
+        (0, 1),
+        (1, 1),
+        (5, 120),
+        (10, 3628800),
+        # Add more unit test cases as needed.
+    ]
+    for i, (input_val, expected_output) in enumerate(test_cases):
+        result = factorial(input_val)
+        assert result == expected_output, f""Test case {i+1} failed: Expected {expected_output}, got {result}""
+    print(""All test cases passed successfully."")
+```
+
+This test case covers several scenarios, including edge cases like negativeinputs and input lengths of less than 2.",1,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,1,1dca99d8097759033456e78c01f291e839709543c9165c25fd584b0b0e2c69ca,,749.5933878645635,730.879036615445,282
+f01_r1,"""Implement a function `query_result` within a Python class that returns a list of tuples of results. The function should return a list of tuples of results, where each tuple contains at least two elements: column name and corresponding value. The function should handle various data types within each result column, converting them to a format suitable for output. The results should be organized by column names in descending chronological order. Test the function with various data points to ensure it behaves as expected.",1,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,1,820c1671b4ffd8841ad83d11d6ec18e7d6db184f58fe5137026108680cf67df2,,475.8637206243748,445.92431726628405,96
+f02_r2,"""Compose a Python class with a method `query_result` that returns a list of tuples of results. This method should take data as input, convert them if necessary, and return a list of tuples. The results should be organized by column names in descending chronological order. Test the class with various data points to ensure it behaves as expected.",2,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,1,5a50f4e050cc31ad8c27405196fe30c23f0f7899aa25cc5aeed35aac6f785059,7caf0a89f72a,414.1152694737958,335.8564170374227,69
+f03_r2,"Write a Python function that returns a list of tuples of results. Each tuple contains at least two elements: column name and corresponding value. The function should handle various data types within each result column, converting them to a format suitable for output. The results should be organized by column names in descending chronological order. Test the function with various data points to ensure it behaves as expected.",2,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,1,58d63b894270d7fe76a01744d718b89077b71e77858d47c1e14592e3087c3547,7caf0a89f72a,342.0869608395634,300.94241210549023,76
+f00_r1,Complete the function that calculates the sum of digits of a given integer.,1,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,2,af9c62e0fa9190dedc2ee55d2339a9ebcedf673cdb6ee6db0621b0df34942315,,117.99345126349125,101.20794137043373,15
+f01_r1,"""Complete the following Python function to remove hyphens from a single word. Here's a test case: 'Hello World'.""
+
+```
+def remove_hyphens(word):
+    """"""
+    Strip hyphens from a single word.
+
+    Args:
+    word (str): The word to process.
+
+    Returns:
+    str: The processed word without hyphens.
+    """"""
+    return word.replace(""-"", """")
+```
+
+```python
+def test_remove_hyphens():
+    """"""Test the function with two scenarios.""""""
+
+    test_cases = [
+        (""Hello World"", ""HelloWorld""),
+        (""Python Language"", ""PythonLanguage""),
+        (""AI Programming"", ""AIProgramming""),
+        (""Test Case"", ""TestCase""),
+    ]
+
+    for word, expected in test_cases:
+        result = remove_hyphens(word)
+        assert result == expected, f""Expected {expected}, got {result} for input {word}""
+    print(""All hidden unit tests passed!"")
+```",1,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,2,19f770b0f0e00aa0fbad563acfb36d91622f84c0cd8cec7348ecfec1a398c94d,,521.3298546424801,494.80328319647975,199
+f02_r2,"""Complete the following Python function to extract the substring of a given string that starts with a specific prefix.""
+
+```python
+def extract_prefix(text, prefix):
+    """"""
+    Extract the substring from the given text that starts with the specified prefix.
+
+    Args:
+    text (str): The string from which to extract the prefix.
+    prefix (str): The prefix to extract from the text.
+
+    Returns:
+    str: The extracted substring.
+    """"""
+    if text.startswith(prefix):
+        return text
+    else:
+        return """"
+```",2,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,2,b6ce5d16811f568cb40a2152fe8b26f5d496d00ac0c27d3ea3004bbec2b6e33b,76f9a7f9cd85,203.8531807467596,202.64865408377432,108
+f03_r2,"Complete the following Python function to remove hyphens from a single word. Here's a test case: 'Hello World'.
+
+```python
+def remove_hyphens(word):
+    """"""
+    Strip hyphens from a single word.
+
+    Args:
+    word (str): The word to process.
+
+    Returns:
+    str: The processed word without hyphens.
+    """"""
+    return word.replace(""-"", """")
+```",2,local:qwen2.5-coder-0.5b-instruct-q4_0.gguf,2,9b4f2d500d34207083a194888bbf55c9b5804b60c3d969caab28f562566a840e,76f9a7f9cd85,245.17226008644587,225.79158920610368,85
+f00_r1,"Implement a Python function with a given docstring. Respond with the complete function implementation (including any necessary imports) in a single ```python code block, ensuring the function is correct and passes all hidden unit tests.",1,local:qwen2.5-coder-1.5b-instruct-q4_0.gguf,0,f57f40f1af5a1c045cdc6880a40ceeaff6698a37a8142207bae87879f729d2fe,,138.24303648958235,139.58463626027734,43
+f01_r1,"Demonstrate a comprehensive understanding of the given task requirements by providing a complete, efficient, and bug-free Python function. Ensure that the function accepts applicable parameters and returns the desired output. The function should include its own docstring to document the purpose, inputs, and outputs. Additionally, include a set of example assertions to validate the correctness of the function.",1,local:qwen2.5-coder-1.5b-instruct-q4_0.gguf,0,2567804e1e464df83f38b40a2e83e93e10ed8d2fecff4161823c007de330896d,,308.47483838090983,274.63997410997007,71
+f02_r2,"Write a function in Python that meets the requirements specified in the docstring. Ensure the function is comprehensive, efficient, and error-free, incorporating its own docstring for proper documentation. Additionally, include example assertions to test the function's correctness across various scenarios.",2,local:qwen2.5-coder-1.5b-instruct-q4_0.gguf,0,742cdc032cc5653e7eaa575f8624e447db3beab2c0a959bd57e2b73bc216b712,52a198b2de20,260.2319403286496,230.4252589032038,52
+f03_r2,"""Write a Python function with a given docstring and a detailed explanation of your approach in the docstring. Respond with the complete function implementation (including any necessary imports) in a single ```python code block, ensuring the function is correct and passes all hidden unit tests.""
+
+Expected pass rates: 
+
+0.905
+
+0.723
+
+0.615",2,local:qwen2.5-coder-1.5b-instruct-q4_0.gguf,0,69e993ffd23a4f85800798b70066b1bfec634b8e9dfd0e164935f63b42dd94a3,52a198b2de20,307.60767983449745,292.900124028924,77
+f00_r1,"Please provide the Python implementation of a function that fulfills the given requirement. Your solution must be contained within a single ```python code block, ensuring it works across various edge cases.",1,local:qwen2.5-coder-3b-instruct-q4_0.gguf,0,4ad0c98d96a84ef249895f70d80efa36309e67f1b0b865706da951f700ae2743,,164.6475865539068,167.586106317643,37
+f01_r1,"Complete the following Python function. If the function is called with any arguments, it should return two distinct integers that sum up to the first argument, where both integers are greater than zero and their greatest common divisor is 1 (co-prime). Ensure the returned integers are not equal to the given argument. The helper function (not in the main function) can compute if two numbers are co-prime.",1,local:qwen2.5-coder-3b-instruct-q4_0.gguf,0,94acda25d6c004270659f2df285e50ddc580d9ad943a35961368f7f9a3f34b7d,,322.1969004414123,297.12282363699876,82
+f02_r2,"""Implement a function that takes an integer as input, and returns two distinct positive integers that add up to the input and are co-prime. The function should handle edge cases such as when the input is less than 3 or is odd, and it should use an efficient algorithm to find co-prime numbers. Your solution should be self-contained within a single ```python code block.",2,local:qwen2.5-coder-3b-instruct-q4_0.gguf,0,3430d08931fe605194a6e1b7af27e2206207cc7f6ab1ac6c36dabe07167f3c77,ed55a47ccf75,261.320193564979,282.5128410297858,78
+f03_r2,"Implement the Python function with its docstring and all necessary imports. This function should handle any integer input and return a pair of co-prime integers whose sum equals the input, ensuring they are greater than zero. The hint is to use Euclid's algorithm to determine if two numbers are coprime.",2,local:qwen2.5-coder-3b-instruct-q4_0.gguf,0,99c1f62a635cf712986c070a1307b95dd88fa8eb0edde4892246360c4bed01b2,ed55a47ccf75,294.75279062326405,243.65549815776984,62

@@ -1,0 +1,36 @@
+N=30 alpha=7.629e-07 alpha*=4.76837e-07 (k*=21) strata-search max=4.76837e-07 (1.0000 alpha*) structured max=4.76837e-07 (1.0000 alpha*) ok
+   best strata: ([1, 1, 8, 9, 11], [0.0, 0.5, 0.0, 0.5, 0.5], [0.0, 0.5, 0.0, 0.5, 0.5])
+   best structured: ('F1', 21, 0, 9)
+N=30 alpha=0.0001953 alpha*=0.000162457 (k*=30) strata-search max=0.000162457 (1.0000 alpha*) structured max=0.000155374 (0.9564 alpha*) ok
+   best strata: ([29, 1], [0.5, 0.5], [0.5, 0.5])
+   best structured: ('F1', 27, 0, 3)
+N=30 alpha=0.05 alpha*=0.0493686 (k*=30) strata-search max=0.0493686 (1.0000 alpha*) structured max=0.0481262 (0.9748 alpha*) ok
+   best strata: ([29, 1], [0.5, 0.5], [0.5, 0.5])
+   best structured: ('F1', 18, 0, 12)
+N=40 alpha=7.629e-07 alpha*=7.00587e-07 (k*=33) strata-search max=7.00587e-07 (1.0000 alpha*) structured max=7.00587e-07 (1.0000 alpha*) ok
+   best strata: ([16, 5, 10, 7, 2], [0.5, 0.0, 0.5, 0.5, 0.0], [0.5, 0.0, 0.5, 0.5, 0.0])
+   best structured: ('F1', 33, 0, 7)
+N=40 alpha=0.0001953 alpha*=0.000162457 (k*=30) strata-search max=0.000162457 (1.0000 alpha*) structured max=0.000162457 (1.0000 alpha*) ok
+   best strata: ([10, 30], [0.0, 0.5], [0.0, 0.5])
+   best structured: ('F1', 30, 0, 10)
+N=40 alpha=0.05 alpha*=0.0494359 (k*=37) strata-search max=0.0494354 (1.0000 alpha*) structured max=0.0494359 (1.0000 alpha*) ok
+   best strata: ([6, 3, 2, 7, 22], [0.49755, 0.0, 0.5, 0.50068, 0.50045], [0.50245, 0.0, 0.5, 0.49932, 0.49955])
+   best structured: ('F1', 37, 0, 3)
+N=50 alpha=7.629e-07 alpha*=7.00587e-07 (k*=33) strata-search max=7.00587e-07 (1.0000 alpha*) structured max=7.00587e-07 (1.0000 alpha*) ok
+   best strata: ([17, 5, 28], [0.0, 0.5, 0.5], [0.0, 0.5, 0.5])
+   best structured: ('F1', 33, 0, 17)
+N=50 alpha=0.0001953 alpha*=0.000194065 (k*=44) strata-search max=0.000194065 (1.0000 alpha*) structured max=0.000194065 (1.0000 alpha*) ok
+   best strata: ([11, 6, 5, 28], [0.5, 0.0, 0.5, 0.5], [0.5, 0.0, 0.5, 0.5])
+   best structured: ('F1', 44, 0, 6)
+N=50 alpha=0.05 alpha*=0.0494359 (k*=37) strata-search max=0.0494359 (1.0000 alpha*) structured max=0.0494359 (1.0000 alpha*) ok
+   best strata: ([25, 13, 12], [0.5, 0.0, 0.5], [0.5, 0.0, 0.5])
+   best structured: ('F1', 37, 0, 13)
+N=60 alpha=7.629e-07 alpha*=7.00587e-07 (k*=33) strata-search max=6.91306e-07 (0.9868 alpha*) structured max=7.00587e-07 (1.0000 alpha*) ok
+   best strata: ([20, 40], [0.0, 0.5], [0.0, 0.5])
+   best structured: ('F1', 33, 0, 27)
+N=60 alpha=0.0001953 alpha*=0.000194065 (k*=44) strata-search max=0.000194065 (1.0000 alpha*) structured max=0.000194065 (1.0000 alpha*) ok
+   best strata: ([8, 8, 44], [0.0, 0.0, 0.5], [0.0, 0.0, 0.5])
+   best structured: ('F1', 44, 0, 16)
+N=60 alpha=0.05 alpha*=0.0494359 (k*=37) strata-search max=0.0491853 (0.9949 alpha*) structured max=0.0494359 (1.0000 alpha*) ok
+   best strata: ([53, 1, 6], [0.5, 0.0, 0.0], [0.5, 0.0, 0.0])
+   best structured: ('F1', 37, 0, 23)

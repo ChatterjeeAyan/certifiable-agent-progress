@@ -1,0 +1,116 @@
+08:10:53 structured round 0: 8 requests
+08:10:56 llm chunk 0 n=8 3s errors=0 total_sent=8 []
+08:10:58 eval visible n=6 2s
+08:11:15 structured round 0: 4 requests
+08:11:19 llm chunk 0 n=4 4s errors=0 total_sent=12 []
+08:11:21 eval visible n=4 2s
+08:11:21 structured round 1: 4 requests
+08:11:25 llm chunk 0 n=4 4s errors=0 total_sent=16 []
+08:11:26 eval visible n=4 2s
+08:11:26 structured round 2: 2 requests
+08:11:28 llm chunk 0 n=2 2s errors=0 total_sent=18 []
+08:11:30 eval visible n=1 2s
+08:11:34 eval plus n=1 4s
+08:13:18 structured round 0: 6492 requests
+08:14:00 llm chunk 0 n=512 42s errors=15 total_sent=530 ['host.llm() per-frame token ceiling (2.0M) reached — chunk the work, lower max_tokens, or use a haiku-class model', 'host.llm() per-frame token ceiling (2.0M) reached — chunk the work, lower max_tokens, or use a haiku-class model']
+08:28:18 launch pipeline in fresh kernel .venv/bcos/bin/python cache size 515
+08:28:18 structured round 0: 6492 requests
+08:28:58 llm chunk 0 n=512 40s errors=0 total_sent=512 []
+08:53:47 LOCAL RUN start (amendment 1)
+08:53:47 structured round 0: 2164 requests
+09:13:19 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2164 1172s total_sent=2164
+09:13:30 eval visible n=2149 11s
+09:13:30 structured round 1: 1179 requests
+09:25:54 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1179 744s total_sent=3343
+09:26:03 eval visible n=756 9s
+09:26:03 structured round 2: 1109 requests
+09:40:13 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1109 850s total_sent=4452
+09:40:21 eval visible n=471 9s
+09:40:21 structured seed 0 done: 6492 episode rows
+09:40:21 structured round 0: 2164 requests
+09:42:22 eval plus n=3376 120s
+10:00:37 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2164 1215s total_sent=6616
+10:00:47 eval visible n=2080 11s
+10:00:47 structured round 1: 1206 requests
+10:13:39 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1206 771s total_sent=7822
+10:13:48 eval visible n=794 9s
+10:13:48 structured round 2: 1111 requests
+10:28:05 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1111 858s total_sent=8933
+10:28:14 eval visible n=474 9s
+10:28:14 structured seed 1 done: 6492 episode rows
+10:28:14 structured round 0: 2164 requests
+10:30:09 eval plus n=3348 115s
+10:48:37 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2164 1223s total_sent=11097
+10:48:49 eval visible n=2057 12s
+10:48:49 structured round 1: 1185 requests
+11:01:25 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1185 757s total_sent=12282
+11:01:35 eval visible n=793 9s
+11:01:35 structured round 2: 1097 requests
+11:15:18 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1097 823s total_sent=13379
+11:15:26 eval visible n=448 9s
+11:15:26 structured seed 2 done: 6492 episode rows
+11:17:20 eval plus n=3298 113s
+11:17:21 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2 1s total_sent=13381
+11:17:23 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2 2s total_sent=13383
+11:17:24 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2 1s total_sent=13385
+11:26:38 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1082 554s total_sent=14467
+11:41:42 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1082 905s total_sent=15549
+11:48:21 LOCAL RUN resume after venv rebuild; LOCAL_PY venv_lcp/bin/python cache 16576
+11:48:21 structured seed 0 done: 6492 episode rows
+11:48:21 structured seed 1 done: 6492 episode rows
+11:48:21 structured seed 2 done: 6492 episode rows
+11:59:25 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1082 664s total_sent=1082
+12:01:03 eval plus n=3194 98s
+12:01:03 free-text round 1 done: 3246 rows
+12:01:03 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2 1s total_sent=1084
+12:01:04 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2 1s total_sent=1086
+12:01:05 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=2 1s total_sent=1088
+12:12:19 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1082 674s total_sent=2170
+12:29:16 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1082 1016s total_sent=3252
+12:38:54 local local:qwen2.5-coder-0.5b-instruct-q4_0.gguf n=1082 578s total_sent=4334
+12:40:13 eval plus n=3190 79s
+12:40:13 free-text round 2 done: 3246 rows
+12:40:13 ALL DONE rows=25968 calls_sent={'sent': 4334, 'errors': 0}
+12:40:13 MODEL DONE local:qwen2.5-coder-0.5b-instruct-q4_0.gguf rows=25968
+12:40:13 structured round 0: 2164 requests
+13:52:22 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=2164 4329s total_sent=6498
+13:52:32 eval visible n=2052 10s
+13:52:32 structured round 1: 770 requests
+14:16:03 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=770 1410s total_sent=7268
+14:16:05 eval visible n=451 2s
+14:16:05 structured round 2: 710 requests
+14:43:06 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=710 1621s total_sent=7978
+14:43:14 eval visible n=165 9s
+14:43:14 structured seed 0 done: 6492 episode rows
+14:44:53 eval plus n=2655 98s
+14:44:54 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=2 1s total_sent=7980
+15:07:05 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=1082 1331s total_sent=9062
+15:08:12 eval plus n=1064 66s
+15:08:12 free-text round 1 done: 1082 rows
+15:08:13 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=2 2s total_sent=9064
+15:36:04 local local:qwen2.5-coder-1.5b-instruct-q4_0.gguf n=1082 1671s total_sent=10146
+15:37:26 eval plus n=1079 81s
+15:37:26 free-text round 2 done: 1082 rows
+15:37:26 ALL DONE rows=8656 calls_sent={'sent': 10146, 'errors': 0}
+15:37:26 MODEL DONE local:qwen2.5-coder-1.5b-instruct-q4_0.gguf rows=8656
+15:37:26 structured round 0: 2164 requests
+17:21:52 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=2164 6266s total_sent=12310
+17:22:03 eval visible n=2086 10s
+17:22:03 structured round 1: 525 requests
+17:54:48 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=525 1965s total_sent=12835
+17:54:56 eval visible n=410 9s
+17:54:56 structured round 2: 430 requests
+18:29:23 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=430 2067s total_sent=13265
+18:29:32 eval visible n=226 9s
+18:29:32 structured seed 0 done: 6492 episode rows
+18:30:53 eval plus n=2711 80s
+18:30:55 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=2 2s total_sent=13267
+19:18:54 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=1082 2878s total_sent=14349
+19:19:58 eval plus n=1067 65s
+19:19:58 free-text round 1 done: 1082 rows
+19:20:02 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=2 3s total_sent=14351
+20:05:21 local local:qwen2.5-coder-3b-instruct-q4_0.gguf n=1082 2719s total_sent=15433
+20:06:14 eval plus n=1072 53s
+20:06:14 free-text round 2 done: 1082 rows
+20:06:14 ALL DONE rows=8656 calls_sent={'sent': 15433, 'errors': 0}
+20:06:14 MODEL DONE local:qwen2.5-coder-3b-instruct-q4_0.gguf rows=8656

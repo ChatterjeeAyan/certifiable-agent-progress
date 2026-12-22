@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\caption{Pre-registered coding replication (v3): $N=372$ search tasks per run, $\delta=0.05$, gains and bounds in percentage points
+over the default (one call). Arm 2 selects, among $K=16$ structured configurations (mode/tests/extra attempts), the one with the
+largest exact conditional McNemar lower bound $L$ at $b=4$ bits (primary certificate, bold when $L>0$); $L_{\rm dp}$ is the
+discordant-pair bound (v2 primary). ``LM price'' certifies the same configuration and outcomes at its price as text under the
+Qwen2.5-7B prior. Free text: best of 4 proposals by a hosted model (bits, empirical gain) and the certification-aware free-text
+bound. Holdout: select on split A, certify on B ($N_B=181$) at 0 bits. Fresh: empirical gain of the arm-2 configuration on the 169
+sealed tasks.}
+\label{tab:v3}
+\centering\small
+\begin{tabular}{llllrrrrrrrr}
+\toprule
+Model & seed & arm 2 config & gain & $n_{10}/n_{01}$ & $L$ @4b & $L_{\rm dp}$ @4b & LM price (b, $L$) & best free text (b, gain) & free-text $L$ & holdout $L$ & fresh gain \\
+\midrule
+Coder-1.5B & 0 & resample/self/3 & +16.4 & 64/3 & \textbf{+8.2} & +8.6 & 483, $-$79.7 & 717, +3.2 & $-$90.5 & +8.1 & +9.5 \\
+Coder-1.5B & 1 & resample/self/3 & +14.2 & 55/2 & \textbf{+6.7} & +7.0 & 483, $-$78.0 & 715, +0.0 & $-$90.0 & +5.4 & +11.2 \\
+Coder-1.5B & 2 & resample/self/3 & +15.6 & 59/1 & \textbf{+8.0} & +8.4 & 483, $-$78.5 & 633, +2.4 & $-$87.9 & +6.7 & +9.5 \\
+Coder-3B & 0 & resample/self/3 & +12.1 & 46/1 & \textbf{+5.3} & +5.5 & 483, $-$75.9 & 693, $-$0.5 & $-$88.6 & +4.2 & +8.9 \\
+Coder-3B & 1 & resample/self/3 & +9.7 & 39/3 & \textbf{+3.3} & +3.0 & 483, $-$74.8 & 950, $-$1.6 & $-$83.7 & +3.0 & +7.1 \\
+Coder-3B & 2 & resample/self/3 & +8.9 & 36/3 & \textbf{+2.7} & +2.4 & 483, $-$74.0 & 637, $-$3.5 & $-$86.7 & +3.1 & +10.1 \\
+\bottomrule
+\end{tabular}
+\end{table*}

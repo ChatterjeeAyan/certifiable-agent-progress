@@ -1,0 +1,40 @@
+{
+ "P1_certified_runs": 6,
+ "P1_runs": 9,
+ "P1_met": false,
+ "S1_task_certified": 9,
+ "S2_text_kl_or_eb_certified": 0,
+ "S2_text_bet_certified": 0,
+ "S2_text_task_certified": 0,
+ "S3_sealed_cover": 9,
+ "S3_sealed_env_certified_0bits": 7,
+ "S6_certified_fraction_by_n": {
+  "qwen14b": {
+   "12": 0.0,
+   "24": 0.033,
+   "36": 0.64,
+   "48": 0.973,
+   "72": 1.0
+  },
+  "qwen32b": {
+   "12": 0.0,
+   "24": 0.0,
+   "36": 0.0,
+   "48": 0.0,
+   "72": 0.0
+  },
+  "qwen7b": {
+   "12": 0.0,
+   "24": 0.007,
+   "36": 0.68,
+   "48": 1.0,
+   "72": 1.0
+  }
+ },
+ "S7_runner_up_env_certified_8bits": 0,
+ "S7_runner_up_task_certified_8bits": 0,
+ "text_bits_range": [
+  88.5689066810051,
+  434.4949391942016
+ ]
+}

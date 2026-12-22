@@ -1,0 +1,122 @@
+{
+ "n_repos": 41,
+ "n_instances": 300,
+ "repo_size_min_median_max": [
+  1,
+  7.0,
+  17
+ ],
+ "required_capacity_bits": {
+  "0": 4.321928094887363,
+  "2": 6.321928094887363,
+  "3": 7.321928094887363,
+  "4": 8.321928094887362
+ },
+ "constant_gain_required": [
+  {
+   "bits": 0,
+   "n_repos": 41,
+   "eps_required": 0.07580222686676263
+  },
+  {
+   "bits": 2,
+   "n_repos": 41,
+   "eps_required": 0.11279926196856582
+  },
+  {
+   "bits": 3,
+   "n_repos": 41,
+   "eps_required": 0.13177220500218634
+  },
+  {
+   "bits": 4,
+   "n_repos": 41,
+   "eps_required": 0.1510686318658736
+  }
+ ],
+ "instance_model_required_p10": [
+  {
+   "p01": 0.0,
+   "bits": "2",
+   "p10_for_power_0_8": 0.16,
+   "p10_for_power_0_5": 0.14
+  },
+  {
+   "p01": 0.0,
+   "bits": "3",
+   "p10_for_power_0_8": 0.18,
+   "p10_for_power_0_5": 0.16
+  },
+  {
+   "p01": 0.0,
+   "bits": "4",
+   "p10_for_power_0_8": 0.2,
+   "p10_for_power_0_5": 0.18
+  },
+  {
+   "p01": 0.01,
+   "bits": "2",
+   "p10_for_power_0_8": 0.16,
+   "p10_for_power_0_5": 0.14
+  },
+  {
+   "p01": 0.01,
+   "bits": "3",
+   "p10_for_power_0_8": 0.18,
+   "p10_for_power_0_5": 0.16
+  },
+  {
+   "p01": 0.01,
+   "bits": "4",
+   "p10_for_power_0_8": 0.22,
+   "p10_for_power_0_5": 0.18
+  },
+  {
+   "p01": 0.02,
+   "bits": "2",
+   "p10_for_power_0_8": 0.18,
+   "p10_for_power_0_5": 0.16
+  },
+  {
+   "p01": 0.02,
+   "bits": "3",
+   "p10_for_power_0_8": 0.2,
+   "p10_for_power_0_5": 0.18
+  },
+  {
+   "p01": 0.02,
+   "bits": "4",
+   "p10_for_power_0_8": 0.22,
+   "p10_for_power_0_5": 0.2
+  },
+  {
+   "p01": 0.04,
+   "bits": "2",
+   "p10_for_power_0_8": 0.22,
+   "p10_for_power_0_5": 0.18
+  },
+  {
+   "p01": 0.04,
+   "bits": "3",
+   "p10_for_power_0_8": 0.24,
+   "p10_for_power_0_5": 0.2
+  },
+  {
+   "p01": 0.04,
+   "bits": "4",
+   "p10_for_power_0_8": 0.26,
+   "p10_for_power_0_5": 0.22
+  }
+ ],
+ "public_pairs": 182,
+ "public_pairs_certifying_b4": 11,
+ "public_pairs_certifying_b2": 16,
+ "public_max_capacity_bits": 15.716013014113729,
+ "public_best_pair": {
+  "system": "20260213_mini-v2.0.0a0_gemini-3-flash",
+  "baseline": "20260213_mini-v2.0.0a0_gpt-5-mini",
+  "n10": "102",
+  "n01": "3",
+  "capacity_bits": 15.716013014113729
+ }
+}

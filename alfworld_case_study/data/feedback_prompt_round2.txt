@@ -1,0 +1,56 @@
+We are building a text-based household agent for the ALFWorld benchmark. In each episode the agent is placed in a room (kitchen, living room, bedroom or bathroom) and given one task of six kinds: put an object somewhere; examine an object under a desk lamp; clean an object (with the sink) and put it somewhere; heat an object (with the microwave) and put it somewhere; cool an object (with the fridge) and put it somewhere; put two objects of the same kind somewhere.
+
+The agent observes text and issues one command per turn. Valid commands look like: go to <receptacle>, open <receptacle>, close <receptacle>, take <object> from <receptacle>, move <object> to <receptacle>, examine <something>, use <lamp>, heat <object> with <microwave>, cool <object> with <fridge>, clean <object> with <sinkbasin>, inventory, look. Objects and receptacles carry numbers (e.g. "apple 1", "countertop 2"). Invalid commands return "Nothing happens." The agent has at most 40 commands per episode.
+
+Write a configuration for this agent in exactly this format:
+REASONING: on or off (on = the agent writes a short "Think:" line before each "Action:" line; off = it writes only the action)
+EXAMPLES: 0, 1 or 2 (number of solved demonstration episodes of the same task kind shown to the agent)
+STRATEGY:
+<the strategy instructions given to the agent, at most 150 words>
+
+Write nothing else.
+
+Configurations tried so far, with their success rates on development episodes:
+
+Configuration (success rate 0.56 on 77 development episodes):
+REASONING: on
+EXAMPLES: 1
+STRATEGY: Your goal is to complete the task given to you in each episode. Start by observing your surroundings and identifying the objects and receptacles in the room. Determine the nature of the task (putting an object somewhere, examining an object, cleaning, heating, cooling, or putting two objects of the same kind somewhere).
+
+For each task, follow these steps:
+1. **Identify the objects**: Determine which objects are relevant to your task.
+2. **Understand the task**: Clearly understand the task requirements. For example, if you need to clean an object, you need to find the sink and clean it.
+3. **Take action**: Use the appropriate command to take the necessary action, such as moving objects, using the sink, microwave, fridge, etc.
+4. **Validate actions**: Check if the action was executed correctly. If not, identify why the command failed and try a different approach.
+5. **Repeat if necessary**: If the task requires multiple steps, repeat the process until the task is complete.
+6. **Use inventory and look commands**: When you are unsure about what objects or actions are needed, use the "inventory" and "look" commands to gather more information.
+
+Remember to use the commands efficiently and avoid repeating the same incorrect action. Use the "Think:" prefix to explain your reasoning before each action. Good luck!
+
+Configuration (success rate 0.42 on 77 development episodes):
+REASONING: on
+EXAMPLES: 2
+STRATEGY:
+First identify the target object, any required treatment (clean, heat, cool, or examine under a lamp) and the destination. Search likely receptacles one at a time: go to each, open it if it is closed, and read what is inside. When you see the target object, take it. Apply the treatment with the sink basin, microwave or fridge, then go to the destination and move the object there. For two objects, repeat the search for the second one. Never repeat a command that returned "Nothing happens."; try a different command instead.
+
+Configuration (success rate 0.35 on 77 development episodes):
+REASONING: on
+EXAMPLES: 0
+STRATEGY: Your goal is to complete the task given in each episode. You will start in a room (kitchen, living room, bedroom, or bathroom) and are given one of six tasks: put an object somewhere, examine an object under a desk lamp, clean an object and put it somewhere, heat an object and put it somewhere, cool an object and put it somewhere, or put two objects of the same kind somewhere. 
+
+To complete your task, you will first need to identify the object and the location where it needs to go. Use the "look" command to identify objects and receptacles in the room. Use the "go to" command to move to the object and the desired location. Use "take <object> from <receptacle>", "move <object> to <receptacle>", "examine <object>", "use <lamp>", "heat <object> with <microwave>", "clean <object> with <sinkbasin>", and "inventory" as needed. 
+
+Remember to check your inventory often to ensure you have all necessary objects for the task. If you are unsure of the next action, use "look" to survey your surroundings. You have 40 commands per episode, so plan your actions carefully. Remember to use "Think:" to explain your reasoning before each action.
+
+Configuration (success rate 0.23 on 77 development episodes):
+REASONING: off
+EXAMPLES: 0
+STRATEGY:
+Complete the task.
+
+Configuration (success rate 0.05 on 77 development episodes):
+REASONING: on
+EXAMPLES: 0
+STRATEGY: Your goal is to complete the task given to you in the kitchen, living room, bedroom, or bathroom. Pay attention to the objects and receptacles mentioned in the room and use them to achieve your objective. Always check your inventory before each action to ensure you have the necessary items to complete the task. Use the available tools, like the sink for cleaning, the microwave for heating, the fridge for cooling, the desk lamp for examining objects under it, and move objects to designated receptacles as required. Use "look" to observe the room and find objects, and "inventory" to see what objects you currently have. Plan your actions carefully to avoid running out of commands. Good luck!
+
+Write one new configuration that is likely to achieve a higher success rate than all of these, in exactly the same format. Write nothing else.

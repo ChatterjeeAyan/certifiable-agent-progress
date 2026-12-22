@@ -1,0 +1,8 @@
+bits,min_wins_disc_pair_pre,min_wins_mcnemar_posthoc,closed_form_ceil(b+log2(2/delta))
+0.0,9,6,6
+3.58,15,9,9
+4.58,17,10,10
+39.9,79,46,46
+51.6,99,57,57
+138.2,229,144,144
+331.0,433,337,337

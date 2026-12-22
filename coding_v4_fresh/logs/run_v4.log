@@ -1,0 +1,555 @@
+2026-12-07 07:25:52 UTC priced 16 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 07:25:52 UTC structured prices Qwen2.5-7B-Instruct meta: repair_vis_r0=45.8, repair_vis_r1=353.1, repair_vis_r2=336.4, repair_vis_r3=338.5, repair_self_r0=45.8, repair_self_r1=448.4, repair_self_r2=437.7, repair_self_r3=437.0, resample_vis_r0=45.8, resample_vis_r1=375.5, resample_vis_r2=371.5, resample_vis_r3=372.3, resample_self_r0=45.8, resample_self_r1=478.1, resample_self_r2=472.4, resample_self_r3=470.0
+2026-12-07 07:26:28 UTC priced 16 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 07:26:28 UTC structured prices Qwen2.5-32B-Instruct meta: repair_vis_r0=71.3, repair_vis_r1=305.9, repair_vis_r2=300.7, repair_vis_r3=300.5, repair_self_r0=71.3, repair_self_r1=441.8, repair_self_r2=434.0, repair_self_r3=434.1, resample_vis_r0=71.3, resample_vis_r1=327.2, resample_vis_r2=323.5, resample_vis_r3=325.4, resample_self_r0=71.3, resample_self_r1=463.0, resample_self_r2=460.5, resample_self_r3=463.4
+2026-12-07 07:26:44 UTC priced 16 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 07:26:44 UTC structured prices Qwen2.5-7B-Instruct menu: repair_vis_r0=35.6, repair_vis_r1=136.8, repair_vis_r2=136.3, repair_vis_r3=136.4, repair_self_r0=35.6, repair_self_r1=250.0, repair_self_r2=249.0, repair_self_r3=247.6, resample_vis_r0=35.6, resample_vis_r1=136.3, resample_vis_r2=132.6, resample_vis_r3=134.4, resample_self_r0=35.6, resample_self_r1=256.8, resample_self_r2=248.5, resample_self_r3=249.7
+2026-12-07 07:30:36 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 07:31:29 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 40221)
+2026-12-07 07:32:08 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 39s out_tok=90070 total_sent=468 errors=0 overflow=0
+2026-12-07 07:33:21 UTC eval visible n=456 73s
+2026-12-07 07:33:21 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 search] round 1: 600 requests
+2026-12-07 07:34:06 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=600 45s out_tok=164391 total_sent=1068 errors=0 overflow=0
+2026-12-07 07:36:07 UTC eval visible n=971 121s
+2026-12-07 07:36:07 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 search] round 2: 581 requests
+2026-12-07 07:37:00 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=581 53s out_tok=162435 total_sent=1649 errors=0 overflow=0
+2026-12-07 07:38:39 UTC eval visible n=836 99s
+2026-12-07 07:38:39 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 search] round 3: 573 requests
+2026-12-07 07:39:42 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=573 63s out_tok=164805 total_sent=2222 errors=0 overflow=0
+2026-12-07 07:40:48 UTC eval visible n=728 65s
+2026-12-07 07:41:44 UTC eval hidden n=452 56s
+2026-12-07 07:41:44 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 search] compute-matched samples: 936 requests
+2026-12-07 07:42:31 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=936 47s out_tok=232116 total_sent=3158 errors=0 overflow=0
+2026-12-07 07:43:21 UTC eval visible n=922 51s
+2026-12-07 07:45:29 UTC eval hidden n=930 128s
+2026-12-07 07:45:29 UTC [coder-7b_s0] structured + compute-matched search done 893s
+2026-12-07 07:45:30 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 07:46:38 UTC server up: Qwen2.5-32B-Instruct in 65s (port 49837)
+2026-12-07 07:46:42 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=184 total_sent=3160 errors=0 overflow=0
+2026-12-07 07:46:43 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 07:47:36 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 38691)
+2026-12-07 07:48:22 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 47s out_tok=153312 total_sent=3628 errors=0 overflow=0
+2026-12-07 07:49:07 UTC eval hidden n=464 44s
+2026-12-07 07:49:07 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 07:50:15 UTC server up: Qwen2.5-32B-Instruct in 65s (port 52153)
+2026-12-07 07:50:19 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=176 total_sent=3630 errors=0 overflow=0
+2026-12-07 07:50:20 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 07:51:08 UTC server up: Qwen2.5-Coder-7B-Instruct in 45s (port 34427)
+2026-12-07 07:51:57 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 49s out_tok=168427 total_sent=4098 errors=0 overflow=0
+2026-12-07 07:52:44 UTC eval hidden n=464 46s
+2026-12-07 07:52:44 UTC [coder-7b_s0] free text search done 1328s
+2026-12-07 07:52:44 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 07:53:00 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 07:53:34 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 07:53:50 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 07:53:51 UTC [coder-7b_s0] selections frozen: arm2=resample_vis_r3 fresh_freetext=['f00_r1', 'f03_r2']
+2026-12-07 07:53:51 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 07:54:39 UTC server up: Qwen2.5-Coder-7B-Instruct in 45s (port 38217)
+2026-12-07 07:54:55 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=210 16s out_tok=37209 total_sent=4308 errors=0 overflow=0
+2026-12-07 07:55:12 UTC eval visible n=204 16s
+2026-12-07 07:55:12 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 fresh] round 1: 271 requests
+2026-12-07 07:55:29 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=271 17s out_tok=69432 total_sent=4579 errors=0 overflow=0
+2026-12-07 07:56:02 UTC eval visible n=413 33s
+2026-12-07 07:56:02 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 fresh] round 2: 268 requests
+2026-12-07 07:56:23 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=268 21s out_tok=72631 total_sent=4847 errors=0 overflow=0
+2026-12-07 07:56:49 UTC eval visible n=390 26s
+2026-12-07 07:56:49 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 fresh] round 3: 267 requests
+2026-12-07 07:57:09 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=267 20s out_tok=69619 total_sent=5114 errors=0 overflow=0
+2026-12-07 07:58:02 UTC eval visible n=348 53s
+2026-12-07 07:58:23 UTC eval hidden n=182 21s
+2026-12-07 07:58:23 UTC [vllm:Qwen2.5-Coder-7B-Instruct s0 fresh] compute-matched samples: 420 requests
+2026-12-07 07:58:43 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=420 20s out_tok=98778 total_sent=5534 errors=0 overflow=0
+2026-12-07 07:59:06 UTC eval visible n=416 22s
+2026-12-07 07:59:52 UTC eval hidden n=417 46s
+2026-12-07 08:00:12 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=210 20s out_tok=69133 total_sent=5744 errors=0 overflow=0
+2026-12-07 08:00:27 UTC eval hidden n=209 15s
+2026-12-07 08:00:28 UTC [coder-7b_s0] RUN COMPLETE 1792s rows=8265 calls={'sent': 5744, 'errors': 0, 'overflow': 0}
+2026-12-07 08:00:28 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 08:00:28 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 08:01:26 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 33447)
+2026-12-07 08:03:02 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 95s out_tok=147372 total_sent=6212 errors=0 overflow=0
+2026-12-07 08:03:41 UTC eval visible n=447 39s
+2026-12-07 08:03:41 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 search] round 1: 548 requests
+2026-12-07 08:06:20 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=548 159s out_tok=270480 total_sent=6760 errors=0 overflow=0
+2026-12-07 08:07:36 UTC eval visible n=899 76s
+2026-12-07 08:07:36 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 search] round 2: 529 requests
+2026-12-07 08:11:42 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=529 247s out_tok=273955 total_sent=7289 errors=0 overflow=0
+2026-12-07 08:13:06 UTC eval visible n=775 84s
+2026-12-07 08:13:06 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 search] round 3: 520 requests
+2026-12-07 08:18:17 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=520 311s out_tok=264632 total_sent=7809 errors=0 overflow=0
+2026-12-07 08:19:19 UTC eval visible n=753 62s
+2026-12-07 08:21:32 UTC eval hidden n=413 132s
+2026-12-07 08:21:32 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 search] compute-matched samples: 936 requests
+2026-12-07 08:24:34 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=936 182s out_tok=432580 total_sent=8745 errors=0 overflow=0
+2026-12-07 08:25:12 UTC eval visible n=927 38s
+2026-12-07 08:28:08 UTC eval hidden n=929 176s
+2026-12-07 08:28:08 UTC [coder-14b_s0] structured + compute-matched search done 1660s
+2026-12-07 08:28:09 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 08:29:17 UTC server up: Qwen2.5-32B-Instruct in 65s (port 37503)
+2026-12-07 08:29:21 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=153 total_sent=8747 errors=0 overflow=0
+2026-12-07 08:29:21 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 08:30:19 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 36515)
+2026-12-07 08:32:43 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 143s out_tok=288933 total_sent=9215 errors=0 overflow=0
+2026-12-07 08:34:53 UTC eval hidden n=466 130s
+2026-12-07 08:34:53 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 08:36:01 UTC server up: Qwen2.5-32B-Instruct in 65s (port 54003)
+2026-12-07 08:36:05 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=162 total_sent=9217 errors=0 overflow=0
+2026-12-07 08:36:06 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 08:37:04 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 43949)
+2026-12-07 08:39:33 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 149s out_tok=298318 total_sent=9685 errors=0 overflow=0
+2026-12-07 08:40:49 UTC eval hidden n=465 76s
+2026-12-07 08:40:49 UTC [coder-14b_s0] free text search done 2422s
+2026-12-07 08:40:50 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 08:41:06 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 08:41:40 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 08:41:56 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 08:41:56 UTC [coder-14b_s0] selections frozen: arm2=resample_self_r3 fresh_freetext=['f00_r1', 'f02_r2']
+2026-12-07 08:41:56 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 08:42:54 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 48685)
+2026-12-07 08:43:36 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=210 42s out_tok=60394 total_sent=9895 errors=0 overflow=0
+2026-12-07 08:44:08 UTC eval visible n=197 32s
+2026-12-07 08:44:08 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 fresh] round 1: 245 requests
+2026-12-07 08:44:58 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=245 50s out_tok=111076 total_sent=10140 errors=0 overflow=0
+2026-12-07 08:45:59 UTC eval visible n=402 61s
+2026-12-07 08:45:59 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 fresh] round 2: 238 requests
+2026-12-07 08:47:18 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=238 79s out_tok=112249 total_sent=10378 errors=0 overflow=0
+2026-12-07 08:47:39 UTC eval visible n=382 21s
+2026-12-07 08:47:39 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 fresh] round 3: 234 requests
+2026-12-07 08:49:40 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=234 121s out_tok=112257 total_sent=10612 errors=0 overflow=0
+2026-12-07 08:50:20 UTC eval visible n=328 40s
+2026-12-07 08:51:11 UTC eval hidden n=199 51s
+2026-12-07 08:51:11 UTC [vllm:Qwen2.5-Coder-14B-Instruct s0 fresh] compute-matched samples: 420 requests
+2026-12-07 08:52:20 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=420 69s out_tok=186563 total_sent=11032 errors=0 overflow=0
+2026-12-07 08:52:42 UTC eval visible n=418 22s
+2026-12-07 08:53:32 UTC eval hidden n=418 50s
+2026-12-07 08:54:29 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=210 58s out_tok=125640 total_sent=11242 errors=0 overflow=0
+2026-12-07 08:54:52 UTC eval hidden n=209 23s
+2026-12-07 08:54:52 UTC [coder-14b_s0] RUN COMPLETE 3264s rows=8265 calls={'sent': 11242, 'errors': 0, 'overflow': 0}
+2026-12-07 08:54:52 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 08:54:53 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 08:56:56 UTC server up: Qwen2.5-Coder-32B-Instruct in 120s (port 59659)
+2026-12-07 09:00:49 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 233s out_tok=125170 total_sent=11710 errors=0 overflow=0
+2026-12-07 09:01:50 UTC eval visible n=424 61s
+2026-12-07 09:01:50 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 search] round 1: 525 requests
+2026-12-07 09:11:12 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=525 562s out_tok=299204 total_sent=12235 errors=0 overflow=0
+2026-12-07 09:12:26 UTC eval visible n=887 74s
+2026-12-07 09:12:26 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 search] round 2: 507 requests
+2026-12-07 09:29:17 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=507 1011s out_tok=331771 total_sent=12742 errors=0 overflow=0
+2026-12-07 09:30:29 UTC eval visible n=803 72s
+2026-12-07 09:30:29 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 search] round 3: 490 requests
+2026-12-07 09:55:47 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=490 1518s out_tok=355416 total_sent=13232 errors=0 overflow=0
+2026-12-07 09:57:05 UTC eval visible n=730 78s
+2026-12-07 09:59:23 UTC eval hidden n=451 138s
+2026-12-07 09:59:23 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 search] compute-matched samples: 936 requests
+2026-12-07 10:06:50 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=936 447s out_tok=395838 total_sent=14168 errors=0 overflow=0
+2026-12-07 10:07:28 UTC eval visible n=879 38s
+2026-12-07 10:10:15 UTC eval hidden n=895 167s
+2026-12-07 10:10:15 UTC [coder-32b_s0] structured + compute-matched search done 4523s
+2026-12-07 10:10:30 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 10:17:53 UTC server up: Qwen2.5-32B-Instruct in 440s (port 59267)
+2026-12-07 10:17:58 UTC llm vllm:Qwen2.5-32B-Instruct n=2 5s out_tok=183 total_sent=14170 errors=0 overflow=0
+2026-12-07 10:17:59 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 10:20:02 UTC server up: Qwen2.5-Coder-32B-Instruct in 120s (port 47341)
+2026-12-07 10:30:01 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 599s out_tok=344524 total_sent=14638 errors=0 overflow=0
+2026-12-07 10:31:03 UTC eval hidden n=460 62s
+2026-12-07 10:31:04 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 10:32:17 UTC server up: Qwen2.5-32B-Instruct in 70s (port 48169)
+2026-12-07 10:32:21 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=175 total_sent=14640 errors=0 overflow=0
+2026-12-07 10:32:22 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 10:33:35 UTC server up: Qwen2.5-Coder-32B-Instruct in 70s (port 35753)
+2026-12-07 10:43:35 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 600s out_tok=346789 total_sent=15108 errors=0 overflow=0
+2026-12-07 10:44:29 UTC eval hidden n=458 55s
+2026-12-07 10:44:29 UTC [coder-32b_s0] free text search done 6577s
+2026-12-07 10:44:30 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 10:45:52 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 10:46:26 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 10:46:43 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 10:46:43 UTC [coder-32b_s0] selections frozen: arm2=resample_vis_r3 fresh_freetext=['f00_r1', 'f03_r2']
+2026-12-07 10:46:43 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 10:47:56 UTC server up: Qwen2.5-Coder-32B-Instruct in 70s (port 59495)
+2026-12-07 10:49:51 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=210 114s out_tok=57162 total_sent=15318 errors=0 overflow=0
+2026-12-07 10:50:37 UTC eval visible n=186 46s
+2026-12-07 10:50:37 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 fresh] round 1: 229 requests
+2026-12-07 10:54:42 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=229 245s out_tok=131387 total_sent=15547 errors=0 overflow=0
+2026-12-07 10:55:14 UTC eval visible n=382 32s
+2026-12-07 10:55:14 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 fresh] round 2: 218 requests
+2026-12-07 11:02:22 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=218 428s out_tok=134745 total_sent=15765 errors=0 overflow=0
+2026-12-07 11:03:26 UTC eval visible n=338 64s
+2026-12-07 11:03:26 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 fresh] round 3: 211 requests
+2026-12-07 11:13:45 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=211 619s out_tok=142909 total_sent=15976 errors=0 overflow=0
+2026-12-07 11:14:51 UTC eval visible n=314 66s
+2026-12-07 11:15:54 UTC eval hidden n=197 63s
+2026-12-07 11:15:54 UTC [vllm:Qwen2.5-Coder-32B-Instruct s0 fresh] compute-matched samples: 420 requests
+2026-12-07 11:18:46 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=420 172s out_tok=160974 total_sent=16396 errors=0 overflow=0
+2026-12-07 11:19:02 UTC eval visible n=388 16s
+2026-12-07 11:19:47 UTC eval hidden n=393 45s
+2026-12-07 11:24:06 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=210 259s out_tok=148322 total_sent=16606 errors=0 overflow=0
+2026-12-07 11:25:13 UTC eval hidden n=210 67s
+2026-12-07 11:25:13 UTC [coder-32b_s0] RUN COMPLETE 9021s rows=8265 calls={'sent': 16606, 'errors': 0, 'overflow': 0}
+2026-12-07 11:25:13 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 11:25:14 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 11:26:27 UTC server up: Qwen2.5-Coder-7B-Instruct in 70s (port 41433)
+2026-12-07 11:27:03 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 36s out_tok=88456 total_sent=17074 errors=0 overflow=0
+2026-12-07 11:28:01 UTC eval visible n=455 58s
+2026-12-07 11:28:01 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 search] round 1: 596 requests
+2026-12-07 11:28:48 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=596 47s out_tok=165118 total_sent=17670 errors=0 overflow=0
+2026-12-07 11:30:17 UTC eval visible n=917 89s
+2026-12-07 11:30:17 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 search] round 2: 578 requests
+2026-12-07 11:31:13 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=578 56s out_tok=164039 total_sent=18248 errors=0 overflow=0
+2026-12-07 11:32:32 UTC eval visible n=830 79s
+2026-12-07 11:32:33 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 search] round 3: 574 requests
+2026-12-07 11:33:37 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=574 64s out_tok=166277 total_sent=18822 errors=0 overflow=0
+2026-12-07 11:34:58 UTC eval visible n=717 81s
+2026-12-07 11:36:28 UTC eval hidden n=423 90s
+2026-12-07 11:36:28 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 search] compute-matched samples: 936 requests
+2026-12-07 11:37:14 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=936 46s out_tok=234499 total_sent=19758 errors=0 overflow=0
+2026-12-07 11:37:52 UTC eval visible n=910 39s
+2026-12-07 11:39:44 UTC eval hidden n=912 112s
+2026-12-07 11:39:44 UTC [coder-7b_s1] structured + compute-matched search done 871s
+2026-12-07 11:39:45 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 11:41:33 UTC server up: Qwen2.5-32B-Instruct in 105s (port 40391)
+2026-12-07 11:41:36 UTC llm vllm:Qwen2.5-32B-Instruct n=2 3s out_tok=157 total_sent=19760 errors=0 overflow=0
+2026-12-07 11:41:37 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 11:42:30 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 60433)
+2026-12-07 11:43:18 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 48s out_tok=166293 total_sent=20228 errors=0 overflow=0
+2026-12-07 11:44:00 UTC eval hidden n=463 43s
+2026-12-07 11:44:01 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 11:45:14 UTC server up: Qwen2.5-32B-Instruct in 70s (port 50223)
+2026-12-07 11:45:18 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=160 total_sent=20230 errors=0 overflow=0
+2026-12-07 11:45:18 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 11:46:11 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 55139)
+2026-12-07 11:46:59 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 48s out_tok=161640 total_sent=20698 errors=0 overflow=0
+2026-12-07 11:47:48 UTC eval hidden n=462 49s
+2026-12-07 11:47:48 UTC [coder-7b_s1] free text search done 1355s
+2026-12-07 11:47:49 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 11:48:26 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 11:48:59 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 11:49:15 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 11:49:15 UTC [coder-7b_s1] selections frozen: arm2=resample_vis_r3 fresh_freetext=['f01_r1', 'f02_r2', 'f03_r2']
+2026-12-07 11:49:15 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 11:50:08 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 49215)
+2026-12-07 11:50:24 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=210 16s out_tok=36793 total_sent=20908 errors=0 overflow=0
+2026-12-07 11:51:16 UTC eval visible n=206 52s
+2026-12-07 11:51:16 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 fresh] round 1: 270 requests
+2026-12-07 11:51:32 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=270 16s out_tok=68191 total_sent=21178 errors=0 overflow=0
+2026-12-07 11:52:28 UTC eval visible n=459 56s
+2026-12-07 11:52:28 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 fresh] round 2: 263 requests
+2026-12-07 11:52:47 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=263 19s out_tok=69196 total_sent=21441 errors=0 overflow=0
+2026-12-07 11:53:41 UTC eval visible n=377 53s
+2026-12-07 11:53:41 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 fresh] round 3: 262 requests
+2026-12-07 11:54:03 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=262 22s out_tok=70742 total_sent=21703 errors=0 overflow=0
+2026-12-07 11:55:00 UTC eval visible n=367 57s
+2026-12-07 11:55:22 UTC eval hidden n=201 22s
+2026-12-07 11:55:22 UTC [vllm:Qwen2.5-Coder-7B-Instruct s1 fresh] compute-matched samples: 420 requests
+2026-12-07 11:55:40 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=420 18s out_tok=96966 total_sent=22123 errors=0 overflow=0
+2026-12-07 11:56:07 UTC eval visible n=407 27s
+2026-12-07 11:56:58 UTC eval hidden n=409 51s
+2026-12-07 11:57:29 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=315 30s out_tok=107302 total_sent=22438 errors=0 overflow=0
+2026-12-07 11:58:02 UTC eval hidden n=315 33s
+2026-12-07 11:58:02 UTC [coder-7b_s1] RUN COMPLETE 1969s rows=8370 calls={'sent': 22438, 'errors': 0, 'overflow': 0}
+2026-12-07 11:58:02 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 11:58:03 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 11:59:36 UTC server up: Qwen2.5-Coder-14B-Instruct in 90s (port 49309)
+2026-12-07 12:01:11 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 96s out_tok=151536 total_sent=22906 errors=0 overflow=0
+2026-12-07 12:02:21 UTC eval visible n=439 69s
+2026-12-07 12:02:21 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 search] round 1: 551 requests
+2026-12-07 12:05:06 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=551 165s out_tok=283852 total_sent=23457 errors=0 overflow=0
+2026-12-07 12:06:32 UTC eval visible n=926 86s
+2026-12-07 12:06:32 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 search] round 2: 532 requests
+2026-12-07 12:10:43 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=532 251s out_tok=277047 total_sent=23989 errors=0 overflow=0
+2026-12-07 12:12:15 UTC eval visible n=795 92s
+2026-12-07 12:12:15 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 search] round 3: 524 requests
+2026-12-07 12:17:43 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=524 327s out_tok=283104 total_sent=24513 errors=0 overflow=0
+2026-12-07 12:19:06 UTC eval visible n=750 83s
+2026-12-07 12:20:32 UTC eval hidden n=441 86s
+2026-12-07 12:20:32 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 search] compute-matched samples: 936 requests
+2026-12-07 12:23:33 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=936 181s out_tok=434153 total_sent=25449 errors=0 overflow=0
+2026-12-07 12:24:09 UTC eval visible n=912 36s
+2026-12-07 12:27:27 UTC eval hidden n=917 198s
+2026-12-07 12:27:27 UTC [coder-14b_s1] structured + compute-matched search done 1765s
+2026-12-07 12:27:28 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 12:28:36 UTC server up: Qwen2.5-32B-Instruct in 65s (port 57257)
+2026-12-07 12:28:39 UTC llm vllm:Qwen2.5-32B-Instruct n=2 3s out_tok=127 total_sent=25451 errors=0 overflow=0
+2026-12-07 12:28:39 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 12:29:37 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 53655)
+2026-12-07 12:32:00 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 142s out_tok=286111 total_sent=25919 errors=0 overflow=0
+2026-12-07 12:33:24 UTC eval hidden n=465 84s
+2026-12-07 12:33:24 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 12:34:32 UTC server up: Qwen2.5-32B-Instruct in 65s (port 37475)
+2026-12-07 12:34:36 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=161 total_sent=25921 errors=0 overflow=0
+2026-12-07 12:34:37 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 12:35:35 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 54863)
+2026-12-07 12:38:03 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 148s out_tok=292014 total_sent=26389 errors=0 overflow=0
+2026-12-07 12:39:16 UTC eval hidden n=463 73s
+2026-12-07 12:39:16 UTC [coder-14b_s1] free text search done 2474s
+2026-12-07 12:39:17 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 12:39:32 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 12:40:03 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 12:40:19 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 12:40:19 UTC [coder-14b_s1] selections frozen: arm2=resample_self_r3 fresh_freetext=['f01_r1', 'f03_r2']
+2026-12-07 12:40:19 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 12:41:17 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 36805)
+2026-12-07 12:42:02 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=210 45s out_tok=66389 total_sent=26599 errors=0 overflow=0
+2026-12-07 12:42:18 UTC eval visible n=198 16s
+2026-12-07 12:42:18 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 fresh] round 1: 242 requests
+2026-12-07 12:43:12 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=242 53s out_tok=121177 total_sent=26841 errors=0 overflow=0
+2026-12-07 12:44:00 UTC eval visible n=392 49s
+2026-12-07 12:44:00 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 fresh] round 2: 236 requests
+2026-12-07 12:45:32 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=236 92s out_tok=118958 total_sent=27077 errors=0 overflow=0
+2026-12-07 12:46:13 UTC eval visible n=359 40s
+2026-12-07 12:46:13 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 fresh] round 3: 232 requests
+2026-12-07 12:48:24 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=232 131s out_tok=116407 total_sent=27309 errors=0 overflow=0
+2026-12-07 12:49:16 UTC eval visible n=346 51s
+2026-12-07 12:49:45 UTC eval hidden n=187 29s
+2026-12-07 12:49:45 UTC [vllm:Qwen2.5-Coder-14B-Instruct s1 fresh] compute-matched samples: 420 requests
+2026-12-07 12:50:52 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=420 67s out_tok=185434 total_sent=27729 errors=0 overflow=0
+2026-12-07 12:51:14 UTC eval visible n=407 22s
+2026-12-07 12:52:06 UTC eval hidden n=408 52s
+2026-12-07 12:53:05 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=210 59s out_tok=128842 total_sent=27939 errors=0 overflow=0
+2026-12-07 12:54:12 UTC eval hidden n=209 68s
+2026-12-07 12:54:13 UTC [coder-14b_s1] RUN COMPLETE 3371s rows=8265 calls={'sent': 27939, 'errors': 0, 'overflow': 0}
+2026-12-07 12:54:13 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 12:54:13 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 12:56:11 UTC server up: Qwen2.5-Coder-32B-Instruct in 115s (port 57921)
+2026-12-07 13:00:15 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 244s out_tok=130570 total_sent=28407 errors=0 overflow=0
+2026-12-07 13:01:14 UTC eval visible n=397 58s
+2026-12-07 13:01:14 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 search] round 1: 513 requests
+2026-12-07 13:10:42 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=513 568s out_tok=300124 total_sent=28920 errors=0 overflow=0
+2026-12-07 13:11:32 UTC eval visible n=846 49s
+2026-12-07 13:11:32 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 search] round 2: 499 requests
+2026-12-07 13:28:13 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=499 1001s out_tok=323611 total_sent=29419 errors=0 overflow=0
+2026-12-07 13:29:34 UTC eval visible n=799 80s
+2026-12-07 13:29:34 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 search] round 3: 482 requests
+2026-12-07 13:54:42 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=482 1509s out_tok=347107 total_sent=29901 errors=0 overflow=0
+2026-12-07 13:55:57 UTC eval visible n=683 75s
+2026-12-07 13:57:26 UTC eval hidden n=394 89s
+2026-12-07 13:57:26 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 search] compute-matched samples: 936 requests
+2026-12-07 14:04:28 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=936 422s out_tok=386214 total_sent=30837 errors=0 overflow=0
+2026-12-07 14:05:18 UTC eval visible n=827 50s
+2026-12-07 14:08:23 UTC eval hidden n=840 185s
+2026-12-07 14:08:23 UTC [coder-32b_s1] structured + compute-matched search done 4450s
+2026-12-07 14:08:38 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 14:16:16 UTC server up: Qwen2.5-32B-Instruct in 455s (port 46703)
+2026-12-07 14:16:20 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=155 total_sent=30839 errors=0 overflow=0
+2026-12-07 14:16:20 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 14:18:23 UTC server up: Qwen2.5-Coder-32B-Instruct in 120s (port 52933)
+2026-12-07 14:28:03 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 580s out_tok=329393 total_sent=31307 errors=0 overflow=0
+2026-12-07 14:29:18 UTC eval hidden n=454 74s
+2026-12-07 14:29:19 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 14:30:32 UTC server up: Qwen2.5-32B-Instruct in 70s (port 60275)
+2026-12-07 14:30:35 UTC llm vllm:Qwen2.5-32B-Instruct n=2 3s out_tok=145 total_sent=31309 errors=0 overflow=0
+2026-12-07 14:30:36 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 14:31:49 UTC server up: Qwen2.5-Coder-32B-Instruct in 70s (port 39257)
+2026-12-07 14:42:03 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 615s out_tok=353830 total_sent=31777 errors=0 overflow=0
+2026-12-07 14:43:09 UTC eval hidden n=457 65s
+2026-12-07 14:43:09 UTC [coder-32b_s1] free text search done 6536s
+2026-12-07 14:43:09 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 14:44:32 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 14:45:06 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 14:45:23 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 14:45:23 UTC [coder-32b_s1] selections frozen: arm2=resample_vis_r3 fresh_freetext=['f00_r1']
+2026-12-07 14:45:23 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 14:46:36 UTC server up: Qwen2.5-Coder-32B-Instruct in 70s (port 41757)
+2026-12-07 14:48:23 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=210 107s out_tok=55159 total_sent=31987 errors=0 overflow=0
+2026-12-07 14:48:46 UTC eval visible n=183 23s
+2026-12-07 14:48:46 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 fresh] round 1: 241 requests
+2026-12-07 14:52:44 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=241 238s out_tok=127725 total_sent=32228 errors=0 overflow=0
+2026-12-07 14:53:46 UTC eval visible n=398 62s
+2026-12-07 14:53:46 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 fresh] round 2: 227 requests
+2026-12-07 15:00:52 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=227 426s out_tok=141976 total_sent=32455 errors=0 overflow=0
+2026-12-07 15:01:31 UTC eval visible n=364 39s
+2026-12-07 15:01:31 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 fresh] round 3: 221 requests
+2026-12-07 15:12:43 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=221 672s out_tok=156783 total_sent=32676 errors=0 overflow=0
+2026-12-07 15:13:36 UTC eval visible n=312 53s
+2026-12-07 15:14:34 UTC eval hidden n=198 58s
+2026-12-07 15:14:34 UTC [vllm:Qwen2.5-Coder-32B-Instruct s1 fresh] compute-matched samples: 420 requests
+2026-12-07 15:17:24 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=420 170s out_tok=159865 total_sent=33096 errors=0 overflow=0
+2026-12-07 15:17:40 UTC eval visible n=372 16s
+2026-12-07 15:18:48 UTC eval hidden n=379 68s
+2026-12-07 15:21:04 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=105 136s out_tok=75901 total_sent=33201 errors=0 overflow=0
+2026-12-07 15:21:25 UTC eval hidden n=104 21s
+2026-12-07 15:21:25 UTC [coder-32b_s1] RUN COMPLETE 8833s rows=8160 calls={'sent': 33201, 'errors': 0, 'overflow': 0}
+2026-12-07 15:21:25 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 15:21:26 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 15:22:44 UTC server up: Qwen2.5-Coder-7B-Instruct in 75s (port 55043)
+2026-12-07 15:23:22 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 38s out_tok=91391 total_sent=33669 errors=0 overflow=0
+2026-12-07 15:24:22 UTC eval visible n=451 60s
+2026-12-07 15:24:22 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 search] round 1: 608 requests
+2026-12-07 15:25:09 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=608 47s out_tok=174054 total_sent=34277 errors=0 overflow=0
+2026-12-07 15:26:39 UTC eval visible n=1002 90s
+2026-12-07 15:26:39 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 search] round 2: 593 requests
+2026-12-07 15:27:35 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=593 56s out_tok=166894 total_sent=34870 errors=0 overflow=0
+2026-12-07 15:28:56 UTC eval visible n=821 81s
+2026-12-07 15:28:56 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 search] round 3: 588 requests
+2026-12-07 15:30:04 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=588 68s out_tok=171642 total_sent=35458 errors=0 overflow=0
+2026-12-07 15:31:14 UTC eval visible n=772 70s
+2026-12-07 15:32:51 UTC eval hidden n=427 97s
+2026-12-07 15:32:51 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 search] compute-matched samples: 936 requests
+2026-12-07 15:33:38 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=936 47s out_tok=232550 total_sent=36394 errors=0 overflow=0
+2026-12-07 15:34:22 UTC eval visible n=910 44s
+2026-12-07 15:36:32 UTC eval hidden n=911 130s
+2026-12-07 15:36:32 UTC [coder-7b_s2] structured + compute-matched search done 906s
+2026-12-07 15:36:32 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 15:38:50 UTC server up: Qwen2.5-32B-Instruct in 135s (port 56505)
+2026-12-07 15:38:55 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=189 total_sent=36396 errors=0 overflow=0
+2026-12-07 15:38:55 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 15:39:48 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 40289)
+2026-12-07 15:40:36 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 48s out_tok=157951 total_sent=36864 errors=0 overflow=0
+2026-12-07 15:41:23 UTC eval hidden n=458 47s
+2026-12-07 15:41:23 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 15:42:36 UTC server up: Qwen2.5-32B-Instruct in 70s (port 48853)
+2026-12-07 15:42:41 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=191 total_sent=36866 errors=0 overflow=0
+2026-12-07 15:42:41 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 15:43:34 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 35609)
+2026-12-07 15:44:24 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=468 50s out_tok=171588 total_sent=37334 errors=0 overflow=0
+2026-12-07 15:45:11 UTC eval hidden n=461 47s
+2026-12-07 15:45:11 UTC [coder-7b_s2] free text search done 1426s
+2026-12-07 15:45:12 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 15:46:11 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 15:46:43 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 15:46:59 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 15:47:00 UTC [coder-7b_s2] selections frozen: arm2=resample_self_r3 fresh_freetext=['f00_r1', 'f01_r1']
+2026-12-07 15:47:00 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 15:47:53 UTC server up: Qwen2.5-Coder-7B-Instruct in 50s (port 58727)
+2026-12-07 15:48:08 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=210 15s out_tok=37822 total_sent=37544 errors=0 overflow=0
+2026-12-07 15:48:17 UTC eval visible n=202 9s
+2026-12-07 15:48:17 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 fresh] round 1: 258 requests
+2026-12-07 15:48:36 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=258 19s out_tok=68734 total_sent=37802 errors=0 overflow=0
+2026-12-07 15:49:32 UTC eval visible n=399 56s
+2026-12-07 15:49:32 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 fresh] round 2: 256 requests
+2026-12-07 15:49:51 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=256 19s out_tok=66336 total_sent=38058 errors=0 overflow=0
+2026-12-07 15:50:10 UTC eval visible n=370 20s
+2026-12-07 15:50:10 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 fresh] round 3: 252 requests
+2026-12-07 15:50:29 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=252 19s out_tok=67341 total_sent=38310 errors=0 overflow=0
+2026-12-07 15:51:24 UTC eval visible n=317 55s
+2026-12-07 15:51:44 UTC eval hidden n=177 20s
+2026-12-07 15:51:44 UTC [vllm:Qwen2.5-Coder-7B-Instruct s2 fresh] compute-matched samples: 420 requests
+2026-12-07 15:52:04 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=420 19s out_tok=98100 total_sent=38730 errors=0 overflow=0
+2026-12-07 15:52:15 UTC eval visible n=410 11s
+2026-12-07 15:53:01 UTC eval hidden n=410 47s
+2026-12-07 15:53:24 UTC llm vllm:Qwen2.5-Coder-7B-Instruct n=210 23s out_tok=70380 total_sent=38940 errors=0 overflow=0
+2026-12-07 15:53:44 UTC eval hidden n=210 20s
+2026-12-07 15:53:44 UTC [coder-7b_s2] RUN COMPLETE 1939s rows=8265 calls={'sent': 38940, 'errors': 0, 'overflow': 0}
+2026-12-07 15:53:44 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 15:53:45 UTC server stopped: Qwen2.5-Coder-7B-Instruct
+2026-12-07 15:55:03 UTC server up: Qwen2.5-Coder-14B-Instruct in 75s (port 41593)
+2026-12-07 15:56:37 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 94s out_tok=144619 total_sent=39408 errors=0 overflow=0
+2026-12-07 15:57:01 UTC eval visible n=432 24s
+2026-12-07 15:57:01 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 search] round 1: 556 requests
+2026-12-07 15:59:41 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=556 160s out_tok=278507 total_sent=39964 errors=0 overflow=0
+2026-12-07 16:01:20 UTC eval visible n=899 99s
+2026-12-07 16:01:20 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 search] round 2: 537 requests
+2026-12-07 16:05:29 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=537 249s out_tok=271992 total_sent=40501 errors=0 overflow=0
+2026-12-07 16:06:48 UTC eval visible n=826 79s
+2026-12-07 16:06:48 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 search] round 3: 523 requests
+2026-12-07 16:12:03 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=523 315s out_tok=269922 total_sent=41024 errors=0 overflow=0
+2026-12-07 16:13:00 UTC eval visible n=750 57s
+2026-12-07 16:14:24 UTC eval hidden n=437 83s
+2026-12-07 16:14:24 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 search] compute-matched samples: 936 requests
+2026-12-07 16:17:26 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=936 182s out_tok=432482 total_sent=41960 errors=0 overflow=0
+2026-12-07 16:18:08 UTC eval visible n=901 42s
+2026-12-07 16:20:43 UTC eval hidden n=905 155s
+2026-12-07 16:20:43 UTC [coder-14b_s2] structured + compute-matched search done 1618s
+2026-12-07 16:20:43 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 16:21:51 UTC server up: Qwen2.5-32B-Instruct in 65s (port 49101)
+2026-12-07 16:21:56 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=190 total_sent=41962 errors=0 overflow=0
+2026-12-07 16:21:56 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 16:22:54 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 40303)
+2026-12-07 16:25:22 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 148s out_tok=286445 total_sent=42430 errors=0 overflow=0
+2026-12-07 16:27:31 UTC eval hidden n=463 129s
+2026-12-07 16:27:32 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 16:28:45 UTC server up: Qwen2.5-32B-Instruct in 70s (port 39581)
+2026-12-07 16:28:49 UTC llm vllm:Qwen2.5-32B-Instruct n=2 4s out_tok=152 total_sent=42432 errors=0 overflow=0
+2026-12-07 16:28:50 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 16:29:48 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 35393)
+2026-12-07 16:32:16 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=468 148s out_tok=300375 total_sent=42900 errors=0 overflow=0
+2026-12-07 16:35:05 UTC eval hidden n=463 170s
+2026-12-07 16:35:05 UTC [coder-14b_s2] free text search done 2481s
+2026-12-07 16:35:06 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 16:35:21 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 16:35:53 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 16:36:08 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 16:36:08 UTC [coder-14b_s2] selections frozen: arm2=resample_vis_r3 fresh_freetext=['f00_r1', 'f03_r2']
+2026-12-07 16:36:08 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 16:37:06 UTC server up: Qwen2.5-Coder-14B-Instruct in 55s (port 51027)
+2026-12-07 16:37:51 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=210 45s out_tok=64021 total_sent=43110 errors=0 overflow=0
+2026-12-07 16:38:08 UTC eval visible n=197 17s
+2026-12-07 16:38:08 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 fresh] round 1: 262 requests
+2026-12-07 16:39:02 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=262 54s out_tok=124648 total_sent=43372 errors=0 overflow=0
+2026-12-07 16:39:21 UTC eval visible n=423 19s
+2026-12-07 16:39:21 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 fresh] round 2: 252 requests
+2026-12-07 16:40:57 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=252 96s out_tok=120988 total_sent=43624 errors=0 overflow=0
+2026-12-07 16:41:47 UTC eval visible n=393 50s
+2026-12-07 16:41:47 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 fresh] round 3: 241 requests
+2026-12-07 16:43:55 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=241 128s out_tok=114471 total_sent=43865 errors=0 overflow=0
+2026-12-07 16:44:18 UTC eval visible n=354 23s
+2026-12-07 16:44:45 UTC eval hidden n=220 27s
+2026-12-07 16:44:45 UTC [vllm:Qwen2.5-Coder-14B-Instruct s2 fresh] compute-matched samples: 420 requests
+2026-12-07 16:45:54 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=420 69s out_tok=186664 total_sent=44285 errors=0 overflow=0
+2026-12-07 16:46:14 UTC eval visible n=405 20s
+2026-12-07 16:47:02 UTC eval hidden n=404 48s
+2026-12-07 16:48:00 UTC llm vllm:Qwen2.5-Coder-14B-Instruct n=210 58s out_tok=127421 total_sent=44495 errors=0 overflow=0
+2026-12-07 16:48:34 UTC eval hidden n=208 34s
+2026-12-07 16:48:34 UTC [coder-14b_s2] RUN COMPLETE 3290s rows=8265 calls={'sent': 44495, 'errors': 0, 'overflow': 0}
+2026-12-07 16:48:34 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 search] round 0: x0 + self-tests for 234 tasks
+2026-12-07 16:48:35 UTC server stopped: Qwen2.5-Coder-14B-Instruct
+2026-12-07 16:50:38 UTC server up: Qwen2.5-Coder-32B-Instruct in 120s (port 51435)
+2026-12-07 16:54:37 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 239s out_tok=128432 total_sent=44963 errors=0 overflow=0
+2026-12-07 16:55:22 UTC eval visible n=405 45s
+2026-12-07 16:55:22 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 search] round 1: 525 requests
+2026-12-07 17:04:40 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=525 558s out_tok=295266 total_sent=45488 errors=0 overflow=0
+2026-12-07 17:05:54 UTC eval visible n=891 73s
+2026-12-07 17:05:54 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 search] round 2: 493 requests
+2026-12-07 17:22:07 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=493 973s out_tok=318762 total_sent=45981 errors=0 overflow=0
+2026-12-07 17:23:06 UTC eval visible n=771 60s
+2026-12-07 17:23:06 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 search] round 3: 471 requests
+2026-12-07 17:47:09 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=471 1442s out_tok=334673 total_sent=46452 errors=0 overflow=0
+2026-12-07 17:48:09 UTC eval visible n=700 60s
+2026-12-07 17:49:58 UTC eval hidden n=454 108s
+2026-12-07 17:49:58 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 search] compute-matched samples: 936 requests
+2026-12-07 17:57:01 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=936 424s out_tok=385640 total_sent=47388 errors=0 overflow=0
+2026-12-07 17:57:35 UTC eval visible n=812 34s
+2026-12-07 18:00:35 UTC eval hidden n=828 180s
+2026-12-07 18:00:35 UTC [coder-32b_s2] structured + compute-matched search done 4321s
+2026-12-07 18:01:23 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 18:12:27 UTC server up: Qwen2.5-32B-Instruct in 660s (port 46517)
+2026-12-07 18:12:32 UTC llm vllm:Qwen2.5-32B-Instruct n=2 5s out_tok=151 total_sent=47390 errors=0 overflow=0
+2026-12-07 18:12:33 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 18:15:06 UTC server up: Qwen2.5-Coder-32B-Instruct in 150s (port 50079)
+2026-12-07 18:24:30 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 565s out_tok=323252 total_sent=47858 errors=0 overflow=0
+2026-12-07 18:25:25 UTC eval hidden n=450 55s
+2026-12-07 18:25:26 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 18:26:34 UTC server up: Qwen2.5-32B-Instruct in 65s (port 53035)
+2026-12-07 18:26:38 UTC llm vllm:Qwen2.5-32B-Instruct n=2 5s out_tok=188 total_sent=47860 errors=0 overflow=0
+2026-12-07 18:26:39 UTC server stopped: Qwen2.5-32B-Instruct
+2026-12-07 18:27:47 UTC server up: Qwen2.5-Coder-32B-Instruct in 65s (port 35273)
+2026-12-07 18:37:21 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=468 574s out_tok=333103 total_sent=48328 errors=0 overflow=0
+2026-12-07 18:38:18 UTC eval hidden n=448 57s
+2026-12-07 18:38:18 UTC [coder-32b_s2] free text search done 6584s
+2026-12-07 18:38:19 UTC server stopped: Qwen2.5-Coder-32B-Instruct
+2026-12-07 18:40:34 UTC priced 4 texts under Qwen2.5-7B-Instruct (meta)
+2026-12-07 18:41:05 UTC priced 4 texts under Qwen2.5-32B-Instruct (meta)
+2026-12-07 18:41:20 UTC priced 4 texts under Qwen2.5-7B-Instruct (menu)
+2026-12-07 18:41:21 UTC [coder-32b_s2] selections frozen: arm2=repair_vis_r3 fresh_freetext=['f00_r1', 'f01_r1']
+2026-12-07 18:41:21 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 fresh] round 0: x0 + self-tests for 105 tasks
+2026-12-07 18:42:29 UTC server up: Qwen2.5-Coder-32B-Instruct in 65s (port 37517)
+2026-12-07 18:44:16 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=210 107s out_tok=54425 total_sent=48538 errors=0 overflow=0
+2026-12-07 18:45:09 UTC eval visible n=180 53s
+2026-12-07 18:45:09 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 fresh] round 1: 224 requests
+2026-12-07 18:48:47 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=224 217s out_tok=116774 total_sent=48762 errors=0 overflow=0
+2026-12-07 18:49:51 UTC eval visible n=381 64s
+2026-12-07 18:49:51 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 fresh] round 2: 211 requests
+2026-12-07 18:56:26 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=211 395s out_tok=132415 total_sent=48973 errors=0 overflow=0
+2026-12-07 18:57:23 UTC eval visible n=357 57s
+2026-12-07 18:57:23 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 fresh] round 3: 202 requests
+2026-12-07 19:06:57 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=202 574s out_tok=136142 total_sent=49175 errors=0 overflow=0
+2026-12-07 19:07:54 UTC eval visible n=315 57s
+2026-12-07 19:08:40 UTC eval hidden n=202 46s
+2026-12-07 19:08:40 UTC [vllm:Qwen2.5-Coder-32B-Instruct s2 fresh] compute-matched samples: 420 requests
+2026-12-07 19:11:34 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=420 174s out_tok=164018 total_sent=49595 errors=0 overflow=0
+2026-12-07 19:11:50 UTC eval visible n=369 17s
+2026-12-07 19:12:43 UTC eval hidden n=377 52s
+2026-12-07 19:16:43 UTC llm vllm:Qwen2.5-Coder-32B-Instruct n=210 240s out_tok=139914 total_sent=49805 errors=0 overflow=0
+2026-12-07 19:17:31 UTC eval hidden n=205 49s
+2026-12-07 19:17:31 UTC [coder-32b_s2] RUN COMPLETE 8937s rows=8265 calls={'sent': 49805, 'errors': 0, 'overflow': 0}
+2026-12-07 19:17:32 UTC server stopped: Qwen2.5-Coder-32B-Instruct

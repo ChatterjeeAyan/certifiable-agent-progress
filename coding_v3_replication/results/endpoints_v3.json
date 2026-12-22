@@ -1,0 +1,18 @@
+{
+ "runs_completed": 6,
+ "PRIMARY_arm2_certified_runs": 6,
+ "PRIMARY_threshold": "5 of 6",
+ "PRIMARY_met": true,
+ "S1_median_arm2_L_pp": 6.000764312247404,
+ "S1_median_counting_missing_as_fail": null,
+ "S1_met": true,
+ "S2_arm7_certified_runs": 0,
+ "S2_arm5_certified_runs": 0,
+ "S2_met": true,
+ "S3_prereg_comparisons": 30,
+ "S3_coverage": 0.9666666666666667,
+ "S3_strict_violations": 0,
+ "S4_arm6_struct_certified_runs": 6,
+ "S4_met": true,
+ "S5_env_topic13_certified_runs_arm2": 0
+}

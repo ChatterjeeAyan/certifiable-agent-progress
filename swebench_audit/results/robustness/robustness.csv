@@ -1,0 +1,14 @@
+board,variant,n_subs,n_jumps,task_cp_b0_lo,task_cp_b0_hi,task_cp_b8_lo,task_cp_b8_hi,task_cp_b16_lo,task_cp_b16_hi,task_bet_b0,task_bet_b8,task_bet_b16,env_any_b0,env_evaluable_jumps,median_jump_pp,chain_b0,chain_b8,chain_b16,note
+"Verified, all","Baseline: parsed, consistent (paper)",173,32,3,3,1,1,0,0,4.0,1.0,0.0,0.0,32.0,1.7,9.0,6.0,4.0,
+"Verified, all","+2 metadata-inconsistent, per-instance files as filed",175,32,3,3,1,1,0,0,4.0,1.0,0.0,0.0,32.0,1.7,9.0,6.0,4.0,
+"Verified, all",+all 9 excluded at reported rate (any joint outcome table),182,32,3,3,1,1,0,0,4.0,1.0,0.0,0.0,32.0,1.7,9.0,6.0,4.0,"No excluded submission is a record; any excluded submission exceeding the then-current certified leader has a non-positive paired CP bound for every consistent joint table (chain_imputation_check.csv), so the chain equals the baseline."
+"Verified, all",Single-attempt only,88,12,5,5,4,4,1,1,5.0,4.0,2.0,0.0,12.0,4.0,7.0,5.0,3.0,
+"Verified, all","Multi-attempt only (2, 2+)",84,25,3,3,1,1,1,1,4.0,1.0,1.0,0.0,25.0,1.8,8.0,5.0,4.0,
+"Verified, all",Checked = true,53,16,5,5,2,2,1,1,6.0,3.0,1.0,0.0,16.0,3.6,7.0,5.0,3.0,
+"Verified, all",Not checked (false/missing),120,26,1,1,0,0,0,0,2.0,0.0,0.0,0.0,26.0,1.5,7.0,4.0,3.0,
+"Verified, all",Open-weight model and open scaffold,35,9,4,4,1,1,0,0,4.0,2.0,1.0,0.0,9.0,4.2,6.0,3.0,2.0,
+"Verified, all",Open scaffold (any model),109,17,6,6,1,1,0,0,8.0,3.0,0.0,0.0,17.0,4.0,8.0,6.0,4.0,
+"Verified, mini-SWE-agent",Baseline (paper),39,6,1,1,1,1,1,1,1.0,1.0,1.0,0.0,6.0,2.9,3.0,2.0,2.0,
+"Verified, mini-SWE-agent","+2 metadata-inconsistent, per-instance files as filed",41,6,1,1,1,1,1,1,1.0,1.0,1.0,0.0,6.0,2.9,3.0,2.0,2.0,
+"Verified, mini-SWE-agent",+all 9 excluded at reported rate (any joint outcome table),48,7,2,2,1,2,1,2,0.0,0.0,0.0,0.0,5.0,3.0,,,,2 of 7 jumps involve the imputed Claude 3.7 Sonnet (reported 52.8%); bet/env counted on the other 5. Chain not determined (see chain_imputation_check.csv).
+"Verified, all","Control: random 88-submission subsets (5000 draws), mean [95% range]",88,22.6 [18-27],3.96 [2-6],3.96 [2-6],1.53 [1-3],1.53 [1-3],0.74 [0-2],0.74 [0-2],,,,,,,,,,P(>=5 certifiable at b=0)=0.321; P(>=4 at b=8)=0.0008; P(>=1 at b=16)=0.691; P(fraction at b=0 >= 5/12)=0.0006; P(n_jumps<=12)=0.0000

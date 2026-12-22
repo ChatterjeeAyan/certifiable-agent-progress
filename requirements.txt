@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+pyarrow
+# experiments
+llama-cpp-python==0.3.38
+alfworld==0.4.2
+textworld

@@ -1,0 +1,243 @@
+{
+ "reproduction_7B_uncond_vs_paper_Q4_0": {
+  "n": 40,
+  "max_abs_diff": 36.84681332382911,
+  "median_rel_diff": 0.024996627536988274
+ },
+ "by_model_condition": [
+  {
+   "pricing_model": "Qwen2.5-14B-Instruct",
+   "condition": "menu",
+   "arm2_bits": 201.7,
+   "default_bits": 35.6,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    446.0,
+    743.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-14B-Instruct",
+   "condition": "menu_verbatim",
+   "arm2_bits": 7.2,
+   "default_bits": 71.9,
+   "arm2_certified_runs": 6,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 6,
+   "free_bits_range": [
+    447.0,
+    717.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-14B-Instruct",
+   "condition": "uncond",
+   "arm2_bits": 468.4,
+   "default_bits": 89.9,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    413.0,
+    750.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-32B-Instruct",
+   "condition": "menu",
+   "arm2_bits": 196.7,
+   "default_bits": 35.4,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    393.0,
+    680.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-32B-Instruct",
+   "condition": "menu_verbatim",
+   "arm2_bits": 0.3,
+   "default_bits": 50.9,
+   "arm2_certified_runs": 6,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 6,
+   "free_bits_range": [
+    419.0,
+    681.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-32B-Instruct",
+   "condition": "uncond",
+   "arm2_bits": 476.3,
+   "default_bits": 86.9,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    408.0,
+    745.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-7B-Instruct",
+   "condition": "menu",
+   "arm2_bits": 223.0,
+   "default_bits": 36.6,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    514.0,
+    882.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-7B-Instruct",
+   "condition": "menu_verbatim",
+   "arm2_bits": 6.5,
+   "default_bits": 30.7,
+   "arm2_certified_runs": 6,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 6,
+   "free_bits_range": [
+    496.0,
+    870.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-7B-Instruct",
+   "condition": "uncond",
+   "arm2_bits": 506.6,
+   "default_bits": 44.0,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    528.0,
+    942.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-14B-Instruct",
+   "condition": "menu",
+   "arm2_bits": 180.7,
+   "default_bits": 17.7,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    369.0,
+    646.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-14B-Instruct",
+   "condition": "menu_verbatim",
+   "arm2_bits": 9.0,
+   "default_bits": 5.3,
+   "arm2_certified_runs": 6,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 6,
+   "free_bits_range": [
+    366.0,
+    631.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-14B-Instruct",
+   "condition": "uncond",
+   "arm2_bits": 368.2,
+   "default_bits": 36.9,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    386.0,
+    646.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-32B-Instruct",
+   "condition": "menu",
+   "arm2_bits": 222.4,
+   "default_bits": 31.6,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    453.0,
+    704.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-32B-Instruct",
+   "condition": "menu_verbatim",
+   "arm2_bits": 2.0,
+   "default_bits": 22.2,
+   "arm2_certified_runs": 6,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 6,
+   "free_bits_range": [
+    423.0,
+    667.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-32B-Instruct",
+   "condition": "uncond",
+   "arm2_bits": 451.7,
+   "default_bits": 56.8,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    416.0,
+    698.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-7B-Instruct",
+   "condition": "menu",
+   "arm2_bits": 155.7,
+   "default_bits": 12.6,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    397.0,
+    712.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-7B-Instruct",
+   "condition": "menu_verbatim",
+   "arm2_bits": 10.4,
+   "default_bits": 8.9,
+   "arm2_certified_runs": 6,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 6,
+   "free_bits_range": [
+    398.0,
+    708.0
+   ]
+  },
+  {
+   "pricing_model": "Qwen2.5-Coder-7B-Instruct",
+   "condition": "uncond",
+   "arm2_bits": 368.3,
+   "default_bits": 23.1,
+   "arm2_certified_runs": 0,
+   "free_certified_runs": 0,
+   "lmprior_struct_certified_runs": 0,
+   "free_bits_range": [
+    382.0,
+    728.0
+   ]
+  }
+ ]
+}

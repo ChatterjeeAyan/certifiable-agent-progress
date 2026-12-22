@@ -1,0 +1,37 @@
+split,n_repo,assumption,c,bits,limit_bits,jumps,consistent_with_data,certified
+lite,12,D_j >= -1.0,1.0,0,7.68,17,17.0,0
+lite,12,D_j >= -1.0,1.0,8,7.68,17,17.0,0
+lite,12,D_j >= -0.5,0.5,0,14.7,17,16.0,0
+lite,12,D_j >= -0.5,0.5,8,14.7,17,16.0,0
+lite,12,D_j >= -0.25,0.25,0,23.54,17,12.0,0
+lite,12,D_j >= -0.25,0.25,8,23.54,17,12.0,0
+lite,12,D_j >= -0.1,0.1,0,37.19,17,2.0,1
+lite,12,D_j >= -0.1,0.1,8,37.19,17,2.0,0
+lite,12,D_j >= -0.05,0.05,0,48.39,17,1.0,0
+lite,12,D_j >= -0.05,0.05,8,48.39,17,1.0,0
+lite,12,Gaussian (t-test),,0,,17,,1
+lite,12,Gaussian (t-test),,8,,17,,0
+multilingual,41,D_j >= -1.0,1.0,0,36.68,3,3.0,0
+multilingual,41,D_j >= -1.0,1.0,8,36.68,3,3.0,0
+multilingual,41,D_j >= -0.5,0.5,0,60.66,3,2.0,0
+multilingual,41,D_j >= -0.5,0.5,8,60.66,3,2.0,0
+multilingual,41,D_j >= -0.25,0.25,0,90.88,3,1.0,1
+multilingual,41,D_j >= -0.25,0.25,8,90.88,3,1.0,0
+multilingual,41,D_j >= -0.1,0.1,0,137.51,3,0.0,0
+multilingual,41,D_j >= -0.1,0.1,8,137.51,3,0.0,0
+multilingual,41,D_j >= -0.05,0.05,0,175.76,3,0.0,0
+multilingual,41,D_j >= -0.05,0.05,8,175.76,3,0.0,0
+multilingual,41,Gaussian (t-test),,0,,3,,1
+multilingual,41,Gaussian (t-test),,8,,3,,0
+verified,12,D_j >= -1.0,1.0,0,7.68,32,32.0,0
+verified,12,D_j >= -1.0,1.0,8,7.68,32,32.0,0
+verified,12,D_j >= -0.5,0.5,0,14.7,32,29.0,0
+verified,12,D_j >= -0.5,0.5,8,14.7,32,29.0,0
+verified,12,D_j >= -0.25,0.25,0,23.54,32,22.0,0
+verified,12,D_j >= -0.25,0.25,8,23.54,32,22.0,0
+verified,12,D_j >= -0.1,0.1,0,37.19,32,8.0,1
+verified,12,D_j >= -0.1,0.1,8,37.19,32,8.0,0
+verified,12,D_j >= -0.05,0.05,0,48.39,32,2.0,2
+verified,12,D_j >= -0.05,0.05,8,48.39,32,2.0,1
+verified,12,Gaussian (t-test),,0,,32,,2
+verified,12,Gaussian (t-test),,8,,32,,0
